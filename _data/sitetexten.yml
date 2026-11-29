@@ -23,6 +23,110 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Sunday
+    year: November 29, 2026
+    sort: '2026-11-29'
+    pictures:
+    - - 2026-11-29-1.jpg
+      - A moment of silence at headquarters.
+    - - 2026-11-29-2.jpg
+      - Tolyatti.
+    - - 2026-11-29-3.jpg
+      - On the day marking the Holodomor, the Russians struck another grain warehouse.
+    - - 2026-11-29-4.jpg
+      - The Russian Maxim as an air defense system.
+    image: assets/img/timeline/2026-11-29.jpg
+    podcast: 2026-11-29.mp3
+    desc: 'Ukrainian cities remain in the dark for days on end. Volodymyr Omelchenko
+      of the Razumkov Center described Russia’s tactics in Kyiv24 as an “energy siege”:
+      first, a city’s power generation is destroyed, then the substations connecting
+      it to the national grid, with the goal of cutting off power to the entire region.
+      Restoring the grid is complicated by the fact that Russia shells repair crews
+      on a daily basis, forcing power workers to take shelter in bomb shelters during
+      airstrikes. Virtually all of Kyiv’s domestic power generation capacity has been
+      knocked out; the Trypilska Power Plant and a significant portion of the output
+      from large heating plants are gone. Since the beginning of the year, nearly
+      fifty missiles and drones have targeted heating plants number five and six alone.
+      And what the Russians tested on Kyiv, they are now applying to Dnipro: on November
+      4, over 600,000 customers in the Dnipropetrovsk region lost power; on November
+      16, according to DTEK, the city was completely without power, and some neighborhoods
+      have been without electricity for two to three days straight. Today, there are
+      hourly power outages in both the Dnipropetrovsk and Kharkiv regions, and in
+      Dnipro, buses have replaced trams and trolleybuses. And [this](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0wtG9NjvmypPuyXxFsiAzn69ncoWxUmBwKDBHzHuMdTEyvrZQhT23RtC4fS4BQhZBl)
+      also happened:
+
+      '
+    detail: "- In an interview with Al Jazeera, Zelenskyy reiterated that Ukraine\
+      \ is prepared to cease fire along the current line of contact, but will not\
+      \ recognize Russia’s annexation of its territory. According to him, Putin shows\
+      \ no willingness whatsoever to withdraw his troops, so Kyiv is proposing to\
+      \ stop fighting where the front lines currently stand and to resolve the rest\
+      \ through diplomacy. However, Zelenskyy said that if Kyiv were to trade territory\
+      \ for peace, Putin would press on. He called on the Americans to tighten sanctions\
+      \ and consider a new military aid package. He is counting on support from both\
+      \ parties and plans to negotiate with the new Democratic-controlled Congress,\
+      \ which will take office on January 3. On that occasion, he also commented for\
+      \ the first time on the strike against a Russian warship in Benghazi, in which,\
+      \ according to eastern Libyan forces, two officers of the Libyan National Army\
+      \ were killed: he stated that Russian warships transporting weapons are legitimate\
+      \ targets anywhere in the world; however, Ukraine does not want to anger Libya\
+      \ and respects its sovereignty. \n- Zelenskyy imposed sanctions on 148 individuals\
+      \ and companies linked to the Russian defense industry. The decrees target 81\
+      \ individuals and 67 companies, divided into two groups depending on whether\
+      \ they supply industrial equipment, tools, and raw materials to Russian military\
+      \ enterprises or directly develop unmanned and robotic systems and train drone\
+      \ operators. The list includes drone manufacturer Sapsan, which collaborates\
+      \ with a center developing Shahed drones and components for Iskander missiles;\
+      \ Mavitech, a company importing Chinese components into Russia in violation\
+      \ of sanctions; Signal, a factory producing reconnaissance drones; Agregat,\
+      \ a manufacturer of helicopters and aircraft that is also involved in the Su-34\
+      \ program; Rossi, which produces 150 drones per month; and New Frontier, the\
+      \ leading manufacturer of ground-based robotic platforms. Military Unit 15644,\
+      \ which operates the Kapustin Yar test site—from where Russia launches Oreshnik\
+      \ missiles—has also been sanctioned. \n- Russia claims to have shot down over\
+      \ a thousand Ukrainian drones for the second night in a row. The Ministry of\
+      \ Defense reports 1,017 drones over seventeen regions, including the Moscow\
+      \ Region, Tatarstan, and occupied Crimea. In Tolyatti, in the Samara Region,\
+      \ the Tolyattikauchuk chemical complex is on fire; it has been owned by Tatneft\
+      \ since 2019, and its synthetic rubbers serve as raw material for solid rocket\
+      \ fuel used in Russian tactical and ballistic missiles. Fires also broke out\
+      \ in the industrial zones of Nizhnekamsk, Tatarstan—another petrochemical hub\
+      \ that had already been struck by Ukrainian drones on November 15. According\
+      \ to Russian Telegram channels, the Kapustin Yar missile test range in the Astrakhan\
+      \ Region was also targeted.\n- Russian intelligence services have recruited\
+      \ 365 Ukrainian teenagers over the past two years. More than one in four Russian\
+      \ agents in Ukraine is therefore a child. Recruitment takes place remotely via\
+      \ social media, Telegram, dating sites, and online games; the Russians sometimes\
+      \ install spyware on the children’s devices and exploit their financial hardship,\
+      \ desire for recognition, bullying, family conflicts, threats, and blackmail.\
+      \ A common lie is that a minor’s age will protect them from punishment, but\
+      \ criminal liability for certain acts begins as early as age fourteen. The most\
+      \ common offenses involve arson and the manufacture or placement of improvised\
+      \ explosive devices.\n- Guided bombs struck Zaporizhzhia around 4 a.m., killing\
+      \ one woman and injuring two people, including a 14-year-old girl whom rescue\
+      \ workers pulled alive from the rubble of a destroyed building. In Odessa, an\
+      \ attack struck a 14-story residential building, where the fourth and fifth\
+      \ floors caught fire; one woman died and three people were injured, while two\
+      \ others were injured in a warehouse fire. In Kremenchuk, a drone flew into\
+      \ the courtyard of an apartment building, killing one person and injuring six\
+      \ others. In Kharkiv, eleven people were hospitalized following a drone strike\
+      \ on a hospital. The Air Force reports that out of 140 drones operating at night,\
+      \ it destroyed or neutralized 101. \n- The Zaporizhzhia region came under 728\
+      \ attacks on 50 settlements in a single day. In the Kherson region, Russian\
+      \ forces shelled 20 villages and wounded two people; in Tyahynka, Russian forces\
+      \ killed the village’s last remaining resident.\n- Another 23 Ukrainians have\
+      \ returned from the occupied territories; according to the ombudsman, they include\
+      \ elderly and seriously ill people.\n- Belarus will ban Spotify starting December\
+      \ 1.\n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1032660005449636304)
+
+      - [A Russian tanker was swept out to sea](https://pixelfed.cz/p/dnesnaukrajine/1032658975504603592)
+
+      - [Astronaut](https://pixelfed.cz/p/dnesnaukrajine/1032659032847587787)
+
+      - [Evacuation by Drone](https://pixelfed.cz/p/dnesnaukrajine/1032659077062924748)
+
+      '
   - title: Saturday
     year: November 28, 2026
     sort: '2026-11-28'

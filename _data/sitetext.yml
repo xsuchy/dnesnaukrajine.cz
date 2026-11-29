@@ -38,6 +38,32 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Neděle" 
+        year: "29. listopadu 2026"
+        sort: "2026-11-29"
+        pictures:
+          - ["2026-11-29-1.jpg", "Pieta ve štábu."]
+          - ["2026-11-29-2.jpg", "Toljatti."]
+          - ["2026-11-29-3.jpg", "Na den připomínky Holodomoru Rusové zasáhli další sklad obilí."]
+          - ["2026-11-29-4.jpg", "Ruský Maxim jako PVO."]
+        image: assets/img/timeline/2026-11-29.jpg
+        podcast: "2026-11-29.mp3"
+        desc: |
+          Ukrajinská města zůstávají ve tmě celé dny. Volodymyr Omelčenko z Razumkovova centra popsal v Kyiv24 ruskou taktiku jako energetické obklíčení: nejdřív se zničí výroba energie daného města, pak rozvodny, které ho spojují s celostátní sítí, přičemž cílem je odříznout od proudu celý region. Obnovu sítě komplikuje to, že Rusko dennodenně ostřeluje i opravářské týmy, takže energetici musí přečkávat nálety v krytech. Prakticky veškerá vnitřní výroba, která v Kyjevě existovala, je vyřazena, Trypilská elektrárna i podstatná část výkonu velkých tepláren je pryč. Od začátku roku zamířilo bezmála padesát raket a dronů jen na teplárny číslo pět a šest. A co si Rusové vyzkoušeli na Kyjevě, teď aplikují na Dnipro: 4. listopadu přišlo v Dnipropetrovské oblasti o elektřinu přes 600 tisíc odběratelů, 16. listopadu zůstalo město podle DTEK bez proudu úplně a některé čtvrti jsou bez elektřiny dva až tři dny v kuse. Dnes platí hodinové odstávky v Dnipropetrovské i Charkovské oblasti a v Dnipru nahradily tramvaje a trolejbusy autobusy. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0wtG9NjvmypPuyXxFsiAzn69ncoWxUmBwKDBHzHuMdTEyvrZQhT23RtC4fS4BQhZBl):
+        detail: |
+          - Zelenskyj v rozhovoru pro Al Jazeeru zopakoval, že Ukrajina je připravena zastavit palbu na současné linii dotyku, ale ruskou anexi svého území neuzná. Putin podle něj nejeví nejmenší ochotu stáhnout vojáky, takže Kyjev navrhuje přestat se střílet tam, kde se zrovna stojí, a zbytek přesunout k diplomacii. Kdyby ale Kyjev vyměnil půdu za mír, Putin by podle Zelenského šel dál. Američany vyzval, aby přitvrdili v sankcích a zvážili nový vojenský balíček. Spoléhá na podporu obou stran a chystá se jednat i s novým Kongresem pod kontrolou demokratů, který se ujme funkce 3. ledna. Při té příležitosti poprvé komentoval i úder na ruskou válečnou loď v Benghází, při kterém podle východolibyjských sil zahynuli dva důstojníci Libyjské národní armády: ruské válečné lodě převážející zbraně jsou podle něj legitimní cíl kdekoliv na světě, Ukrajina nicméně nechce rozzlobit Libyi a respektuje její suverenitu. 
+          - Zelenskyj uvalil sankce na 148 osob a firem napojených na ruský zbrojní průmysl. Dekrety postihují 81 jednotlivců a 67 společností, rozdělených do dvou balíčků podle toho, jestli ruským vojenským podnikům dodávají průmyslové vybavení, nástroje a suroviny, nebo rovnou vyvíjejí bezpilotní a robotické systémy a cvičí operátory dronů. Na seznamu je výrobce dronů Sapsan, který spolupracuje s centrem vyvíjejícím shahedy a komponenty pro Iskandery, firma Mavitech dovážející do Ruska čínské součástky v rozporu se sankcemi, továrna Signal na průzkumné drony, výrobce vrtulníků a letadel Agregat podílející se i na Su-34, firma Rossi se stopadesáti drony měsíčně a hlavní výrobce pozemních robotických platforem New Frontier. Sankcionována je i vojenská jednotka 15644, která obsluhuje zkušební středisko Kapustin Jar, odkud Rusko odpaluje Orešniky. 
+          - Rusko tvrdí, že druhou noc v řadě sestřelilo přes tisíc ukrajinských dronů. Ministerstvo obrany mluví o 1 017 strojích nad sedmnácti regiony včetně Moskevské oblasti, Tatarstánu a okupovaného Krymu. V Toljatti v Samarské oblasti hoří chemický komplex Toljattikaučuk, který od roku 2019 patří Tatněftu a jehož syntetické kaučuky jsou surovinou pro tuhé raketové palivo do ruských taktických i balistických raket. Hořelo také v průmyslových zónách tatarského Nižněkamsku, dalšího petrochemického centra, které ukrajinské drony zasáhly už 15. listopadu. Podle ruských telegramových kanálů byl terčem i raketový polygon Kapustin Jar v Astrachaňské oblasti.
+          - Ruské zpravodajské služby naverbovaly za dva roky 365 ukrajinských teenagerů. Více než každý čtvrtý ruský agent na Ukrajině je tak dítě. Nábor běží na dálku přes sociální sítě, Telegram, seznamovací služby a online hry, Rusové dětem někdy instalují do zařízení špionážní software a pracují s nedostatkem peněz, touhou po uznání, šikanou, rodinnými konflikty, vyhrožováním a vydíráním. Oblíbeným argumentem je lež, že nezletilého jeho věk před trestem ochrání, ale trestní odpovědnost za některé činy začíná už ve čtrnácti. Nejčastěji jde o žhářství a výrobu či umisťování improvizovaných výbušných zařízení.
+          - V Záporoží dopadly kolem čtvrté ráno řízené letecké pumy, zahynula žena a dva lidé byli zraněni, mezi nimi čtrnáctiletá dívka, kterou záchranáři vytáhli živou ze sutin zničeného domu. V Oděse zasáhl útok čtrnáctipodlažní obytný dům, kde hořelo čtvrté a páté patro, zemřela jedna žena a tři lidé byli zraněni, další dva při požáru skladů. V Kremenčuku vlétl dron na dvůr bytového domu, jeden člověk zahynul a šest jich bylo zraněno. V Charkově skončilo po dronovém úderu v nemocnici jedenáct lidí. Letectvo hlásí, že ze 140 nočních dronů zničilo nebo potlačilo 101. 
+          - Záporožská oblast dostala za jediný den 728 úderů na padesát sídel. V Chersonské oblasti Rusové ostřelovali dvacet obcí a zranili dva lidi, v Ťahynce zabili Rusové posledního obyvatele vesnice.
+          - Z okupovaných území se vrátilo dalších 23 Ukrajinců, podle ombudsmana jsou mezi nimi starší a vážně nemocní lidé.
+          - Bělorusko od 1. prosince zakáže Spotify.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1032660005449636304)
+          - [Ruský tanker vyplavilo moře](https://pixelfed.cz/p/dnesnaukrajine/1032658975504603592)
+          - [Kosmonaut](https://pixelfed.cz/p/dnesnaukrajine/1032659032847587787)
+          - [Evakuace dronem](https://pixelfed.cz/p/dnesnaukrajine/1032659077062924748)
       - title: "Sobota" 
         year: "28. listopadu 2026"
         sort: "2026-11-28"
