@@ -38,6 +38,41 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pondělí" 
+        year: "30. listopadu 2026"
+        sort: "2026-11-30"
+        pictures:
+          - ["2026-11-30-1.jpg", "V Turecku se zřítil zbloudilý ukrajinský útočný dron."]
+          - ["2026-11-30-2.jpg", "Záporoží."]
+          - ["2026-11-30-3.jpg", "V Gruzii proběhla další vlna proevropských protestů."]
+          - ["2026-11-30-4.jpg", "Momentka."]
+        image: assets/img/timeline/2026-11-30.jpg
+        podcast: "2026-11-30.mp3"
+        desc: |
+          Lavrov se rozpovídal v článku pro deník Vedomosti nazvaném Evropa a ukrajinské urovnání: Rusko je prý ochotné přijmout evropské představitele v Moskvě, ale nejdřív ať řeknou, s čím přijíždějí, a ať dokážou, „že se poučili“. Zastavení palby během mírových jednání odmítl jako „přestávku pro Kyjev, aby si doplnil arzenály“. Zbytek textu je obvyklý slovní salát: válku podle něj zavinila Evropa už v roce 2004, Minské dohody nikdo neplnil, Boris Johnson přesvědčil Kyjev, aby nepodepsal istanbulský dokument z roku 2022, Putin naopak v Anchorage přijal americké kompromisy a Evropané pak ve Washingtonu lobbovali, aby se neplnily... a tak dále. Naopak idioty Steva Witkoffa a Jareda Kushnera Lavrov chválí, z jednání v Abú Dhabí z 10. a 11. listopadu vyzdvihuje humanitární dohody o výměnách zajatců a civilistů a nabízí další humanitární iniciativu v Kosťantynivce. Výzvu generálního tajemníka NATO Marka Rutteho, aby se evropské společnosti připravily na válku, označil za „úplné šílenství“, a varoval, že oficiální přítomnost NATO na Ukrajině výrazně zvýší riziko přímého konfliktu s Ruskem. K tomu ocitoval Putina, že „Rusko nikomu nevyhrožuje, ale případná přímá agrese by znamenala velmi krátkou válku“, tedy de facto popřel sám sebe na ploše jednoho souvětí. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0bVBxKiASdftqodxE7CWydFJDTBTPvwg1HDVRpVtHh3invPYdZpLpCERwZsP7Nh4Hl):
+        detail: |
+          - Letectvo spočítalo, že Rusko od šesti hodin večer poslalo na Ukrajinu 139 dronů, z toho 109 proudových Shahedů. Do půl osmé ráno jich protivzdušná obrana sestřelila nebo potlačila 104, zasaženo bylo 22 míst a na dalších jedenácti dopadly trosky. V Záporoží zranila kombinace řízených bomb a dronů jedenáct lidí včetně dvou chlapců ve věku jedenácti a šestnácti let, zničila rodinný dům, z jehož sutin záchranáři vytáhli dva starší lidi, a poškodila část bytového domu i budovu vodárny. V centru Dnipra hořely byty ve čtyřiadvacetipodlažním věžáku, jeden muž zemřel, dva lidé se zranili, mezi nimi šestileté dítě. Ve Vinnycké oblasti přišli o život muž a žena, ve městě samotném dostala zásah nemocnice. Starosta Serhij Morhunov hlásí také poškozený technologický park, bytové domy a průmyslový objekt, k jedenácté v noci mělo město 58 hlášení o škodách z dvanácti míst. V Rivnenské oblasti skončilo v nemocnici třináct lidí, pět z nich ze Sarnenského rajónu ve vážném stavu. U Zbyranky na Lvovsku zranilo rozbité sklo pětiletého chlapce. V Chersonu jsou poškozené bytové domy, tři zdravotnická zařízení včetně dvou dětských poliklinik, univerzita a mateřská škola. V Oděse zasáhly drony bytový komplex a sklad, na Charkovsku sklady a zemědělský podnik.
+          - Zelenskyj v sobotu podepsal dekret, který vládě nařizuje neodkladně přijmout opatření zakazující médiím informovat o následcích poškození kritické infrastruktury, a to včetně ochranných konstrukcí u těchto objektů. Rozsah zákazu určí vláda, SBU a další orgány. Opoziční poslanci a bývalí úředníci v tom vidí zakrývání vlastních selhání, protože vládě se předtím vyčítala špatná příprava na zimu a rozkrádání peněz určených na opevnění. New York Times k tomu připomněly, že v ruské Dumě minulý týden přibyly tři normy, které mají zveřejňování fotek a videí z následků ukrajinských úderů trestat pokutami až 500 tisíc rublů a vězením. Svoboda tisku je tak na Ukrajině pořád nesrovnatelně větší než v Rusku. 
+          - Půjčku 45 miliard eur, kterou Komise navrhla na pokrytí ukrajinského rozpočtu, podpořilo na summitu 24 z 27 států, a protože je potřeba jednomyslnost, nestačí to. Maďarsko, Slovensko a Česko požadují výjimku z nákladů, jakou dostaly u první půjčky, Robert Fico a Andrej Babiš své ne zopakovali, Bulharsko by financovalo jen civilní část, nikoli vojenskou. Německý kancléř Friedrich Merz tlačí hrozbou, že zablokuje schválení unijního rozpočtu na roky 2028 až 2034, von der Leyenová ho v tom podporuje, ale Fica s Babišem to v jejich pozicích spíš utvrdilo.
+          - Rusko zasáhlo rozvodny v šesti oblastech: Dnipropetrovské, Žytomyrské, Kirovohradské, Mykolajivské, Rivnenské a Sumské. V Hluchivu na Sumsku navíc byla zasažena dvě zařízení dodávající teplo. Následky se projevily ve dvanácti oblastech. Ukrenergo ráno hlásilo odběratele bez elektřiny v Doněcké, Dnipropetrovské, Žytomyrské, Záporožské, Kirovohradské, Rivnenské, Sumské, Charkivské a Chersonské oblasti, v půl dvanácté dopoledne platil havarijní režim v Charkivské, Poltavské, Kirovohradské, Dnipropetrovské, Záporožské a Mykolajivské. 
+          - Ukrajinské Síly jihu oznámily výsledek úderu na základnu elitní ruské dronové jednotky Rubicon v okupovaném Berďansku: více než třicet zabitých a až sedmdesát zraněných vojáků, mezi zasaženými má být i velení jednotky. V objektu bylo výcvikové centrum pilotů dronů, ubikace a sklad dronů, munice po zásahu dál vybuchovala. Ranění skončili v místní nemocnici, mrtvé pak Rusové podle Ukrajinců odvezli do Mariupolu. 
+          - Gagauzie, kterou Moskva dlouho používala jako svou páku v Moldavsku, si ve druhém kole zvolila guvernérem Alexandra Stoianogla s necelými 59 procenty hlasů. Otevřeně proruský Fiodor Gagauz tak ostrouhal a nový šéf autonomie se nebrání sbližování s EU. 
+          - Generální štáb hlásí zásah ruského vojenského letiště Jejsk v Krasnodarském kraji. Útoky z neděle a z noci na pondělí podle něj trefily hangáry s letadly, nádrž s palivem a protiletadlový systém Osa, který letiště chránil, rozsah škod se vyhodnocuje. 
+          - Téměř polovina Poláků podle průzkumu podporuje přerušení diplomatických vztahů s Ruskem po opakovaných narušeních polského vzdušného prostoru a více než polovina chce vůči Moskvě razantnější postup. 
+          - Ministerstvo obrany odmítlo tezi, že ruské útoky na ukrajinské mosty jsou odpovědí na úder na Kerčský most. Rusko jich od začátku války provedlo už 109 a mosty bombarduje doslova od prvních dnů plné invaze.
+          - Přes třicet ukrajinských vojenských chirurgů a anesteziologů dokončilo výcvik podle standardů NATO v programu Trident.
+          - Írán údajně využil Starlink při náletech na americké základny na Blízkém východě. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1033105653350717980)
+          - [Rusové o Trumpovi](https://pixelfed.cz/p/dnesnaukrajine/1033103758842186233)
+          - [Chartija a její úspěchy](https://pixelfed.cz/p/dnesnaukrajine/1033103813782043130)
+          - [Neschoval se](https://pixelfed.cz/p/dnesnaukrajine/1033103857100696059)
+          - [Zastavený ruský útok](https://pixelfed.cz/p/dnesnaukrajine/1033103887729416700)
+          - [Fronty na estonsko-ruské hranici](https://pixelfed.cz/p/dnesnaukrajine/1033103911639464445)
+          - [Most na Krym](https://pixelfed.cz/p/dnesnaukrajine/1033103939456363006)
+          - [Idiot Trump](https://pixelfed.cz/p/dnesnaukrajine/1033103966248233471)
+          - [Rozebírání ruského útoku](https://pixelfed.cz/p/dnesnaukrajine/1033104005772446208)
+          - [Zajatci](https://pixelfed.cz/p/dnesnaukrajine/1033104046579689985)
       - title: "Neděle" 
         year: "29. listopadu 2026"
         sort: "2026-11-29"
@@ -44757,8 +44792,10 @@ timeline:
         year: "31. října 2023"
         sort: "2023-10-31"
         pictures:
-          - ["2023-10-31-1.jpg", ""]
-          - ["2023-10-31-2.jpg", ""]
+          - ["2023-10-31-1.jpg", "Před útokem."]
+          - ["2023-10-31-2.jpg", "Každý se chce převlékat za hrdiny."]
+          - ["2023-10-31-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-31-4.jpg", "Momentka."]
         image: assets/img/timeline/2023-10-31.jpg
         desc: |
           Ukrajinské ofenzivě na záporožské frontě začíná docházet dech. Západ bohužel nedodal slíbenou techniku, se kterou ukrajinské plány počítaly, v potřebném počtu, ale zato chtěli západní politici rychle vidět jakýkoliv výsledek. Rusové také dostali až příliš mnoho času na to, aby opevnili svou „Surovikinovu linii“, což se ukázalo jako největší problém. Analytici tedy spíše nevěří, že by se do konce roku podařilo splnit ambiciózní cíle ofenzivy, na druhou stranu se ale také shodují, že nejde ani mluvit o neúspěchu, protože ukrajinské akce znatelně urychlily „obrušování“ ruské armády, a to do takové míry, že Rusko nasazuje na frontu čím dál starší a čím dál méně relevantní techniku, a také čím dál méně vycvičený personál. Zároveň se spustily akce u Chersonu, které můžou s kartami ještě značně zamíchat, a na jaře roku 2024 by Ukrajina měla dostat první stroje F-16, které mohou také bojiště proměnit, zejména proto, že citelně omezí možnosti Rusů podnikat vzdušné útoky. Když tedy někteří politici na Západě varovali, že je třeba se připravit na vleklou válku, nemýlili se. Jsme ale připraveni my? Zkuste o tom přemýšlet u [dalších novinek](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0ofoQE1mqnZBegDrd54AFiFrJwdVjKPa4U6UQmxLtupRyQ33Z2msTf7rvANpkfFw7l): 
@@ -44801,8 +44838,10 @@ timeline:
         year: "30. října 2023"
         sort: "2023-10-30"
         pictures:
-          - ["2023-10-30-1.jpg", ""]
-          - ["2023-10-30-2.jpg", ""]
+          - ["2023-10-30-1.jpg", "V zákopu."]
+          - ["2023-10-30-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-30-3.jpg", "Ruská kolona tanků T-62, pravděpodobně starší foto."]
+          - ["2023-10-30-4.jpg", "S praporem Sibiř na cvičáku."]
         image: assets/img/timeline/2023-10-30.jpg
         desc: |
           Deník The Insider získal mailovou komunikaci jednotky GRU s číslem 29155, která je často označována jako „Putinovi atentátníci“. Maily potvrzují, že jednotka je zodpovědná za bombový útok z roku 2011 v Bulharsku a také za útok na muniční sklad ve Vrběticích. Na základnu údajně pronikla trojice agentů už v roce 2011 a nastražila plastické trhaviny ve skladu 152mm munice bulharského obchodníka Gebreva, který je plánoval poskytnout Gruzii, která po ruské invazi z roku 2008 hledala způsoby, jak doplnit svůj arsenál pro případ další ruské invaze. V roce 2014 potom sklad vyhodili do vzduchu a o rok později se v Bulharsku pokusili obchodníka Gebreva dvakrát otrávit. Agenti pak byli za úspěšné akce Putinem povýšeni na vysoké pozice a jeden z agentů, Andrej Averjnanov, dokonce přebral po zesnulém Prigožinovi jeho aktivity v Africe a aktuálně dohlíží na hybridní operace v Africe, východní Asii a Blízkém východě. Vzpomínáte si ještě, jak na obvinění reagoval tehdejší prezident Zeman? Tak ti „čučkaři“ měli samozřejmě pravdu. A tím dnešní „krasojízda“ [novinkami zdaleka nekončí](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid024UjkYm8Ba9nyYGfdUuR8JH8FooHuDffqA6c21j149FCaH3v8zd8txJ5Zda9vD5nul): 
@@ -44836,8 +44875,10 @@ timeline:
         year: "29. října 2023"
         sort: "2023-10-29"
         pictures:
-          - ["2023-10-29-1.jpg", ""]
-          - ["2023-10-29-2.jpg", ""]
+          - ["2023-10-29-1.jpg", "Když konečně dostaneš svůj vysněný Mercedes, ale..."]
+          - ["2023-10-29-2.jpg", "1 500 dronů pro vojáky na Donbase."]
+          - ["2023-10-29-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-29-4.jpg", "Obilné koridory."]
         image: assets/img/timeline/2023-10-29.jpg
         desc: |
           Neděle. Jak funguje nový ukrajinský obilný koridor? Poměrně dobře. Koridorem už propluly desítky nákladních lodí. A to vše díky tomu, že Rusko se nedokáže bezpečně přiblížit k ukrajinským břehům. Nový koridor totiž na rozdíl od Obilné dohody nekopíruje nejkratší trasu do Bosporské úžiny přes širé moře, ale naopak nechává lodě plout blízko západních břehů Černého moře v teritoriálních vodách Ukrajiny, Rumunska a Bulharska, kde je chrání jednak ukrajinské pobřežní baterie, námořní drony, ale také průzkumná letadla NATO. Rusové se tedy aktuálně nemůžou přiblížit k obchodním lodím, aniž by se sami vystavovali nebezpečí. Křižník Moskva může vyprávět. Většina ruských lodí je odsouzena k tomu, aby operovala pouze v jižní a jihovýchodní části Černého moře, a ani tam není vždy v bezpečí. Ukrajinci tak svým novým koridorem dokonale ilustrují, že na Rusko platí jedině síla. Kéž bychom to nemuseli stále připomínat. A teď pár [novinek](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid022HBNZaKDZMyP8S7P9tLAUYcXkZKfTqhBiEfmuBsTzQPRajgJpdejwT2zz2MhXmTvl): 
@@ -44878,8 +44919,10 @@ timeline:
         year: "28. října 2023"
         sort: "2023-10-28"
         pictures:
-          - ["2023-10-28-1.jpg", ""]
-          - ["2023-10-28-2.jpg", ""]
+          - ["2023-10-28-1.jpg", "Ruský Terminátor."]
+          - ["2023-10-28-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-28-3.jpg", "16 ruských vozidel na jediném záběru."]
+          - ["2023-10-28-4.jpg", "Děsivá krása války."]
         image: assets/img/timeline/2023-10-28.jpg
         desc: |
           Fico s Orbánem se na summitu EU dostali pod palbu otázek od ostatních delegátů kvůli svému postoji k válce na Ukrajině a finanční a vojenské pomoci. Ani jeden z nich nedokázal odpovědět na to, jak si přestavují bezpečnost Evropy, když ne realizovanou skrz pomoc Ukrajině. Fico o Ukrajině řekl, že je to nejvíce zkorumpovaná země Evropy, ale následně prohlásil, že nebude blokovat finanční pomoc Ukrajině, pokud se zajistí, že se pomoc nerozkrade. Orbán opět mluvil o tom, že Ukrajina nemůže na bojišti zvítězit. Mimo jednací sály se ani s jedním z dvojice politiků nikdo nechtěl bavit ani fotit. Oba se viditelně stali párii evropské diplomacie. Orbán je na podobné zacházení už nejspíš zvyklý, uvidíme, jak se s ním vypořádá Fico. Každopádně vás určitě zajímají nějaké [novinky](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02rRnppm174FP3WK1UQZUEdFjXjMJkmsRVLguURjQVwQLvvBrj8nB67EtvW99MkJfol), tak pojďme na ně: 
@@ -44920,8 +44963,10 @@ timeline:
         year: "27. října 2023"
         sort: "2023-10-27"
         pictures:
-          - ["2023-10-27-1.jpg", ""]
-          - ["2023-10-27-2.jpg", ""]
+          - ["2023-10-27-1.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-27-2.jpg", "Bývalý ruský tank a jeho současná posádka."]
+          - ["2023-10-27-3.jpg", "Evakuace."]
+          - ["2023-10-27-4.jpg", "Najdi snajpra."]
         image: assets/img/timeline/2023-10-27.jpg
         desc: |
           Projekt „Schemi“ analyzoval satelitní snímky Ruska a konstatuje, že Rusové v posledním roce vystavěli desítky nových závodů po celém Rusku na výrobu letadel a leteckých součástek, helikoptér, dronů i munice. Zároveň prý Rusko obdrželo od Severní Koreje přibližně 350 000 kusů dělostřelecké munice, přičemž celkový objem poskytnuté munice Evropskou Unií Ukrajině je od začátku roku na cca 300 000. Západ tedy marně doufá, že s Ruskem najde diplomatické řešení konfliktu. Rusko investuje masivní prostředky do toho, aby mohlo vést vleklou válku. Ohlušující je také to ticho, z řad prorusky orientovaných politiků a komentátorů, kteří v případě rostoucího ruského zbrojení nemluví o zbytečné eskalaci a maření jednání o případném míru. Nečekaným hlasem rozumu by se tak mohla paradoxně stát Čína. Ta se sice neplánuje účastnit konference na Maltě, zároveň se ale včera nechala slyšet, že je připravena jednat se Spojenými státy o normalizaci vztahů a hledání řešení k celosvětové stabilitě. Číně totiž slabé Rusko mimořádně vyhovuje – ostatně, komu ne! Rusko se kvůli své válce, souvisejícím sankcím a devastaci vlastní ekonomiky postupně stává na Číně zcela závislé. Nicméně ani Čína nestojí o další Severní Koreu ve svém sousedství a Západ je pro ni největším odbytištěm. Je tedy dost dobře možné, že to bude partnerství Čína a Západu, které přinese konec války na Ukrajině. Vojenské řešení bohužel stále není v dohlednu. K tomu by muselo dojít k zásadnímu průlomu na frontě. A tady bude hrát roli úspěch ukrajinských mariňáků u Chersonu. Ale o jednotlivých frontách více v [dnešním přehledu](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0PRcGd3y94Ze8Pni9rw39PmFBkf67tA4PckE8LsPrxDQ68sERfpY4JYNoCCGY61gLl): 
@@ -44963,10 +45008,10 @@ timeline:
         year: "26. října 2023"
         sort: "2023-10-26"
         pictures:
-          - ["2023-10-26-1.jpg", ""]
-          - ["2023-10-26-2.jpg", ""]
-          - ["2023-10-26-3.jpg", ""]
-          - ["2023-10-26-4.jpg", ""]
+          - ["2023-10-26-1.jpg", "Bradley u Avdijivky."]
+          - ["2023-10-26-2.jpg", "Stinger."]
+          - ["2023-10-26-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-26-4.jpg", "Ládování Bohdany."]
         image: assets/img/timeline/2023-10-26.jpg
         # https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0m5bDuaDfcgSDxLprGE9kRwDAo3z5EcaxxZ4dhbktdrSheRtmmgcYpLjyfbRBuVaxl
         desc: |
@@ -45012,8 +45057,10 @@ timeline:
         year: "25. října 2023"
         sort: "2023-10-25"
         pictures:
-          - ["2023-10-25-1.jpg", ""]
-          - ["2023-10-25-2.jpg", ""]
+          - ["2023-10-25-1.jpg", "Sibiřský prapor na cvičišti."]
+          - ["2023-10-25-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-25-3.jpg", "Veterán po návratu k manželce a dceři."]
+          - ["2023-10-25-4.jpg", "Burjat se svým zbrusu novým tankem T-55."]
         image: assets/img/timeline/2023-10-25.jpg
         desc: |
           Zatímco Rusové vrhají další a další techniku a živou sílu na bojiště u Avdijivky, objevily se zprávy o prvních zničených útočných skupinách tvořených starými známými – wagnerovci. Ukrajinci také obnovili svou ofenzivu na jihu Bachmutu, u Novoprokopivky a v neposlední řadě na levém břehu Dněpru, kde údajně probíhají boje u další obce a Rusům se stále nedaří Ukrajince vytlačit zpátky za řeku. Ukrajinci podle ruských kanálů využili hustou mlhu posledních několika dní, aby převezli přes řeku další jednotky a ty teď dělají Rusům velké starosti. A co se děje dalšího? [Tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0yDbrwrvAq8BCsBrVU5Vm3gzqUAhPcyfZkCQ7w4QUxnvSwUbDkCxG3U7rurqzP2rml): 
@@ -45057,8 +45104,10 @@ timeline:
         year: "24. října 2023"
         sort: "2023-10-24"
         pictures:
-          - ["2023-10-24-1.jpg", ""]
-          - ["2023-10-24-2.jpg", ""]
+          - ["2023-10-24-1.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-24-2.jpg", "Z budovy v Mariupolu zůstala stát jen výtahová šachta."]
+          - ["2023-10-24-3.jpg", "Pomoc míří na frontu."]
+          - ["2023-10-24-4.jpg", "Aktualizované ruské ztráty."]
         image: assets/img/timeline/2023-10-24.jpg
         desc: |
           Rusům se po téměř dvou týdnech bezhlavých útoků podél Avdijivky podařilo vytlačit Ukrajince z vyvýšených pozic na skládce na sever od města. Pozice ale nedokáží držet kvůli ukrajinské dělostřelecké palbě, a tak se z kopce stala šedá zóna. Ukrajinci naopak provedli protiútok na jihu ve směru na Pisky, kde vytlačili Rusy z některých dříve dobytých pozic. Ukrajinci k Avdijivce podle dostupných videí přesunuli některou západní techniku, jako jsou bojová vozidla Bradley. Rusům se tedy částečně daří to, co si nejspíš předsevzali: vázat k Avdijivce techniku, kterou by Ukrajinci mohli využít k průlomu. Pořád ale převažují názory, že cena, kterou za to Rusové platí, není ospravedlnitelná. Ale proč je odrazovat! Pojďme proletět [aktuality](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid03Hw3wBnRaPSnHFo7L3ebUQmWC8DR8Kf2gqKU37yi6LK5ricxZTKPFKrv1rLiR96wl): 
@@ -45097,8 +45146,10 @@ timeline:
         year: "23. října 2023"
         sort: "2023-10-23"
         pictures:
-          - ["2023-10-23-1.jpg", ""]
-          - ["2023-10-23-2.jpg", ""]
+          - ["2023-10-23-1.jpg", "Bradley na frontě."]
+          - ["2023-10-23-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-23-3.jpg", "Piloti dronů."]
+          - ["2023-10-23-4.jpg", "Sencov po zranění na frontě."]
         image: assets/img/timeline/2023-10-23.jpg
         desc: |
           „Sunk cost fallacy“ neboli tzv. „(sebe)klam utopených nákladů“. Situace, kdy člověk pokračuje v nějaké činnosti, protože do ní už investoval spoustu času, energie a prostředků, přestože náklady na pokračování v činnosti dalece převyšují potenciální zisk. Tak by se daly popsat ruské útoky kolem Avdijivky. Cena, kterou za ně Rusko platí, je v jakékoliv jiné armádě naprosto neospravedlnitelná. Rusko ale není „jakákoliv armáda“. Je to armáda autoritářského státu a jako taková se řídí více propagandou než vojenskou logikou. Nedělejme si ale iluze o tom, že Ukrajinci neplatí za obranu města nepříjemnou cenu. Válčit beze ztrát, zejména tváří v tvář tak masivním útokům, jednoduše nejde. Důležitý je ale poměr ztrát. A ten se Ukrajincům daří držet příznivý. Rusko ztratilo u Avdijivky podle některých odhadů už minimálně 200 těžkých strojů (vizuálně potvrzeno) a necelý tisíc vojáků zůstal ležet na okolních polích. Raněných pak je několikanásobně více. A co za to Rusko získalo? Zhruba 1,5 km dlouhý a 1 km široký úsek, který – jak sami píší – bude těžké udržet. Přesto útoky pokračují i dnes a nejspíš ještě chvíli budou. A je možné, že i Avdijivka – tak jako Bachmut – jednou padne. Zatím se to ale nezdá pravděpodobné, a pokud ano, Rusko za to ještě několikrát tvrdě zaplatí. Nicméně pojďme se podívat, [co dalšího se stihlo udát](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0AmpkP9hv9d4NKoZnxaKuMV43LZQ13ZGwzdtmrinT8cHGU3piTTVb1P37sQ2MYTVkl): 
@@ -45143,8 +45194,10 @@ timeline:
         year: "22. října 2023"
         sort: "2023-10-22"
         pictures:
-          - ["2023-10-22-1.jpg", ""]
-          - ["2023-10-22-2.jpg", ""]
+          - ["2023-10-22-1.jpg", "Co si asi myslí ti, co jedou v druhé vlně?"]
+          - ["2023-10-22-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-22-3.jpg", "Na cvičišti."]
+          - ["2023-10-22-4.jpg", "Po akci."]
         image: assets/img/timeline/2023-10-22.jpg
         desc: |
           Vyšetřovatelé z Finska podezírají z poškození podmořské infrastruktury v Baltském moři nákladní loď Newnew Polar bear plující pod hongkongskou vlajkou. Podle dat polohovacích služeb loď vyplula z ruského přístavu v Petrohradu a následně plula kolem obou míst, kde došlo k poškození jak estonsko-finských, tak estonsko-švédských sítí jen krátce před prvními hlášenými výpadky. Ihned se proto objevili spekulace o zapojení Číny do konfliktu, nicméně etiketa ne vždycky odpovídá obsahu. Polar Bear je sice lodí, kterou provozuje společnost Newnew registrovaná v Číně a zajišťující nákladní dopravu pouze mezi Čínou a Ruskem, vlastníkem firmy je ale ruský dopravní koncern Torgmoll se sídlem v Moskvě. S Čínou má tedy loď pouze formální a obchodní vazby, loď ale provozuje Rusko. Jak s informací naloží státy NATO, mě bude hodně zajímat. Nejspíš ale dojde zase jen z nějakému slovnímu plácnutí po zápěstí. Takže pojďme na [nedělní aktuality](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid025FWViGXfy8f2Fj2orj7FT8Pz7s65qw7kAqsgCcUSoUeGKzSNqJDRaF8LfzjEHvnil):
@@ -45192,8 +45245,10 @@ timeline:
         year: "21. října 2023"
         sort: "2023-10-21"
         pictures:
-          - ["2023-10-21-1.jpg", ""]
-          - ["2023-10-21-2.jpg", ""]
+          - ["2023-10-21-1.jpg", "Lazaret."]
+          - ["2023-10-21-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-21-3.jpg", "Noční práce PVO."]
+          - ["2023-10-21-4.jpg", "Závoz pečiva zbývajícím obyvatelům Avdijivky."]
         image: assets/img/timeline/2023-10-21.jpg
         desc: |
           Na levém břehu Dněpru poblíž Chersonu pokračuje velmi nepřehledná situace, nicméně i ruští blogeři přiznávají, že Ukrajinci drží pozice na několika místech za řekou. Jedno z míst má být vesnička Krynky, kterou v minulých dnech opakovaně bombardovalo ruské letectvo. Ukrajincům se ale podle blogera Romanova podařilo evakuaovat raněné a dostat přes řeku zpátky další posily. Ukrajincům se také podle videí přímo od Rusů podařilo zasáhnout dělostřeleckou palbou vozidla ruských mariňáků na silnici poblíž obce Olešky. Operace tedy v oblasti dál probíhají, jen je těžké správně interpretovat jejich rozsah a postup kvůli informačnímu embargu. Ale to není jediný úsek fronty, kde se bojuje. Z jiných naopak informace máme. Pojďme se [na ně podívat](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid036oH7UQP9pUSRijtNCzpoij2R1EEzocNuWCYbMr5NpLswdp7jyYn3nivwNR4c8wjWl):  
@@ -45228,8 +45283,10 @@ timeline:
         year: "20. října 2023"
         sort: "2023-10-20"
         pictures:
-          - ["2023-10-20-1.jpg", ""]
-          - ["2023-10-20-2.jpg", ""]
+          - ["2023-10-20-1.jpg", "Aktualizované... ehm... cože?"]
+          - ["2023-10-20-2.jpg", "Evakuace."]
+          - ["2023-10-20-3.jpg", "Část ztrát ruské techniky, které se podařilo geolokovat z dostupných fotek a videí."]
+          - ["2023-10-20-4.jpg", "V Irpini našli ve stromě uvízlý nevybuchlý minometný granát."]
         image: assets/img/timeline/2023-10-20.jpg
         desc: |
           I dnes pokračují ruské výpady v okolí Avdijivky a i dnes pokračují masivní ztráty v ruských řadách. Pokud čísla ukrajinského štábu ilustrují správně tempo ztrát, pak dnešek značí hned dva rekordy v denním přírůstku. Ke ztrátám u Avdijivky (až 900 ruských vojáků) se totiž přidaly také ztráty od Lymanu, kde se Rusové pokusili o nový výpad, který (alespoň prozatím) skončil podobnou katastrofou. Nejsmutnější na celém ruském plánu je, že nejspíš nemá žádný vojenský, ale pouze propagandistický význam. Rusko už delší dobu nezaznamenalo nic, co by se dalo označit za úspěch, a tak chtělo dobýt některé menší město ještě před přicházející zimou, aby mohlo ruskému publiku dodat potřebnou motivaci a morální podporu. Hodně štěstí všem ruským propagandistům, kteří budou muset současné fiasko spinovat do pozitivního světla. A teď [pár novinek](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid023vWqxvAMnkszM2HurWFo2fBxTiRC58Un491NBi5qMbS8iXQTP66A3CEiJ2HhcWjZl): 
@@ -45267,8 +45324,10 @@ timeline:
         year: "19. října 2023"
         sort: "2023-10-19"
         pictures:
-          - ["2023-10-19-1.jpg", ""]
-          - ["2023-10-19-2.jpg", ""]
+          - ["2023-10-19-1.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-19-2.jpg", "U Avdijivky."]
+          - ["2023-10-19-3.jpg", "Pomocník."]
+          - ["2023-10-19-4.jpg", "Avdijivka - Krasnohorivka."]
         image: assets/img/timeline/2023-10-19.jpg
         desc: |
           Rusové dnes znovu útočili na pozice kolem Avdijivky a opět utrpěli těžké ztráty. Na severu města u Krasnohorivky se navíc podle některých zdrojů podařilo vytlačit Rusy zpět z některých pozic, které při svých bezhlavých výpadech obsadili. Podle fotek a videí už Rusové u Avidjivky přišli nejméně o 63 kusů těžké techniky, ve skutečnosti nejspíš o mnohem více. Zajímavý vývoj nabral také ruský útok ve směru na Kupjansk, o kterém se stále více mluví jako o pouhém falešném výpadu s cílem odvést pozornost od Avdijivky (která Ukrajince skutečně překvapila). Ukrajinským silám se údajně podařilo přejít do protiútoku, vytlačit Rusy ze Synkivky a zatlačit je zpět k obci Lyman Peršij, odkud zdejší ruská ofenziva začínala. Vše je ale potřeba brát s rezervou kvůli informačnímu embargu, které při probíhajících akcích stále platí. Takže pojďme na [celkový kontext](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02DgzDhgh9ZYamVKzieowaQQfFt1WnHedgzozq6RSFGAnLPAm2yrjTzLksPCbaK9HGl): 
@@ -45310,10 +45369,10 @@ timeline:
         year: "18. října 2023"
         sort: "2023-10-18"
         pictures:
-          - ["2023-10-18-1.jpg", ""]
-          - ["2023-10-18-2.jpg", ""]
-          - ["2023-10-18-3.jpg", ""]
-          - ["2023-10-18-4.jpg", ""]
+          - ["2023-10-18-1.jpg", "Průzkumníci."]
+          - ["2023-10-18-2.jpg", "Slavjansk."]
+          - ["2023-10-18-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-18-4.jpg", "Situace u Chersonu podle Rybáře."]
         image: assets/img/timeline/2023-10-18.jpg
         desc: |
           Ruský vojenský bloger „Rybář“ informoval, že Ukrajinci překročili Dněpr poblíž Antonivky u Chersonu s nejméně dvěma pluky a podařilo se jim proniknout ke dvěma z přilehlých obcí. Vesnice Pojma je podle některých kanálů dokonce už pod ukrajinskou kontrolou. Zároveň se má chystat další překročení řeky více na sever. Akci potvrzují i ukrajinské kanály, které už před pár dny naznačovaly, že se něco chystá, ale odmítaly poskytnout detaily s odvoláním na utajení. Útok nepřímo potvrzují také informace, že Rusové se pokusili zasáhnout koncentraci jednotek poblíž Chersonu pomocí raket a dělostřelectva. Nyní tedy můžeme považovat za fakt, že regulérní ukrajinské jednotky působí na levém břehu Dněpru. Nejde tentokrát jen o speciální jednotky, jako tomu bylo doposud. Neexistují sice spolehlivé informace o celkové síle a zapojené těžké technice, ale z reakcí na ruských kanálech se dá tušit, že berou útok jako velmi vážný. Co naopak víme, je, že ruské řady tu v posledních týdnech značně prořídly, protože Rusko odvolalo část posádek na obranu záporožské fronty. Objevují se také informace, že Rusové urychlují opevňování Krymu a přístupových cest, protože předpokládají, že nedokáží udržet kontrolu nad okupovaným Jihem Ukrajiny. Překročení řeky bylo nevyhnutelné, teď je třeba držet palce, aby se podařilo předmostí udržet. A teď pár [dalších novinek](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid037EirVT38vqZYRwq8Qg47UYmPSwUkT15X1MVh4SninyYaFNtTKQcin44FqmhqjQ1Gl):
@@ -45346,8 +45405,10 @@ timeline:
         year: "17. října 2023"
         sort: "2023-10-17"
         pictures:
-          - ["2023-10-17-1.jpg", ""]
-          - ["2023-10-17-2.jpg", ""]
+          - ["2023-10-17-1.jpg", "Bohdan z horské brigády."]
+          - ["2023-10-17-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-17-3.jpg", "Duchové Bachmutu chystají svoje nářadí."]
+          - ["2023-10-17-4.jpg", "Zbytky rakety na letišti v Berďansku."]
         image: assets/img/timeline/2023-10-17.jpg
         desc: |
           Ukrajinci v noci na dnešek zasáhli hned dvě ruská vojenská letiště. Jedno v přístavním Berďansku, druhé poblíž Luhansku. Zprávy o úderu přicházely postupně celý den. Nejprve o něm informoval ruský kanál o letectví Fighterbomber, který už ráno napsal, že ruská letiště zažila jeden z nejvíce devastujících úderů za celou „speciální vojenskou operaci“. Poté se začala objevovat první videa ukazující právě na Berďansk a Luhansk, ze kterých bylo zřejmé, že úder byl opravdu masivní. Útok později potvrdily i ukrajinské kanály. Co tedy dosud víme? Obě letiště byla zasažena pomocí raket a podle fotografií zbytků munice pořízených Rusy přímo na letišti šlo nejspíš o vůbec první použití amerických raket ATACMS ukrajinskou armádou – varianty s kazetovou hlavicí. Poškozeno bylo nejméně 9 strojů, převážně helikoptér Ka-52, což by znamenalo ztrátu techniky za více než sto miliónů dolarů, ruské kanály ale naznačují, že ztrát na technice bylo dokonce více a zároveň mluví i o ztrátách v řadách leteckého personálu a zničené uskladněné munici. Výbuch muničního skladu ostatně potvrzují i videa. Pokud skutečně šlo o rakety ATACMS, pak jsou nyní v dostřelu ukrajinských sil veškeré ruské základny na okupovaných územích Ukrajiny. A podle paniky, která aktuálně vládne na ruských vojenských kanálech, jsou si toho Rusové dobře vědomi. A tím dnešní krasojízda nekončí. Více [tady](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid025GGgnGyVRt1oWz8PDNstEG6fKGVDMh4EYT41gNPmBfexmvD4mo3uD4vjW8FadXY9l): 
@@ -45381,8 +45442,10 @@ timeline:
         year: "16. října 2023"
         sort: "2023-10-16"
         pictures:
-          - ["2023-10-16-1.jpg", ""]
-          - ["2023-10-16-2.jpg", ""]
+          - ["2023-10-16-1.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-16-2.jpg", "Azov na cvičišti."]
+          - ["2023-10-16-3.jpg", "Rusové si udělali selfie u svého tanku T-90M."]
+          - ["2023-10-16-4.jpg", "Ukrajinské BMP."]
         image: assets/img/timeline/2023-10-16.jpg
         desc: |
           Asi žádný kus moderní technologie neproměnil současná bojiště tolik jako malé komerční drony. Civilní kvadrokoptéry shazující minometné i jiné granáty se poprvé ve větší míře objevily v Myanmaru, kde je rebelové začali používat proti tamější vojenské juntě. Masové rozšíření ale přišlo až s válkou o Ukrajinu. Ukrajinci se na nový typ boje adaptovali jako první díky mimořádné vynalézavosti, Rusům několik měsíců trvalo, než začali s Ukrajinci držet krok. Nyní už ale na obou stranách existují desítky různých typů dedikovaných modelů dronů pro podobné účely a desítky úprav komerčních dronů pro shazování nejrůznější munice nebo kamikadze nálety. A zkušenosti z Ukrajiny se propsaly i do útoku Hamásu na Izrael, kdy se teroristům podařilo zničit jeden z nejlepších tanků světa – izraelský tank Merkava IV – pomocí hlavice od RPG shozené z dronu (spekuluje se Hamás měl za poradce právě Rusy). Jelikož tanky mají obecně nejmíň chráněný právě vršek, protože jsou konstruované, aby odolaly zásahům z pozemních systémů, současné konflikty nejspíš zásadním způsobem ovlivní budoucí design vozidel. Není totiž udržitelné, aby dron za několik tisíc korun dokázal bez větších problémů zničit stroj za stovky miliónů. Izraelci už podle posledních fotek instalují na tanky – opět na základě zkušeností z Ukrajiny – protidronové klece, se kterými jako první přišli Rusové, kteří doufali, že je ochrání před americkými Javeliny. Mezitím mají na Ukrajině drony mimořádně plodné týdny. Ale o tom víc v [dnešním souhrnu](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid033HP1jNpDg5pj4HiSFjjgKkwvYV1ue8biM7aSufQ8EzXMHVR8LpDBaevNz5B6QVzUl): 
@@ -45421,8 +45484,10 @@ timeline:
         year: "15. října 2023"
         sort: "2023-10-15"
         pictures:
-          - ["2023-10-15-1.jpg", ""]
-          - ["2023-10-15-2.jpg", ""]
+          - ["2023-10-15-1.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-10-15-2.jpg", "Situace u Avdijivky."]
+          - ["2023-10-15-3.jpg", "Ukrajinský M113."]
+          - ["2023-10-15-4.jpg", "Fandění nároďáku v zákopu, zatímco kolega podniká nálet dronem."]
         image: assets/img/timeline/2023-10-15.jpg
         desc: |
           Na sítích se kvůli ruské ofenzivě u Avdijivky a Kupjansku opět objevují videa, na kterých rodinní příslušníci mobilizovaných mužů prosí ruské představitele, aby sjednali nápravu. Mobilizovaní prý měli sloužit v týle, zatímco je velení posílá do útoků, kde trpí obří ztráty. Zajímavé je, že ze situace neviní přímo nejvyšší vedení Ruska, ale velitele na nižších instancích, vše považují za chybu nebo svévolnost v rozhodování přímo na frontě a dožadují se, aby Putin nebo Šojgu sjednali nápravu. Přitom je to pravděpodobně právě Putin a Šojgu, kdo rozhodl o tom, že jejich kluky posílají na jistou smrt v rámci taktiky lidských vln. A pokud o tom nerozhodli přímo tihle dva, pak minimálně vytvořili systém, kde je toto normální. A v Rusku se nic nezmění, dokud si běžní občané budou myslet, že car je neomylný, zatímco jeho chybující podřízení jsou důvodem všeho zlého, co se děje. Každopádně se pojďme podívat, [co dalšího se stalo](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0B2LwwkgwDyt9ez3Rma3iRD5sBN5a1wfFZPYg76yCDNKNUzwEc1pUvX8fmM1GuQF7l): 
@@ -45466,6 +45531,8 @@ timeline:
         pictures:
           - ["2023-10-14-1.jpg", ""]
           - ["2023-10-14-2.jpg", ""]
+          - ["2023-10-14-3.jpg", ""]
+          - ["2023-10-14-4.jpg", ""]
         image: assets/img/timeline/2023-10-14.jpg
         desc: |
           Putin popřel, že by Rusko stálo za poškozením podmořských sítí mezi Finskem a Estonskem. A měl u toho skončit. Poté ale ještě dodal, že neměl o existenci takových sítí ani tušení, a následně nabídl jako vysvětlení jakési neexistující zemětřesení. Skoro jako dítě, které něco provedlo, a tak si vymýšlí pohádky, aby se zbavilo viny. Jedním z aktérů, který Putinovo vysvětlení nebere, je Británie. Ta proto posílá 20 000 vojáků na základny NATO v severní Evropě jako odstrašující sílu, a zároveň pošle skupinu lodí a letadel na ochranu kritické infrastruktury před dalšími případnými „nehodami“. Strategie „na hrubý pytel – hrubá záplata, je beztak ta jediná, které diktátoři rozumí. I tahle záplata je ale přinejhorším plátěná. A teď [novinky](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02qiHPXWgwATqQ6THgP44M2WdT4KcxKEQ62N35keN6cxm1j8cuaQP8uxSwKQ9L2SRol): 
