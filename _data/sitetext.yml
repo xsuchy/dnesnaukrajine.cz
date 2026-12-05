@@ -38,6 +38,41 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Sobota" 
+        year: "5. prosince 2026"
+        sort: "2026-12-05"
+        pictures:
+          - ["2026-12-05-1.jpg", "Po ruském náletu."]
+          - ["2026-12-05-2.jpg", "Operace Velryba."]
+          - ["2026-12-05-3.jpg", "Mínus ruský muniční závod."]
+          - ["2026-12-05-4.jpg", "Kosťantynivka, situace."]
+        image: assets/img/timeline/2026-12-05.jpg
+        podcast: "2026-12-05.mp3"
+        desc: |
+          Pár hodin po tom, co Evropa, NATO, Ukrajina a Spojené státy slavnostně oznámily, že jsou „plně sjednoceni a plně připraveni na mírové rozhovory“, poslali Rusové v pravé poledne dva útočné drony Molnija na Majdan umělců v centru Záporoží. Ne na elektrárnu, už vůbec ne na vojenskou základnu nebo na sklad munice. Na lidi, kteří se fotili u právě vztyčeného vánočního stromu. Výsledkem je pět zraněných, mezi nimi dvouletá dívka, její bratr, kterému ještě není rok, a jejich matka. Obě děti skončily v nemocnici. „Úmyslný, podlý, brutální a naprosto cynický ruský úder,“ napsal Zelenský a zveřejnil video z CCTV kamery, které úder zachytilo. Rusko je teroristický stát. A tuhle výchozí pozici pro případná jednání Moskva potvrzuje dennodenně – i bez jediného diplomata. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid031AWQoDFieQZoKBghzU19zWxgjhVT38u1bZTG5Yxdqsv9t6wfkde1cFNG5yAu9Hpkl):
+        detail: |
+          - V pátek se virtuálně sešli idioti Jared Kushner a Steve Witkoff s poradci pro národní bezpečnost zemí E5, tedy Francie, Německa, Itálie, Polska a Británie, dále s představiteli EU a NATO, s ukrajinským vyjednávacím týmem a s velitelem amerického Evropského velitelství generálem Alexusem Grynkewichem. Evropská komise společně s Ukrajinou vyzvala Moskvu, aby konečně stanovila datum pro jednání. Odpovědí byl dnešní vzkaz Dmytra Peskova, že Evropané si nejdřív musí vyjasnit vlastní pozici, než Kreml připustí změnu formátu vyjednávání. Nabídka přijet do Moskvy podle něj stále platí, jenže Evropané vysílají „málo konstruktivních signálů“. Oporu si Kreml našel v nedávném podvrhu „přepisu“ telefonátu Emmanuela Macrona s britským premiérem Andym Burnhamem, v němž oba plánují protahovat válku do roku 2029 a blokádu Kaliningradu a Krymu. Lavrov v reakci oznámil, že s Evropany „nevidí smysl“ vyjednávat. Falzifikát z anonymního účtu jako důvod vyloučit celý kontinent z jednání o jeho vlastní bezpečnosti je dokonalá ilustrace úrovně současné kremelské „diplomacie“.
+          - Noc a ráno patřily jednomu z větších kombinovaných úderů posledních dnů. Podle vzdušných sil Rusko mezi 18:30 v pátek a 10:00 v sobotu vypustilo 25 střel s plochou dráhou letu Ch-101, 123 útočných dronů, z toho 105 v proudové verzi, a k tomu balistiku Iskander-M, S-400 a Cirkon. Do deseti hodin dopoledne obrana sestřelila všech 25 střel a 92 dronů. Podíl na tom měli piloti F-16, skupiny PVO i mobilní palebné skupiny. Balistika ale na několika místech proletěla. V kyjevském Dniprovském rajónu dostalo zásah šest soukromých domů, jedno tělo našli záchranáři pod sutinami, druhý člověk zahynul na ulici. Dvanáct zraněných v tomto rajónu zahrnuje dva šestnáctileté chlapce, v ranních hodinách přibylo dalších šest zraněných, tři z nich jsou v nemocnici. Fotografie z dnešního Kyjeva vydá za víc slov než celý report: kluk držící úlomek rakety S-400 před domem, do kterého uhodila.
+          - Satelitní snímky ukazují, že ruské základny se opět plní technikou. Novinář Radia Svoboda Mark Krutov zveřejnil srovnání záběrů 109. arzenálu Hlavní raketové a dělostřelecké správy u Irkutsku a dalšího objektu v Altajském kraji. U irkutského arzenálu jsou na snímcích z 2. prosince proti únoru 2025 vidět nové i repasované raketomety a bojová vozidla pěchoty, altajská základna byla v srpnu 2024 téměř prázdná a dnes je zaplněná tanky a bojovými vozidly pěchoty. Podle analytiků tam mohlo přibýt až 300 kusů techniky. Reuters zároveň popsal rozšiřování pěti ruských vojenských objektů u finských a norských hranic, včetně vykácení lesa o rozloze asi 116 fotbalových hřišť u obce Novaja Vilga v Karélii a tří nových budov u Petrozavodsku, které by podle analytiků mohly být muničními bunkry. Vyprazdňování ruských skladů tak nebyl trvalý stav, jen přechodná fáze.
+          - Výsadkové síly zveřejnily, jak dopadla desetiměsíční operace Kyt (Velryba) na Oleksandrivském směru, při níž osvobodily 37 obcí v Dnipropetrovské, Doněcké a Záporožské oblasti a otevřely nový velkonovosilkovský směr. Poprvé v této válce tam Ukrajinci použili taktiku podvodních mostů: vojáci 33. samostatného inženýrského pluku postavili přechody pod hladinou, po nichž vozili munici, potraviny, pitnou vodu i techniku, a Rusové podle velení žádný z nich neodhalili. Velitel výsadkových sil Oleh Apostol uvedl, že operace stála ruskou armádu asi 16 tisíc mužů.
+          - Čtyřicet zemí a Evropská unie se v Paříži dohodly, že přitlačí na ruskou stínovou flotilu. Chystá se víc zastavování, kontrol a vstupů na podezřelá plavidla a sankce mají dopadnout i na námořní služby, pojistitele, kapitány a registry vlajek. Francouzský ministr zahraničí Jean-Noël Barrot zároveň doufá, že 22. sankční balíček EU, mířící i na dodávky dieselu a benzinu do Ruska, projde do konce roku. Zatím má Británie na seznamu 655 tankerů a EU 677, přesto sankcionovaná plavidla v říjnu odvezla 69 procent ruského námořního exportu ropy.
+          - U Záporožské jaderné elektrárny dnes vstoupilo v platnost deváté lokální zastavení palby zprostředkované Mezinárodní agenturou pro atomovou energii. Na severním břehu Dněpru začaly opravy linky 330 kV Ferosplavna-1 a elektrárna by se tak mohla vrátit k externímu napájení. Ředitel agentury Rafael Grossi připomněl, že jde o největší jadernou elektrárnu v Evropě. 
+          - Ukrajina nebyla pozvána na summit G20, který se koná 14. a 15. prosince v Miami. Potvrdilo to velvyslanectví ve Washingtonu pro Voice of America. Rusko na summitu zastoupí ministr zahraničí Sergej Lavrov, Putin podle Trumpa nepřijede. Zelenskyj přitom dřív říkal, že je připraven se s Putinem v Miami sejít.
+          - V Charkovské oblasti muselo Ukrenergo po zásahu infrastruktury přejít na havarijní odstávky. Dva zaměstnanci energetické firmy byli zraněni při útoku ve Vinnycké oblasti. V samotném Kyjevě jsou lidé bez světla v průměru 9,3 hodiny denně, podle skupiny od 7,5 do 11,5 hodiny. Prosinec teprve začal.
+          - Terčem ranního úderu byl Kaniv v Čerkaské oblasti a konkrétně jeho vodní elektrárna. Poškozena je infrastruktura a provoz po hrázi na silnici R-09, tedy po jedné z přepravních tepen přes Dněpr, byl zastaven. Kanivská vodní elektrárna přitom nemá žádný vojenský účel. 
+          - Ve Verchovné radě se objevil návrh zákona, který by lidem, kteří odslouží vojenskou službu před 25. rokem, přiznal odklad opakované mobilizace bez jejich souhlasu a zároveň upravil podmínky uvolňování vojáků vychovávajících děti se zdravotním postižením.
+          - Operátoři dronů 426. samostatného pluku bezpilotních systémů námořní pěchoty zničili na okupovaném Krymu vzácnou ruskou stanici elektronického boje R-378A Tobol. Ta slouží k vyhledávání ukrajinských radiových sítí a k jejich rušení.
+          - Ruská letecká puma zasáhla a zbortila podzemní školu v Záporoží. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1034872598100875439)
+          - [Ruský úder na vánoční strom ](https://pixelfed.cz/p/dnesnaukrajine/1034871275799283875)
+          - [Po úderu](https://pixelfed.cz/p/dnesnaukrajine/1034871298924021924)
+          - [Překvápko](https://pixelfed.cz/p/dnesnaukrajine/1034871346693675173)
+          - [Mínus Shahed](https://pixelfed.cz/p/dnesnaukrajine/1034871377376114854)
+          - [Mínus ruská kolona](https://pixelfed.cz/p/dnesnaukrajine/1034871765022951592)
+          - [Ruský nálet na servis](https://pixelfed.cz/p/dnesnaukrajine/1034871783945939113)
+          - [Dělostřelci pod útokem dronu](https://pixelfed.cz/p/dnesnaukrajine/1034871831598946474)
+          - [Viktor v akci](https://pixelfed.cz/p/dnesnaukrajine/1034871849207171243)
       - title: "Pátek" 
         year: "4. prosince 2026"
         sort: "2026-12-04"
