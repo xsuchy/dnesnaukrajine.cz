@@ -38,6 +38,36 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Neděle" 
+        year: "6. prosince 2026"
+        sort: "2026-12-06"
+        pictures:
+          - ["2026-12-06-1.jpg", "Na běloruské hranici."]
+          - ["2026-12-06-2.jpg", "Rusové zasáhli evakuační vozidlo."]
+          - ["2026-12-06-3.jpg", "Drapatyj má nové frčky."]
+          - ["2026-12-06-4.jpg", "Ruské děti se učí ovládat drony."]
+        image: assets/img/timeline/2026-12-06.jpg
+        podcast: "2026-12-06.mp3"
+        desc: |
+          Ukrajinská armáda si k vlastním narozeninám nadělila úder na Moskvu. Den ozbrojených sil Ukrajiny, který připadá na 6. prosince, začal tím, že se k Moskevské oblasti podle primátora Sergeje Sobjanina vydalo 484 dronů. Ruské ministerstvo obrany mluví o 417 zneškodněných ukrajinských dronech nad dvanácti regiony a okupovaným Krymem, konkrétně nad Belgorodskou, Brjanskou, Kalužskou, Orlovskou, Tulskou, Smolenskou, Kurskou, Rjazaňskou, Tverskou, Nižněnovgorodskou, Vladimirskou a Moskevskou oblastí. Čím víc dronů Moskva „sestřelí“, tím zajímavější bývají následné požáry. Hlavním cílem noci byl Redkinský pokusný závod v Tverské oblasti, asi 130 kilometrů severně od Moskvy, který vyrábí chemické komponenty paliva pro řízené střely Ch-55 a Ch-101, chemii pro motory na pevné pohonné hmoty a přísady do nafty a leteckého petroleje. Monitorovací kanál Exilenova+ hlásil z okolí závodu nejméně deset výbuchů, analytici lokalizovali požár přímo v areálu. Závod je na sankčních seznamech Ukrajiny, EU i Británie a ukrajinské drony ho zasáhly už 9. října. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0XUU13hwWze4LYzrvmbLVjDajT9KP8xnhnT6TDS8SYjTmDmJaRxt3aAfXtK9gq4tsl):
+        detail: |
+          - Zelenskyj si Den ozbrojených sil vybral jako příležitost skládat účty. Ukrajinská armáda podle něj letos osvobodila 875 kilometrů čtverečních území a 37 obcí v Dněpropetrovské, Doněcké a Záporožské oblasti, Rusko trvale přišlo o 29 letadel a podle vnitřních ruských dokumentů, které získala ukrajinská rozvědka, si Moskva své vlastní ztráty vyčísluje na 1,7 milionu lidí. „Ruské úspěchy existují jen v hlášeních na Putinově stole, ne na frontě a ne ve skutečném životě,“ řekl Zelenský. Zmínil také, že první švédské Gripeny mají přiletět na začátku roku 2027. Ukrajina je podle něj první zemí, která vede bojové operace s pozemními robotickými systémy a používá je k boji, zásobování i evakuaci, a že ukrajinští instruktoři dnes školí vojáky z členských států NATO i ze zemí Blízkého východu a Perského zálivu. Vojákům rozdal státní vyznamenání, velitelům jednotek bojové prapory a stuhy za odvahu, pěti důstojníkům nové hodnosti. Vrchní velitel Mychajlo Drapatyj je nově generálporučík. 
+          - Rusko v noci vypustilo na Ukrajinu 127 úderných dronů typu Shahed, k nim i Gerbery a Parodije. Protivzdušná obrana do půl osmé ráno sestřelila nebo potlačila 117 strojů, z toho 43 proudových, zásahy hlásí šest míst a padající trosky dalších pět, a útok ještě dopoledne pokračoval. V Záporoží ruské řízené pumy rozbily byty v pátém a šestém podlaží výškového domu, zničily jeden rodinný dům a poškodily další i druhý panelák. Zraněných je čtyřiadvacet včetně čtyř dětí, jednadvacet lidí potřebovalo pomoc krizových psychologů. V centru Kropyvnyckého hořely obchodní prostory, v Prylukách v Černihivské oblasti skladová budova a střecha obchodního centra, další požár vypukl v podniku v Černihivském rajónu. V Pyriatynu v Poltavské oblasti zasáhl dron obytný dům a zranil tři lidi včetně dítěte, v Ivano-Frankivsku vzniklo na druhém podlaží čtyřsetmetrové ohniště a dva lidé byli zraněni. 
+          - Premiér Serhij Koreckyj v rozhovoru pro DW nevyloučil ani ten nejhorší scénář. Na otázku, zda vláda počítá s variantou, že Ukrajina bude rozdělená po Dněpru, odpověděl: „Neuvažovat o nejkritičtějším scénáři v pátém roce plnohodnotné války je bezpochyby nerozumné. Takže máme různé scénáře, zvažujeme různé scénáře a na různé scénáře se připravujeme.“ Rusko podle něj systematicky míří na mosty přes Dněpr, aby přerušilo spojení mezi břehy, konkrétní plán opatření existuje, ale žádný jediný prostředek, který by mosty ochránil, podle premiéra není. Počet ruských úderů prý výrazně vzrostl a Ukrajina má nedostatek protivzdušné obrany, i když podíl zásahů navzdory většímu počtu raket a dronů klesá. Vláda sází na drony-interceptory a v nejhorším případě na hromadnou dopravu, barže a provizorní přechody. 
+          - Zelenskyj v rozhovoru pro americký Newsmax požádal Trumpa, aby změnil taktiku. „Nefunguje to s tímto člověkem. Nefunguje to a s Putinem to nikdy nefungovalo,“ řekl s tím, že jemný tón Washingtonu vůči Moskvě nikam nevede a že Putin bude v masových útocích pokračovat, dokud bude mít pocit, že může. Ruské ztráty za tento měsíc vyčíslil na 50 až více než 60 tisíc lidí a připomněl, že k útokům na civilisty a infrastrukturu Putin přešel teprve poté, co neuspěl na frontě. Ve stejném rozhovoru se obrátil na šéfa NVIDIA Jensena Huanga: na otázku, jestli firma nese odpovědnost za mrtvé, když se její čipy nacházejí v ruských střelách a dronech, odpověděl, že kdo dokáže kontrolovat, jak se jeho součástky používají, nese za to i odpovědnost.
+          - Partyzáni z hnutí ATEŠ si Den ozbrojených sil oslavili po svém. V noci podpálili transformátor u obce Perevalne asi dvacet kilometrů jihovýchodně od Simferopolu, který zásoboval elektřinou 126. samostatnou gardovou brigádu pobřežní obrany, vojenskou jednotku 12676. Základna přešla na záložní generátory, bez proudu zůstala spojovací centra, opravárenská dílna a další podpůrné systémy. Akci podle hnutí provedli místní obyvatelé.
+          - Šéfka MI6 Blaise Metreweliová ve veřejném vystoupení na fóru v Dauhá uvedla, že Rusko na Ukrajině přišlo o více než 600 tisíc mrtvých vojáků a že jeho celkové ztráty přesáhly 1,6 milionu lidí, přičemž každý měsíc ubude dalších asi padesát tisíc mrtvých a raněných včetně lidí donucených k boji z Afriky, Asie a Latinské Ameriky. Invaze podle ní trvá delší než první světová válka a Rusko za ni letos získalo jen zlomek procenta ukrajinského území.
+          - Z okupovaného území se na Ukrajinu dostalo 29 lidí, kteří přešli hraniční přechod Domanovo z Běloruska do Volyňské oblasti. Několik z nich pochází z Olešek v Chersonské oblasti, kde se humanitární situace nelepší. Jednu těžce zraněnou ženu, kterou zasáhla mina a která má rozdrcené nohy a otřes mozku, dotlačil příbuzný dvaadvacet kilometrů do Radensku v zahradním kolečku. 
+          - Ukrajina je připravena sejít se s Rusy v Abú Zabí nebo kdekoli jinde a pokud by schůzka na úrovni lídrů nedopadla, byl by samotný klid zbraní dostatečným důkazem ochoty k míru. Z Moskvy přišla odpověď v obvyklé tónině. Dmitrij Peskov prohlásil, že pokračovat v jednáních v multilaterálním formátu může být „úplně bezpředmětné“, a o účasti Evropanů rozhodne Putin. 
+          - Vysoká představitelka EU Kaja Kallasová jménem sedmadvaceti států odsoudila soustavné ruské útoky na civilisty a civilní infrastrukturu jako nerozlišující a úmyslné, které „mohou zakládat válečné zločiny“. Rusko podle ní nedokázalo splnit své cíle na bojišti, a tak se snaží terorizovat Ukrajince, narušovat základní služby a vytvářet podmínky pro humanitární krizi. 
+          - Ředitel CIA John Ratcliffe na Reaganově fóru pro národní obranu v Kalifornii odhadl, že Putin nebude o diplomatickém konci války uvažovat dřív než na jaře: „Putin v podstatě slíbil, že tohle je ta zima, kdy Ukrajinci padnou, a jestli se to nestane, myslím, že i on se bude muset zabývat některými diplomatickými možnostmi, kterým se teď vyhýbá.“
+          - Ukrajinské síly zasáhly už potřetí během měsíce základnu ruského dronového centra Rubikon v okupovaném Berďansku, zničeno bylo velitelské stanoviště i sklady dronů.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1035236202322342975)
+          - [Putinovo blouznění](https://pixelfed.cz/p/dnesnaukrajine/1035233794534544419)
+          - [Mínus střela](https://pixelfed.cz/p/dnesnaukrajine/1035233830632584228)
+          - [Lavrov o amerických slibech](https://pixelfed.cz/p/dnesnaukrajine/1035233870901945381)
+          - [Ruské ztráty](https://pixelfed.cz/p/dnesnaukrajine/1035233936305984550)
       - title: "Sobota" 
         year: "5. prosince 2026"
         sort: "2026-12-05"
@@ -49100,10 +49130,10 @@ timeline:
         year: "29. červenec 2023"
         sort: "2023-07-29"
         pictures:
-          - ["2023-07-29-1.jpg", ""]
-          - ["2023-07-29-2.jpg", ""]
-          - ["2023-07-29-3.jpg", ""]
-          - ["2023-07-29-4.jpg", ""]
+          - ["2023-07-29-1.jpg", "Zelenský se setkal s bojovými mediky."]
+          - ["2023-07-29-2.jpg", "Dnipro."]
+          - ["2023-07-29-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-07-29-4.jpg", "Po bitvě."]
         image: assets/img/timeline/2023-07-29.jpg
         desc: |
           Na setkání s africkými lídry Putin zopakoval svou nedávnou lež o tom, že Rusové se stáhli od Kyjeva v rámci dohody s ukrajinským vedením. Afričtí lídři z tzv. Africké unie naopak vyzvali Putina, aby okamžitě obnovil Obilnou dohodu a prezident JAR se dokonce nechal slyšet, že lídři si „nepřijeli do Petrohradu pro dárky“, čímž reagoval na odpouštění dluhů a přísliby investic z úst Putina. Takový summit si Putin zřejmě nepředstavoval. Z rétoriky jde cítit, že Putin ztrácí nejen vliv, ale také image nezlomného „strongmana“, jakou si každý diktátor buduje a pečlivě hýčká. Zejména od JAR, která je členem skupiny BRICS, jsou to překvapivě silná slova. Ale co… Pořád má Voloďa ještě Severní Koreu a Eritreu. A teď [novinky](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0WUzDQn8aFQ9RXfyuxUEdjgMfzPQWABBtGkUdgonQTCXbf3CBxNy5x4ByXgcdnJjol):
@@ -49144,10 +49174,10 @@ timeline:
         year: "28. červenec 2023"
         sort: "2023-07-28"
         pictures:
-          - ["2023-07-28-1.jpg", ""]
-          - ["2023-07-28-2.jpg", ""]
-          - ["2023-07-28-3.jpg", ""]
-          - ["2023-07-28-4.jpg", ""]
+          - ["2023-07-28-1.jpg", "Fronta je nyní kvůli polím, která nejde obdělávat, viditelná z vesmíru."]
+          - ["2023-07-28-2.jpg", "Rusové našli Starlink a mysleli si, že jde o rozkládací stolek."]
+          - ["2023-07-28-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2023-07-28-4.jpg", "Ukrajinská Bohdana."]
         image: assets/img/timeline/2023-07-28.jpg
         desc: |
           Ukrajinské síly osvobodily Staromajorske. Potvrzují to fotografie a videa v online prostoru. Tím se otevírá cesta ke Staromlynivce, která je důležitým opěrným bodem Rusů na záporožské frontě ve směru na Berďansk. Zároveň ukrajinská armáda postoupila ve směru na Robotyne, kde se vyhnula městu a překonala linii obrany na východ od něj směrem na Verbove, a také v oblasti kolem Kamjanského. Navíc se objevilo hned několik videí z různých úseků fronty, na kterých Ukrajinci překonávají linii „dračích zubů“, protitankových překážek na hlavní ruské obranné linii. Západní analytici konstatují, že Ukrajinci nejspíš našli slabinu v ruské obraně, protože do místa posílají nové útočné brigády a značnou část techniky. Rusové se snaží stabilizoval frontu a povolali do boje svoje oddíly BARS. A zatímco mezi ruskými blogery se čím dál víc skloňuje slovo „kolaps“, Putin v posledních prohlášeních všechny úspěchy Ukrajinců popřel, oznámil, že Ukrajinci mají desetinásobné ztráty vůči ruské armádě a že všechny ukrajinské útoky byly rozprášeny. Na rozdíl od jeho domácího publika ale máme svobodný přístup k informacím, a tak můžeme sami vidět, že Putin lže. Ale to není žádná novinka. Tohle [novinky jsou](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0NAw6Gy6Gb1ciPdENsLH79SKA9QQHei812FovKgzKGbv9XHT7scqhq87HUE8TnHf6l):
