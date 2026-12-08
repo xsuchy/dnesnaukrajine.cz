@@ -38,6 +38,38 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Úterý" 
+        year: "8. prosince 2026"
+        sort: "2026-12-08"
+        pictures:
+          - ["2026-12-08-1.jpg", "Ruská fregata v lamanšském průlivu."]
+          - ["2026-12-08-2.jpg", "Veterán v Británii."]
+          - ["2026-12-08-3.jpg", "Mínus ruský muniční závod."]
+          - ["2026-12-08-4.jpg", "Kramatorsk."]
+        image: assets/img/timeline/2026-12-08.jpg
+        podcast: "2026-12-08.mp3"
+        desc: |
+          Ukrajinská obrana se stala rukojmím amerického rozpočtového handrkování. Wall Street Journal upozornil na navržené memorandum Pentagonu, které zastaví veškerou pomoc Ukrajině, tedy zpravodajské informace, logistickou podporu i dodávky munice, a zároveň odvolá americké jednotky z Evropy. Ministr obrany Pete Hegseth hrozí, že ho podepíše okamžitě, jakmile v pátek 11. prosince začne odstávka federální vlády. Kolik vojáků by Evropu opustilo, dokument neuvádí; americký zákon zakazuje snížit jejich počet pod 76 tisíc, a dnes jich tam je asi osmdesát tisíc. Trump den předtím na Truth Social napsal: „Nebudeme v pozici, kdy bychom mohli poskytovat jakoukoli další zahraniční pomoc, včetně pomoci Ukrajině.“ Logika těchto kroků je opravdu „geniální“. Demokraté chtějí v rozpočtu víc peněz na zbraně pro Kyjev, nové sankce na Rusko a povolení pro americké výrobce prodávat zbraně Kyjevu přímo, takže Bílý dům pro jistotu hrozí tím, že Kyjevu vezme všechno. Jediný rozumný nápad přišel od republikána Briana Fitzpatricka, spolupředsedy ukrajinské skupiny v Kongresu: „Mám lepší nápad,“ napsal na X a navrhl odříznout od světové ekonomiky Rusko „jednou provždy, protože válku začalo a vede ji dál“. No, nemýlí se, chlapec. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02j4saNnDwDKvVUPLnrsomFwGgkgKCr4EReUtNVfUtinuFPmHUdzoLTCUfVLkc6qgwl):
+        detail: |
+          - Evropská komise poslala Kyjevu dopis podepsaný Gertem-Janem Koopmanem, nejvyšším unijním úředníkem pro rozšíření, v němž se konstatuje, že měsíc po spuštění společné pracovní skupiny pro právní stát je hotových asi patnáct procent opatření naplánovaných na první měsíc. Jmenovitě dostala vynadáno Verchovna rada, která „musí být plně připravena“ zpracovat velké objemy legislativy, a Kancelář prezidenta, bez jejíhož aktivního zapojení to podle Komise nepůjde. Evropští úředníci a diplomaté v kuloárech říkají, že hlavní překážkou je Zelenského okolí. Premiér Serhij Koreckyj prý naopak spolupracuje, ale má svázané ruce. Mezi prioritami je reforma Státního byra vyšetřování, zapojení mezinárodních expertů do výběru vysokých soudců a přijetí antikorupční strategie, k níž Koreckyj v úterý oznámil, že vláda schválila návrh zákona a posílá ho do parlamentu. Komise přitom v listopadu odhadovala, že do konce roku 2027 uzavře Moldavsko 25 z 33 vyjednávacích kapitol a Ukrajina osm, a i tenhle odhad počítal s dokončením reforem do poloviny roku 2027. Moldavsko má svoje hotové a čeká jen na podpisy členských států.
+          - Rusko v noci vypustilo 129 dronů. Do osmé hodiny ranní protivzdušná obrana sestřelila nebo potlačila 96 z nich, z toho 54 proudových. Zásahy jsou hlášené z patnácti míst a pád trosek z osmi. Terčem byla opět plynárenská infrastruktura. Na výrobním zařízení Naftogazu v Charkovské oblasti zahynul jeden zaměstnanec a tři byli zraněni, jeden těžce. Na poltavském objektu zničil rozsáhlý požár speciální vozidla a techniku. V Poltavě zasáhl dron bytový dům, poškodil přes dvě stě bytů a zranil osm lidí včetně dítěte. V Chersonu zabil Shahed dvaapadesátiletého muže přímo v práci. Celkem ruské útoky za poslední den zabily sedm lidí a 49 zranily, mezi nimi šest dětí. Ruské ministerstvo obrany se otevřeně pochlubilo zásahem kanceláře Kyivstaru, kompresorové stanice a tepelné elektrárny.
+          - Americké letadlo na monitorování radioaktivity přiletělo do Británie, a to jen pár dní po výbuchu v ruském jaderném centru. Centrum tvrdí, že „neexistuje hrozba pro předměty obsahující štěpné materiály“ a že je areál zajištěný; úplné okolnosti ani následky ale známé nejsou. Proto 5. prosince odstartoval z letecké základny Offutt v Nebrasce americký WC-135R Constant Phoenix s registrací 64-14829 a ráno 6. prosince přistál v RAF Mildenhall v Suffolku, což zveřejnila ruská Agentstvo. Stroj sbírá vzorky atmosféry a hledá v nich radioaktivní částice a plyny, oficiálně kvůli kontrole dodržování smlouvy o částečném zákazu jaderných testů z roku 1963. Jestli ten let se Sarovem souvisí, nikdo nepotvrdil. Moskevská historie v utajování jaderných nehod od Černobylu dál ale mluví sama za sebe.
+          - Zelenskyj přijel do Finska na summit Koalice pro civilní ochranu a úkryty. Premiér Petteri Orpo pak oznámil, že Finsko tento týden dokončí další balík vojenské pomoci včetně protivzdušné obrany za 340 milionů eur. Samotná koalice sehnala dalších 115 milionů eur na ukrajinské úkryty, tedy přes 5,5 miliardy hřiven, z toho Finsko dalo deset milionů a Litva dva. Dodat se má nejméně sto mobilních úkrytů. 
+          - Rusko stáhlo odpalovací zařízení balistických raket Iskander-M z okupovaného Krymu do oblasti černomořského Novorossijsku. Komentátoři se neshodnou, jestli jde o ústup kvůli rostoucí zranitelnosti Krymu a potížím s logistikou, nebo o přesun na lépe chráněná místa, odkud se dá na ukrajinská města střílet stejně snadno. 
+          - Rusko podle Zelenského plánuje přivést dalších padesát tisíc severokorejských vojáků. Deset tisíc už Moskva vycvičila a ti se vrátili domů. Ukrajinská rozvědka přitom 26. listopadu tvrdila, že Pchjongjang navýšení kontingentu z přibližně 8 500 na 50 000 zdržuje kvůli diplomatické rozmíšce s Moskvou. 
+          - Čína a Německo se dohodly, že zintenzívní diplomatickou koordinaci a podpoří mírová jednání o Ukrajině. Německo také vyzvalo Čínu jako stálého člena Rady bezpečnosti OSN, aby dala jasně najevo, že ruská agrese neuspěje.
+          - Kupjansk není po nedávných infiltracích Rusů stále vyčištěný a asi stovka vojáků se skrývá ve městě. Ukrajinci na kupjanském směru stabilizovali logistiku, drží pozice a provádějí rotace.
+          - Belgie přijala v Zeebrugge dodávku zkapalněného plynu z tankeru ruské stínové flotily. Od 1. ledna 2027 nicméně začne platit úplný zákaz dovozu ruského LNG do Evropské unie. 
+          - Fašista Vondráček ze Svobodných pro ruskou propagandu v rozhovoru legitimizoval falešný telefonát francouzských a britských lídrů a vyzval je při tom k „deeskalaci“. 
+          - Putin podepsal dekret, který umožňuje státu dočasně převzít soukromá datová centra, jež nevyčlení kapacitu pro klíčové státní informační systémy. 
+          - Rutte odmítl ruský požadavek na stažení vojáků NATO z východní Evropy jako součást mírových jednání. 
+          - Nizozemsko dá na vojenskou pomoc Ukrajině 350 milionů eur skrze program PURL.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1035959379399208598)
+          - [Sebe-denacifikace](https://pixelfed.cz/p/dnesnaukrajine/1035956463875665521)
+          - [Někteří se vzdali](https://pixelfed.cz/p/dnesnaukrajine/1035956525397163634)
+          - [Ruský podzemní lazaret](https://pixelfed.cz/p/dnesnaukrajine/1035956563378953843)
+          - [Neprojeli](https://pixelfed.cz/p/dnesnaukrajine/1035956586543128180)
       - title: "Pondělí" 
         year: "7. prosince 2026"
         sort: "2026-12-07"
