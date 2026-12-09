@@ -38,6 +38,45 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Středa" 
+        year: "9. prosince 2026"
+        sort: "2026-12-09"
+        pictures:
+          - ["2026-12-09-1.jpg", "U fronty."]
+          - ["2026-12-09-2.jpg", "Mínus ruský sklad paliv."]
+          - ["2026-12-09-3.jpg", "Gerasimova mapa versus realita."]
+          - ["2026-12-09-4.jpg", "Do kyjevské zoo dorazily dárky od přátel."]
+          - ["2026-12-09-5.jpg", "Zůna kolaboruje už i s Čínou?"]
+        image: assets/img/timeline/2026-12-09.jpg
+        podcast: "2026-12-09.mp3"
+        desc: |
+          Valerij Gerasimov dnes přivezl do Kremlu mapu, na které ruská armáda stojí dva kilometry od Záporoží, a Putin mu před kamerami slavnostně poděkoval. Náčelník generálního štábu v televizním přenosu oznámil, že jednotky 42. motostřelecké divize seskupení Dněpr „dokončily osvobození“ Orichivu, že vojáci jsou méně než dva kilometry od hranice Záporoží a že generální štáb už má připravenou operaci na obsazení samotného města, do jehož předměstí mají Rusové vstoupit ještě v prosinci. K tomu dodal, že pod ruskou kontrolou je více než 85 procent Záporožské oblasti a Ukrajině zbývá osm procent Doněcké a patnáct procent Luhanské. Putin odpověděl, že zbývajících patnáct procent území Záporožské oblasti bude také osvobozeno, a obsazení celé Doněcké oblasti označil za „jednu z nejvyšších priorit“. Problém je, že na skutečných mapách to tak nevypadá, a to ani na těch ruských. Generální štáb ZSU reagoval veřejným děkovným dopisem Gerasimovovi za to, že „systematicky uvádí v omyl“ svého vrchního velitele. Linie dotyku ve skutečnosti leží dvaadvacet kilometrů od hranic města a útoky na Orichivském směru byly odraženy. Záporoží má navíc stále asi sedm set tisíc obyvatel. Celé to zapadá do vývoje posledních dnů: minulý týden byl odvolán velitel ruského pluku, který posílal nadřízeným záběry postupů vygenerované umělou inteligencí, a Institut pro studium války za dnešek nezaznamenal postup ani jedné strany. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02DBbkki72jjETPZAoA8JeLCR4eHU7vuvUWA1pawxpRZKEYGDnw1axFyXJ1XnV3JN6l):
+        detail: |
+          - Zelenskyj řekl na plnou hubu to, co Kyjev poslední měsíce šeptal. Na otázku reportérky, jestli Trumpova administrativa chce, aby Ukrajina vyhrála, odpověděl: „Ne. Ne, samozřejmě to nechtějí, protože chápou, že když vyhrajeme my, Rusko prohraje.“ Podle něj Bílý dům považuje samotnou možnost ukrajinského vítězství za eskalaci, a proto tlačí na zastavení palby, „aby nikdo nevyhrál“; pro Ukrajinu je ale vítězstvím „zachránit naši zemi a naše lidi“. Spojené státy podle něj mají sílu Putina zastavit sankcemi a protivzdušnou obranou, chybí jim jen vůle. Rozhovor vznikl 8. prosince v Helsinkách den po tom, co Trump na Truth Social napsal, že „pokud demokraté vynutí shutdown, budeme nuceni přesunout naše vojáky z Asie, Evropy (včetně Ukrajiny a NATO), Afriky a dalších částí světa“ a že pak nebude možné poskytovat žádnou další zahraniční pomoc včetně té pro Ukrajinu. Peníze na provoz americké vlády končí v pátek po půlnoci. Republikánský senátor Thom Tillis to pojmenoval takto: „Příspěvek prezidenta je za hranicí přijatelného. Vyhrožovat stažením amerických vojáků po celém světě, osekáním pomoci Ukrajině a destabilizací NATO, nejúspěšnější aliance demokratických států v historii, je odporné, nebezpečné a smrtící.“
+          - Podle vzdušných sil Rusko v noci vypustilo balistické rakety Iskander-M, S-400 a střely Cirkon a 76 úderných dronů, z nichž 50 bylo sestřeleno nebo potlačeno. Zásahy byly zaznamenány na čtyřiadvaceti místech a dopad trosek na čtyřech. Nejhůř dopadly Černivci, kde hořely civilní provozovny a nákupní centrum Epicentr, část města zůstala bez elektřiny. V Záporoží ruský úder zranil sedm lidí, pět žen a dva muže, v Kropyvnyckém dva lidi a poškodil nejméně pět domů. Za celý den ruské útoky na Ukrajině zabily čtyři lidi a 41 jich zranily. Ruské ministerstvo obrany klasicky mluví o „masivním úderu vysoce přesnými zbraněmi“ na vojenské cíle. Dva drony během náletu proletěly přes Moldavsko, vstoupily mezi 6:43 a 6:50 od Kremenného ve Vinnycké oblasti směrem na Naslavceu a jeden poté zmizel z radaru v Edineckém rajónu, kde po výbuchu našla policie trosky u obcí Tîrnova a Trinca.
+          - Podle monitorovacího kanálu Exilenova+ zasáhly tři až čtyři rakety závod Atlant-Aero v Taganrogu během denní směny, pravděpodobně přímo halu, kde se montují drony. Atlant-Aero je hlavní výrobce úderně-průzkumných dronů Molnija a vyrábí také FPV drony a komponenty pro bezpilotní Oriony. Gubernátor Rostovské oblasti Jurij Sljusar mluví o „velké tragédii v Taganrogu“, přiznal mrtvé i zraněné bez konkrétních čísel a poškozené domy, výrobní a skladové prostory. Místní podle kanálu ASTRA slyšeli výbuchy také v okolí leteckého závodu Berijev. 
+          - Ruská armáda na Ukrajině se zmenšuje. Podle analýz porovnávajících odhady náborů s uniklými daty Rosstatu přestali noví rekruti pokrývat ztráty: v listopadu bylo videem potvrzeno více než 51 tisíc ruských ztrát, zatímco nábor klesl meziročně o sedmnáct procent, v říjnu 2024 šlo o 41 tisíc kontraktů, v říjnu 2025 o 38 tisíc a letos o 34 tisíc. Situace může Rusy přinutit vrátit se k útokům s obrněnou technikou, kterou zatím skladují. 
+          - V nemocnici zemřel 22letý Ukrajinec, který se na protest zapálil ve Varšavě. Robot hlubokomořské roboty, které umí pracovat tři tisíce metrů pod hladinou. Mezi dodanými systémy jsou čtyřtunový robot se 150 koňskými silami, roboty na kladení kabelů a devítitunová řezačka na tvrdou skálu, přičemž Bloomberg našel v patentech firmy i popisy robotů na kladení min.
+          - Ministr obrany Jevhen Chmara vyčíslil, co bude ukrajinská armáda příští rok stát a co jí chybí. Potřeba obranného rozpočtu na rok 2027 je 150 miliard eur, z toho asi třetina na lidi, zdroje jsou zajištěné na 110 miliard a chybí 40 miliard. Pětadvacet miliard by měl přinést další evropský kredit a na patnácti miliardách se musí domluvit se spojenci. 
+          - Kyjev se chystá na nejhorší zimu. Ukrenergo zavedlo havarijní odstávky v Poltavské, Charkovské, Sumské a Dnipropetrovské oblasti, ve zbytku země platí hodinové odstávky – až čtrnáct hodin bez elektřiny, a v Kyjevě vycházejí průměrně na dvanáct a půl hodiny denně. V Charkovské oblasti byli při náletu zraněni dva energetici. 
+          - Ruský federální jaderný centr v Sarovu podle analytických informací vyrábí kamikadze drony. A to záměrně na místě, o kterém Rusové předpokládají, že si ho Ukrajina netroufne zasáhnout. V Sarovu přitom minulý týden došlo k výbuchu, při němž zahynulo pět lidí.
+          - Ukrajina poprvé sestřelila proudový Geran-5 čelním střetem pomocí umělé inteligence. Interceptor americko-ukrajinské firmy Perennial Autonomy autonomně detekoval a sledoval cíl, předpověděl bod záchytu, spočítal trajektorii a korigoval navedení. 
+          - Dmitrij Peskov označil odmítnutí ruského požadavku na stažení aliančních sil ze střední a východní Evropy, které 7. prosince vyslovil generální tajemník Mark Rutte, za něco, co „významně komplikuje“ vyhlídky na mírovou dohodu.
+          - Na Times Square na billboardu běžela reklama na Putinovu každoroční propagandistickou show. Firma Outfront, která billboardy provozuje, uvedla, že se vysílala jediný den, a odmítla říct, kdo ji zaplatil.
+          - Centrum speciálních operací Alfa zasáhlo ropný terminál Dinskaja ve Krasnodarském kraji, který patří firmě Rosněfť-Kubaňnefteprodukt, jednomu z hlavních dodavatelů paliv na ruském jihu. 
+          - Rusko ztratilo další letadlo. Letoun Su-30SM spadl do Azovského moře během bojového letu, posádka nepřežila. 
+          - V Nemocnici zemřel 22letý Ukrajinec, který se na protest zapálil ve Varšavě.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1036404019554238429)
+          - [Gerasimov si nakreslil mapu](https://pixelfed.cz/p/dnesnaukrajine/1036402272417857470)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1036402292941975489)
+          - [Mínus ruské drony](https://pixelfed.cz/p/dnesnaukrajine/1036402323500609476)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1036402601346785225)
+          - [Mínus sklad paliv](https://pixelfed.cz/p/dnesnaukrajine/1036402625352253386)
+          - [HIMARS](https://pixelfed.cz/p/dnesnaukrajine/1036402649396793291)
+          - [Rusové a jejich drony v Chersonu](https://pixelfed.cz/p/dnesnaukrajine/1036402671470989260)
+          - [Hořící Shahed](https://pixelfed.cz/p/dnesnaukrajine/1036402691180756941)
+          - [Redukce stáda](https://pixelfed.cz/p/dnesnaukrajine/1036402745231278031)
       - title: "Úterý" 
         year: "8. prosince 2026"
         sort: "2026-12-08"
