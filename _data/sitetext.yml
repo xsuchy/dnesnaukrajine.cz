@@ -38,6 +38,41 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Čtvrtek" 
+        year: "10. prosince 2026"
+        sort: "2026-12-10"
+        pictures:
+          - ["2026-12-10-1.jpg", "Mínus elektrotechnický závod v Rusku."]
+          - ["2026-12-10-2.jpg", "Po ruském náletu na Černihiv."]
+          - ["2026-12-10-3.jpg", "Ukrajinské pěchotní vozidlo v kleci."]
+          - ["2026-12-10-4.jpg", "Dotaz na Vláďu."]
+        image: assets/img/timeline/2026-12-10.jpg
+        podcast: "2026-12-10.mp3"
+        desc: |
+          Putin si odbyl svou každoroční tiskovou konferenci „Itogi goda“ a znovu potvrdil, že jeho představa o míru je ukrajinská kapitulace na Donbasu. Na dotaz, kdy válka skončí, odpověděl, že boje přestanou, jakmile Ukrajina stáhne vojáky z Doněcké oblasti. „Hlavním úkolem samozřejmě zůstává úplné osvobození Doněcké lidové republiky,“ prohlásil s tím, že Ukrajina podle něj držela v Doněcké oblasti 1. ledna 18 procent území a dnes už jen 8 procent, a že na jaře Rusko převzalo kontrolu nad celou Luhanskou oblastí. Letos podle něj ruská armáda obsadila asi 8 100 kilometrů čtverečních, v roce 2025 to bylo 6 700 a v roce 2024 4 600. „Strategická iniciativa je zcela v našich rukou a tempo ofenzivy se zvyšuje.“ Jde nicméně o ruská čísla, která nikdo nezávisle nepotvrdil. Den předtím mu stejná čísla přinesl náčelník generálního štábu Gerasimov a hlásil kontrolu i v obcích, které Rusko nedrží. K tomu obvyklá jaderná show: Rusko má podle Putina 650 nosičů proti americkým 800, zásoby taktických jaderných zbraní má „mnohonásobně větší než všechny země NATO dohromady“ a některé typy jsou „čtyřicetkrát silnější“ než bomby svržené na Hirošimu a Nagasaki. Francouzský jaderný arzenál smetl ze stolu: „Jenom amatéři můžou tvrdit, že francouzský deštník lze rozevřít místo amerického.“ A pak, bez mrknutí oka, dodal, že Rusko nikdy neplánovalo a neplánuje útok na Evropu. Zároveň oznámil posílení ruských sil v Kaliningradu, připustil potíže s palivem, které ale nejsou „kritické“, slíbil opravu Krymského mostu a Si Ťin-pchinga označil za spolehlivého přítele. K bezpečnostním garancím dodal, že Rusko je ochotné příslušné dokumenty podepsat, ale spoléhat se na ně nebude, protože jeho skutečnou garancí je ekonomika, rostoucí vojenská síla a jednota lidu. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02Yo8fUw4eUPe4fgdjyUkw61o8zw56VSJbQYY6VCXwg3cQ5hFJ3NpbEW9Nz2c4GWRXl):
+        detail: |
+          - Rusko vypustilo ve středu večer 105 dronů. Do osmé ráno protivzdušná obrana sestřelila nebo potlačila 81 dronů, zásahy jsou hlášené ze čtrnácti míst a trosky dopadly na dalších sedmi, přičemž v době vydání zprávy bylo ve vzduchu ještě asi pět strojů. V Ternopilu zazněly výbuchy kolem 01:40, Rusové zasáhli kritickou infrastrukturu a část města zůstala bez elektřiny a v některých čtvrtích i bez vody, kritické objekty přešly na náhradní zdroje. Na okraji města poškodil zásah soukromý autobusový park a skladiště. Do půl desáté se podle starosty Serhije Nadala podařilo situaci částečně stabilizovat a napájení vrátit téměř celému městu, školy a školky zůstaly otevřené. V Záporoží zasáhl dron soukromý dům, tlaková vlna a úlomky poškodily okolní domy a poranění si odnesli třináctiletý chlapec, žena a muž. V Dnipropetrovské oblasti zabil FPV dron muže a další ženu ve vážném stavu odvezli do nemocnice.
+          - Už se ví, kdo byl na palubě amerického letadla na cestě do Ruska: ředitel FBI Kash Patel. 6. prosince letěl vládním Boeingem 757-200 do Moskvy, kde se sešel s ruskými představiteli včetně šéfa FSB Alexandra Bortnikova, a 8. prosince se vrátil. Jde o první návštěvu Moskvy sloužícím ředitelem FBI od Roberta Muellera v roce 2013 a FBI ani ministerstvo spravedlnosti ji předem neohlásily. Jeden ze zdrojů uvedl, že Spojené státy požádaly Ukrajinu, aby po dobu Patelovy návštěvy neútočila na Moskvu. Kyiv Independent to potvrdil s odvoláním na ukrajinského činitele obeznámeného se situací. Washington tedy požádal napadenou zemi, aby na pár dní nestřílela, protože má v hlavním městě agresora pracovní schůzku. O čem schůzky byly, to odmítly představitelé obou zemí komentovat. 
+          - Dvaadvacátý sankční balíček proti Rusku je na krok od schválení, ale brzdí ho dva členové. Na středečním zasedání velvyslanců EU podpořilo návrh 25 z 27 států. Balíček má omezit víza pro Rusy, zakázat ruským sportovcům startovat na evropských soutěžích pod národní vlajkou a utáhnout kohouty kryptoměnám, kterými Moskva obchází stávající sankce. Bulharsko se brání právě sportovní části: podle dvou unijních diplomatů argumentuje, že zákaz by mu sebral šanci hostit světové sportovní akce. Nelíbí se mu také třicetišestiměsíční platnost balíčku. Dánsko chce naopak přitvrdit proti ruským turistům. 
+          - Rubio na své výroční tiskové konferenci vyzval Zelenského, aby USA projevoval jen vděčnost a uznání. Zároveň varoval, že válka může pokračovat ještě hodně dlouho, a vyzval Washington i evropské spojence, aby se připravili na dlouhý konflikt. K protivzdušné obraně řekl, že Spojené státy nemají dost zásob, aby zároveň pokryly Ukrajinu, spojence na Blízkém východě a vlastní obranu. 
+          - V Černihivu skončila pátrací a záchranná operace na místě středečního úderu na obchodní centrum na Prospektu Peremohy v samotném centru města. Krátce po půlnoci vyprostili záchranáři z trosek tělo mladé ženy, deset lidí se z ruin podařilo dostat živých. Konečná bilance podle Státní záchranné služby: jeden mrtvý a 32 zraněných, z toho sedm dětí. 
+          - Drony v noci zaútočily na průmyslovou zónu Nevinnomysku v ruském Stavropolském kraji, kde stojí chemický kombinát Nevinnomyský Azot, výrobce komponent pro trhaviny a součást skupiny Eurochem, jednoho z největších světových producentů minerálních hnojiv. Podniku se drony věnují opakovaně, naposledy 26. listopadu.
+          - Ukrajinská vyjednávací delegace vedla ve středu pravidelný týdenní videohovor s americkými a evropskými partnery ve formátu Ukrajina – USA – E8. Účastníci probírali, jak pokračuje příprava dokumentů o bezpečnostních garancích pro Ukrajinu a plánu hospodářské obnovy a rozvoje země po válce. 
+          - Financial Times spočítaly, kolik bude stát ukrajinská bezpečnost po případném zastavení palby. Bez členství v NATO až 900 miliard dolarů za deset let, s členstvím asi polovina, tedy 450 miliard. 
+          - Ministerstvo obrany chystá revizi vojenského žoldu: základní složka má vzrůst, bojová se má rozlišovat podle úkolů a míry nebezpečí.
+          - Francie předala Ukrajině další letouny Mirage 2000 a munici k nim. Paříž zároveň zrychlí dodávky raket Aster pro systémy SAMP/T. 
+          - Ombudsman Dmytro Lubinec oznámil, že Ukrajina dosud dostala z ruského zajetí 9 998 lidí, z toho 9 083 vojáků a 915 civilistů. 
+          - V Doněcké oblasti zůstává v místech, kde běží povinná evakuace rodin s dětmi, ještě 897 dětí.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1036691047180819194)
+          - [Ruský nálet na obchodní dům](https://pixelfed.cz/p/dnesnaukrajine/1036689669420899036)
+          - [Po náletu](https://pixelfed.cz/p/dnesnaukrajine/1036689682878884573)
+          - [Velení armády opět lže Putinovi](https://pixelfed.cz/p/dnesnaukrajine/1036689714537372384)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1036689756263791329)
+          - [Mínus elektrotechnický závod](https://pixelfed.cz/p/dnesnaukrajine/1036689785529621218)
+          - [Tamtéž](https://pixelfed.cz/p/dnesnaukrajine/1036689821013494499)
+          - [Mínus konvoj](https://pixelfed.cz/p/dnesnaukrajine/1036689851682634468)
+          - [Ze cvičení na frontu](https://pixelfed.cz/p/dnesnaukrajine/1036689876201282277)
       - title: "Středa" 
         year: "9. prosince 2026"
         sort: "2026-12-09"
