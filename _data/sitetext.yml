@@ -38,6 +38,40 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pátek" 
+        year: "11. prosince 2026"
+        sort: "2026-12-11"
+        pictures:
+          - ["2026-12-11-1.jpg", "Atentát v Kyjevě."]
+          - ["2026-12-11-2.jpg", "Rusové zabili pět lidí úderem na mikrobus."]
+          - ["2026-12-11-3.jpg", "Na cvičišti."]
+          - ["2026-12-11-4.jpg", "Stromek ve vybombardovaném dětském centru."]
+        image: assets/img/timeline/2026-12-11.jpg
+        podcast: "2026-12-11.mp3"
+        desc: |
+          Při výbuchu ve Federálním jaderném centru v uzavřeném Sarově zahynulo podle Reuters šest lidí, ruské úřady přiznaly pět. Agentura jména dohledala z nekrologů, personálních záznamů a potvrzení od zaměstnanců a obyvatel města: Dmitrij Gorkajev (49), vedoucí pyrotechnický specialista se státním vyznamenáním, Ilja Gajin (47), vedoucí vědecký inženýr v centru od roku 2005, Leonid Michajlov (32), v roce 2022 vyhlášený nejlepším mladým specialistou centra, laboranti Alexandr Bugrov (63) a Alexej Luškin (49) a inženýr Igor Zdrok (33), který se specializoval na laserem iniciované výbušné systémy. Gorkajev s Gajinem od roku 2022 pracovali na experimentálním zařízení pro ruské ministerstvo obrany, které už došlo do fáze polních zkoušek na vojenských polygonech, a v roce 2025 si společně patentovali přístroj, jenž pyrotechnickou náloží likviduje paměťové čipy. Ruské úřady tvrdí, že prachová nálož explodovala sama, že incident měl „vážné následky“, ale veřejnosti nic nehrozilo. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02corqg43Ufm6XxfgByEpHpCPxELMXNKfn1z1yiZbrykTmrmNAynxcvMfRbHzvUEcXl):
+        detail: |
+          - Putin nechal vyslat na Ukrajinu tři řízené střely Ch-22/32, balistické Iskandery-M a rakety z S-400, protilodní Cirkony, 33 střel Ch-101 z letectva a 158 dronů. Útok začal už po setmění a trval celou noc. Protivzdušná obrana sestřelila nebo potlačila 164 cílů, z toho dvě Ch-22/32, tři balistické střely, 29 Ch-101 a 130 dronů. Zásahy raket a útočných dronů jsou hlášeny z 23 lokalit, trosky dopadly na dalších jedenácti a osud sedmi raket vzdušné síly ještě nezveřejnily. Ráno přišla druhá vlna: kolem 10:30 vstoupily do ukrajinského vzdušného prostoru z jihu první skupiny střel Ch-101, minuly Kryvyj Rih a Novyj Buh, v 11:02 zatočily na Kaniv a Kanivskou přehradu a kolem 11:20 vybuchovaly u Čerkas a Kanivu. Zelenskyj uvedl, že Rusko vypálilo „během jedné hodiny“ šestnáct balistických střel na Kyjev a Dnipro, útočilo i na čtyři další oblasti a „mimořádně brutální údery“ zažilo také Záporoží. Zahynulo nejméně osm lidí a 27 bylo zraněno. Zelenskyj proto vyzval svět, aby Rusko konfrontoval na summitu G20, který se 14. a 15. prosince koná v Miami: „Děkuji všem, kdo na G20 nadnesou otázku ruských zvěrstev a jeho debilního odmítání ukončit tuto válku.“ 
+          - Dvě rakety zasáhly ve čtvrtek v noci Jižní most v Kyjevě, jednu z dopravních tepen, po níž vedou tři jízdní pruhy v každém směru a dvě koleje metra. Poškozena je i infrastruktura metra, takže provoz vlaků na zelené lince mezi stanicemi Slavutyč a Červonyj chutir museli zastavit. Všech 46 podzemních stanic nadále funguje jako úkryty a v osm ráno se po kontrole škod obnovil provoz na mostě. Zásah dostala také teplárna TEC-6 a další objekty kritické infrastruktury, po útoku začaly ve městě výpadky elektřiny a Kličko oznámil problémy s vodou na obou březích. V Dnipru poškodily údery konstrukce Centrálního mostu, trolejové vedení na nábřeží a jeden trolejbus. Ruské ministerstvo obrany zároveň hlásí zásahy rozvoden v Kyjevské a Volyňské oblasti a podniku v Dnipropetrovské oblasti.
+          - Ukrajinské drony pracovaly v noci hluboko v Rusku. Ve Velkém Novgorodu zasáhly chemický kombinát Acron, který vyrábí komponenty pro trhaviny. Acron produkuje dusíkatá a komplexní minerální hnojiva, amoniak a amonium-nitrát, patří do skupiny Acron miliardáře Vjačeslava Kantora a terčem byl i 9. března 2026 a 11. prosince 2025. V Leningradské oblasti hořelo v okolí přístavu Usť-Luga, největšího ruského přístavu na Baltu a druhého největšího v zemi po Novorossijsku, kterým jde ropa, ropné produkty, uhlí, hnojiva i LNG. 
+          - Ukrajinská vojenská rozvědka získala vnitřní ruské dokumenty k přesunům vojsk a techniky do Kaliningradské oblasti. Podle nich už růst počtu vojáků začal a v nejbližší době tam má vzniknout nová vševojsková armáda o více než 40 tisících lidech, zatímco dnes je v oblasti asi tři tisíce vojáků. Výrazně má nabobtnat pěchota, vzdušné síly i úderné a průzkumné drony. Rusko podle Ukrajiny připravuje další destabilizační operace v Evropě.
+          - V Kryvém Rihu zasáhl kolem půl druhé ráno ruský dron jedno z největších obchodně-zábavních center ve městě. Vypukl rozsáhlý požár, který hasiči lokalizovali a uhasili, a dětský zábavní komplex Jump City lehl popelem. Fotografie z místa, na nichž mezi ohořelými trampolínami a atrakcemi stojí vánoční stromek, patří k nejvýmluvnějším ilustracím ruské „speciální operace“.
+          - V centru Kyjeva vybuchlo v ranních hodinách na ulici Velyka Žytomyrska osobní auto. Zahynuli čtyři lidé, jeden byl zraněn, další dva automobily začaly hořet. Místo leží v Ševčenkivském rajónu poblíž Sofijského náměstí, kde sídlí ministerstvo zahraničí a hlavní správa národní policie v Kyjevě. Při výbuchu údajně zahynul brigádní generál Sirčenko, bývalý velitel 11. armádního sboru. 
+          - Chersonská teplárna, která patří do skupiny Naftogaz, dostala jeden z nejmasivnějších úderů od začátku plné invaze. Rusové na ni svrhli sedm řízených leteckých bomb. Nikdo ze zaměstnanců nebyl zraněn a kvůli trvajícímu bezpečnostnímu riziku zatím nelze rozsah poškození a stav zařízení plně vyhodnotit. Podle Naftogazu je ale teplárna mimo provoz nejméně do konce zimy. 
+          - Záporožská jaderná elektrárna znovu ztratila externí napájení, čtyři dny po dokončení oprav. Podle MAAE byla elektrárna bez proudu bezmála dvě hodiny a jde o 29. ztrátu vnějšího napájení největší jaderné elektrárny v Evropě od začátku konfliktu.
+          - Zpráva OSN o dopadech války na civilisty vyčíslila, že od 1. června do 30. listopadu zahynulo při válečném násilí na Ukrajině nejméně 2 087 civilistů a 12 390 jich bylo zraněno. Proti stejnému období předchozího roku je to nárůst o 76 procent. 
+          - Do služby se po zranění vrací bezmála polovina ukrajinských vojáků. Velitel Sil medicíny Humenjuk na briefingu uvedl, že v letech 2024 a 2025 se po zranění vrátilo k jednotkám 42 procent vojáků.
+          - Francouzský prezident Emmanuel Macron ve čtvrtek vyjádřil lítost nad tím, že se Rusko dál „vyhýbá“ jednáním o Ukrajině, a označil tlak na Moskvu za kolektivní odpovědnost.
+          - Ruské vývozy fosilních paliv klesly na nové válečné minimum, a to navzdory skokovému nárůstu evropské poptávky po zkapalněném zemním plynu.
+          - Ruské kanály mluví o ztrátě další stíhačky i s její posádkou. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1036989071660881090)
+          - [Rusové zabili pět lidí úderem na minibus](https://pixelfed.cz/p/dnesnaukrajine/1036987483439527074)
+          - [Trefa za trefou](https://pixelfed.cz/p/dnesnaukrajine/1036987533940364451)
+          - [Taganrog](https://pixelfed.cz/p/dnesnaukrajine/1036987572664464550)
+          - [Mínus](https://pixelfed.cz/p/dnesnaukrajine/1036987657298867367)
+          - [Kyjev](https://pixelfed.cz/p/dnesnaukrajine/1036987678912595112)
+          - [Baf!](https://pixelfed.cz/p/dnesnaukrajine/1036987716718220457)
       - title: "Čtvrtek" 
         year: "10. prosince 2026"
         sort: "2026-12-10"
