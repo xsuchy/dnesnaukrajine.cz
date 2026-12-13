@@ -38,6 +38,50 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Neděle" 
+        year: "13. prosince 2026"
+        sort: "2026-12-13"
+        pictures:
+          - ["2026-12-13-1.jpg", "Včera byl Den pozemních sil."]
+          - ["2026-12-13-2.jpg", "I čtyřnozí vojáci si zaslouží medaile."]
+          - ["2026-12-13-3.jpg", "Rusové a jejich fotomontáž."]
+          - ["2026-12-13-4.jpg", "Situace v Kosťantynivce."]
+        image: assets/img/timeline/2026-12-13.jpg
+        podcast: "2026-12-13.mp3"
+        desc: |
+          Zatímco celá Evropa diskutuje, kdopak asi nechal vyletět do vzduchu srbskou muniční fabriku, ruští propagandisté mají dávno jasno. Populární vojenský bloger „Gólman“ pogratuloval ruským tajným službám k úspěšné akci, a pro jistotu označil všechny oběti explozí za „nacisty“, přesně v duchu ruských tradic. Pravidelný host ruských politických debat Vladislav Šurygin pak na svém účtu na Telegramu napsal: „Ptáte se, proč jsme to udělali? Protože bylo potřeba to udělat. Srbskou munici poslední tři roky pravidelně ukořisťujeme od ukrajinských sil.“ Nás teď čeká – v lepším případě – několik týdnů opatrného přešlapování kolem horké kaše, po kterém přijde další sabotáž, další mrtví a další opatrné přešlapování, zatímco na minulé tragédie se dávno zapomene. V pátém roce ruské války proti Ukrajině a jejím partnerům, je ta dennodenní donebevolající impotence západních vlád a rozvědek skutečně frustrující. Ale stalo se také [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02VN9skcVgLxgjf3vpJiSwPEkHu6H2f4mo5KF8iSLMwWfKLqKHihQ1XUQPG611P2ZCl): 
+        detail: |
+          - Financial Times dnes popsal, jak vypadal páteční telefonát Donalda Trumpa s Volodymyrem Zelenským: americký prezident podle úředníků opakovaně zvyšoval hlas, Zelenskému řekl, ať jede do Moskvy a jedná s Putinem přímo, a mnohokrát opakoval, že podle něj Kyjev válku ukončit nechce. Na žádost o další rakety pro baterie Patriot měl odpovědět, že Ukrajina s novými dodávkami počítat nemá, protože je potřebují Spojené státy samy. Zhruba šedesát raket pro Patrioty, jejichž převod Washington dřív schválil a které už zaplatili evropští spojenci v NATO, přitom podle FT leží ve skladech a čeká na finální podpis Pentagonu. Administrativa chce mít podle FT mírovou dohodu hotovou před 3. lednem, kdy v Kongresu nastupuje demokratická většina. Trump měl v hovoru také zopakovat tvrzení, že téměř všichni ukrajinští muži jsou mrtví nebo zranění. Opřel ho přitom o vystoupení jakési „mladé Ukrajinky v televizi“, podle FT pravděpodobně bývalé Zelenského mluvčí Julije Mendelové. Zelenský to odmítl a Trumpa znovu pozval do Kyjeva, ať se podívá sám. 
+          - Polský ministr zahraničí Radosław Sikorski vyzval spojence, aby podpořili sestřelování ruských raket a dronů mířících na Polsko ještě nad ukrajinským vzdušným prostorem. "Věřím, že to spadá do definice sebeobrany," řekl televizi a dodal: "Apelujeme na spojence o solidaritu teď, dřív, než někdo zemře." Generální tajemník NATO Mark Rutte na začátku prosince konstatoval, že se o tom debatuje už léta, ale shoda na tom neexistuje. Americký ministr zahraničí Marco Rubio byl vstřícnější: "Když na nějakou zemi vystřelíte raketu, ta země má právo tu raketu sestřelit." Kreml ústy Dmitrije Peskova 3. prosince varoval, že „odpoví stejnou měrou“. Připomeňme, že 20. listopadu dopadly tři ruské rakety na východní Polsko a Varšava od té doby plánuje zřídit do začátku roku 2027 bezletovou zónu podél hranice s Ukrajinou.
+          - Vladimir Putin se zítra připojí k summitu G20 v Trumpově golfovém resortu Doral na Floridě. Ruskou delegaci povede osobně ministr zahraničí Sergej Lavrov, prezident se připojí na dálku. Volodymyr Zelenskyj to dnes popsal tak, že partneři "vítají Rusko na mezinárodní scéně, zatímco se Rusko snaží způsobit na Ukrajině úplný blackout", a připomněl, že jen za poslední týden na zemi dopadlo zhruba 1 740 útočných dronů, bezmála 1 500 leteckých pum a přes 80 raket různých typů. Donald Trump mezitím novinářům po příletu na Floridu vysvětlil, že Rusko je velká země a Ukrajina ne, a že dohodu je potřeba uzavřít, podepsat a dokončit – a dodal, že Putin chce mír víc než Zelenskyj. Dává to smysl asi jako tvrzení, že žhář touží po hasicím přístroji víc než majitel domu.
+          - Přes noc Rusko vyslalo na Ukrajinu 105 útočných dronů, z toho 98 proudových. Protivzdušná obrana jich sestřelila nebo potlačila 80, osmnáct zasáhlo cíle. Za uplynulý den zahynuli dva lidé a 23 bylo zraněno. V Chersonské oblasti údery zasáhly kritickou infrastrukturu i obytné čtvrti. V Dnipropetrovské oblasti je jeden mrtvý a čtyři zranění, poškozená je dopravní a energetická infrastruktura. Dron zasáhl také energetické zařízení v Ternopilské oblasti – podle šéfa oblastní vojenské správy Tarase Pastucha se o to drony pokusily osmkrát – a topné zařízení v Mykolajivské oblasti, kde jsou dva zranění civilisté.
+          - Vladimir Putin podle agentury TASS oznámil, že mezikontinentální raketa RS-28 Sarmat je nově v bojové pohotovosti. Nazval ji nejmocnějším raketovým systémem na světě, který dokáže létat přes oba póly. Ruský nezávislý server Astra napočítal od roku 2021 nejméně deset podobných oznámení, takže Sarmat vstupuje do služby zhruba tak často, jako ruská armáda dobývá Orichiv. Podle britského RUSI navíc skončil test ze září 2024 "katastrofickým selháním", kdy stroj explodoval přímo na startovací rampě v Plesecku.
+          - Ukrenergo dnes oznámilo plánované odstávky elektřiny platné "po celý den" ve většině oblastí země. V Žytomyru je kvůli opravám bez proudu celé město až na tři hodiny denně. V Černihivské oblasti přišlo po ruském úderu na zařízení pro dodávku elektřiny o proud asi 67 000 odběratelů v Koriukivském a Novhorod-Siverském okrese. Téměř padesát sídel na Zakarpatí a v Záporožské oblasti je bez elektřiny kvůli počasí. 
+          - Ukrajina začala projektovat vlastní závod na výrobu jaderného paliva. Parlament k tomu schválil sloučení státního těžebního podniku SchidHZK s Energoatomem, aby byl pohromadě celý řetězec od těžby uranu po výrobu koncentrátu. Ukrajina má podle Šmyhala největší zásoby uranu na evropském kontinentu a od roku 2014 postupně opouští ruské palivo.
+          - Rusko uspořádalo pro zahraniční novináře a blogery loajální Kremlu inscenovanou tiskovou cestu po okupovaném Mariupolu. Město, které ruská armáda v roce 2022 srovnala se zemí, tak znovu posloužilo jako kulisa pro ruskou propagandu.
+          - Výměna zajatců v poměru 1 702 za 1 702, tedy celkem 3 404 lidí, má podle Putinova poradce Jurije Ušakova proběhnout 15. a 16. prosince. Zelenskyj ji po pátečním hovoru s Trumpem označil za největší za celou válku. 
+          - Ruské síly se snaží rozšířit šedou zónu u obce Kozača Lopan a u Kupjansku v Charkovské oblasti. Uplynulý týden byl relativně klidný, Rusové ale dál podnikají infiltrace a vedou letecké a dělostřelecké údery.
+          - Rusové vytvořili fotomontáž, na které stojí jejich vojáci u cedule na vstupu do Záporoží. Jenže protože netuší, jak to na místě opravdu vypadá, omylem použili ceduli, která je na severozápadě města. 
+          - Partyzánské hnutí Atesh tvrdí, že na rostovském železničním uzlu zapálilo nákladní dieselovou lokomotivu, která měla zásobovat 70., 71. a 291. motostřelecký pluk v záporožském sektoru.
+          - Ruské kanály nově šíří smyšlené informace a upravené snímky, které mají dokazovat, že neonacista, který střílel v Americe u mešity, byl napojený na „ukrajinské neonacisty“. 
+          - Zahraniční firma, která v roce 2022 dodala Ukrajině podřadné vojenské vybavení, vrací po prohrané arbitráži s ministerstvem obrany zhruba 3,7 milionu dolarů.
+          - Podle deníku Wall Street Journal začala Británie v odvetě za ruské hybridní útoky rušit ruské satelity a provádět ofenzivní kyberakce proti ruským subjektům.  
+          - Polsko a Maďarsko blokují otevření zemědělského klastru v přístupových rozhovorech Ukrajiny s Evropskou unií, další čtyři země mají výhrady.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1037837024838796108)
+          - [Ruský bloger o Srbsku](https://pixelfed.cz/p/dnesnaukrajine/1037836003922940726)
+          - [Oslava Vánoc v Charkovském metru](https://pixelfed.cz/p/dnesnaukrajine/1037836029680866103)
+          - [Minibus po ruském náletu](https://pixelfed.cz/p/dnesnaukrajine/1037836054598628152)
+          - [Rusové vybombardovali záporožské Námořní muzeum](https://pixelfed.cz/p/dnesnaukrajine/1037836079739859769)
+          - [Práce dronaře](https://pixelfed.cz/p/dnesnaukrajine/1037836125685998394)
+          - [Vánoce v Kramatorsku](https://pixelfed.cz/p/dnesnaukrajine/1037836181297128253)
+          - [Mirage nad Ukrajinou](https://pixelfed.cz/p/dnesnaukrajine/1037836201567126334)
+          - [Krab](https://pixelfed.cz/p/dnesnaukrajine/1037836227659285311)
+          - [Archiv: Ruská legie útočí na Grajvoron](https://pixelfed.cz/p/dnesnaukrajine/1037836292518773569)
+          - [Yakem proti dronům](https://pixelfed.cz/p/dnesnaukrajine/1037836320016888642)
+          - [Záporoží](https://pixelfed.cz/p/dnesnaukrajine/1037836346180068163)
+          - [Lavrov je v Miami](https://pixelfed.cz/p/dnesnaukrajine/1037836377578386246)
+          - [Evakuace dronem](https://pixelfed.cz/p/dnesnaukrajine/1037836422261543751)
       - title: "Sobota" 
         year: "12. prosince 2026"
         sort: "2026-12-12"
