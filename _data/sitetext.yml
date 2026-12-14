@@ -38,6 +38,42 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pondělí" 
+        year: "14. prosince 2026"
+        sort: "2026-12-14"
+        pictures:
+          - ["2026-12-14-1.jpg", "Zelenský v práci."]
+          - ["2026-12-14-2.jpg", "\"Obyčejný\" Rus."]
+          - ["2026-12-14-3.jpg", "Američané přivítali Lavrova v Miami."]
+          - ["2026-12-14-4.jpg", "Kosťantynivka podle ISW."]
+        image: assets/img/timeline/2026-12-14.jpg
+        podcast: "2026-12-14.mp3"
+        desc: |
+          Ruské ministerstvo obrany v pondělí odpoledne oficiálně potvrdilo to, co Donald Trump ohlásil v pátek na Truth Social: Rusko přeruší palbu ve třech svátečních oknech. Od 24. prosince 00:01 moskevského času do 26. prosince 00:01, pak od 31. prosince do 2. ledna a nakonec od 6. do 8. ledna na pravoslavné Vánoce. První z termínů navrhl Zelenskyj a Moskva na něj podle agentury TASS kývla jako na poslední. Kreml slibuje, že se v těchto obdobích zdrží dělostřelectva, raket, letectva, dálkových zbraní i dronů, a obratem dodává, že pokud Ukrajina příměří poruší nebo zaútočí na zařízení v ruských regionech, bude reagovat „adekvátně“. Zadní vrátka jsou tak otevřená ještě dřív, než se zavřela ta přední. Jak takové pauzy vypadají v praxi, spočítala Mediazona na datech ruského Rosstatu: jediné měřitelné snížení ztrát přinesly třicetihodinové Velikonoce 2025, kdy místo obvyklých 540 až 720 mrtvých ruských vojáků denně zemřelo asi 450, tedy zhruba o čtvrtinu méně. O Dni vítězství 2025 šlo o rozdíl pár desítek, letos v květnu se sváteční dny od okolních prakticky nelišily a o Velikonocích 2026 klesly ztráty asi o pětinu. Závěr autorů zní, že na frontě ve skutečnosti příměří „prakticky neexistovalo“ a dodržovalo se nanejvýš omezení některých vzdušných úderů. Už za pár dní se každopádně dozvíme, jestli je to tentokrát jiné, nebo jestli jde zas jen o prázdné krabice zabalené do stejného vánočního papíru jako loni. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0H42iVppf1NWPw2yENXx8eFGMUa7NSGsYMoDZphpiskzxkkLXiBXoJKJJfRu8Dnzdl):
+        detail: |
+          - Britská vláda odtajnila hodnocení Společného zpravodajského výboru, podle kterého Rusko pravděpodobně v roce 2027 zesílí válku proti Ukrajině a zintenzivní hybridní operace v Evropě, tedy sabotáže, kybernetické útoky a dezinformace. Náčelník generálního štábu, letecký maršál Richard Knighton, k tomu v pondělí řekl, že Rusko letos vypálilo na Ukrajinu 120 hypersonických raket Zircon, výrazně víc než loni, a útoky balistickými raketami krátkého doletu vzrostly o 42 procent. Zároveň dodal, že „britští zpravodajští experti stále hodnotí, že Rusko téměř jistě nechce válku s NATO“, a že Putin bude vůči členským státům postupovat spíše „stále asertivnějším způsobem, který zůstane těsně pod prahem války, aby rozdělil spojence a oslabil podporu Ukrajiny“. Jinými slovy, Rusko s NATO válčit chce, jen to bude dělat tak, aby si toho NATO nevšimlo.
+          - Rusko v noci vyslalo na Ukrajinu 123 dronů včetně íránských Šahedů a klamných Gerber, ukrajinské letectvo hlásí 93 sestřelených nebo potlačených dronů. Zasaženo bylo 21 míst, trosky dopadly na dalších sedm. V Dněpropetrovské oblasti zasáhl ruský úder příměstský vlak, zemřela žena a dva lidé se zranili, později hlásilo Dnipro další dva mrtvé a sedm zraněných. Předseda dopravce Ukrzaliznycji Oleksandr Percovskyj na Facebooku napsal, že nepřítel záměrně ostřeluje dopravu a terčem se stávají i osobní vlaky, autobusy a auta. Rusové také zasáhli zařízení firmy DTEK, část Dnipra a okolí zůstala bez proudu. V Záporoží bylo v neděli zraněno šest lidí při ostřelování areálu zdravotnického zařízení v Ševčenkivském rajonu a večer další tři v části Kosmičnyj, v Doněcké oblasti si ruské útoky 13. prosince vyžádaly tři mrtvé a pět zraněných.
+          - Po ukrajinském dronovém útoku hořelo hned ve třech ruských regionech. Ve Voroněžské oblasti byl zasažen závod Voroněžsintezkaučuk ze skupiny Sibur, který vyrábí syntetický kaučuk a dodává ruskému ministerstvu obrany. V Tambovské oblasti hlásil guvernér Jevgenij Pervyšov požár v průmyslovém zařízení v mičurinském okrese, monitorovací kanály a Exilenova+ uvádějí jako pravděpodobný cíl čerpací stanici Nikolskoje na ropovodu Družba, zasaženou už 20. října. V Taganrogu v Rostovské oblasti hlásil guvernér Jurij Slusar požáry na obilném skladu, ve skladech a výrobním závodě, přičemž podle Astry hořelo u leteckého komplexu Berijev z koncernu Rostec, u závodu Pressmaš a u letiště Taganrog-Južnyj. 
+          - Britský premiér Andy Burnham oznámil, že za červnovým kybernetickým útokem na britský energetický sektor stojí ruská zpravodajská služba a vláda si je tím „téměř jistá“. Jde podle Londýna o první útok ruského státu na britskou energetickou infrastrukturu. Bezpečnostní ministr Dan Jarvis ho popsal jako útok na malý cíl s omezeným dopadem, dodávky podle něj nikdy nebyly ohroženy. Vláda uvalila sankce na Centrum 16 ruské FSB, které má být za útok odpovědné a podle Burnhama mohlo stát i za neúspěšným pokusem o útok na polskou energetiku v prosinci 2025.
+          - Ruský úder v sobotu zničil Muzeum navigace v národní rezervaci Chortycja v Záporoží. V hangáru byla plavidla vytažená z Dněpru v letech 1999 až 2005, mimo jiné briganta, kozácká válečná čajka, veslice dněperské flotily z rusko-turecké války ze 30. let 18. století a říční člun z konce 19. století, k tomu přes šedesát kotev, největší taková sbírka na Ukrajině, z nichž nejstarší pochází z 10. století. 
+          - U Kupjansku se Rusové podle mluvčího Spojených sil Viktora Trehubova snaží rozšířit šedou zónu a obsadit místa, která do ní dříve patřila. Vrchní velitel Mychajlo Drapatyj 6. prosince potvrdil, že ve městě je stále přes sto ruských vojáků, za předchozí dva týdny se jim ale nepodařilo dál proniknout. Žádný potvrzený průlom hlášen nebyl.
+          - Srbsko vyhlásilo tři dny státního smutku. Záchranáři v neděli našli tři další mrtvé, požáry jsou podle úřadů pod kontrolou. Podle New York Times uniklý ukrajinský finanční audit ukazuje, že srbský zbrojní průmysl prodával zbraně Ukrajině přes prostředníky, a to i v době, kdy se tehdejší vedení země silně přiklánělo k Rusku.
+          - Ruský vyslanec Kirill Dmitrijev v Miami oznámil, že s americkými partnery připravuje společný fond na obnovu regionu po skončení války, za kterým by měl stát Ruský přímý investiční fond.
+          - Počet obětí pátečního ruského úderu na dva autobusy v Záporoží vzrostl na 27 mrtvých včetně dítěte a zhruba 50 zraněných. 
+          - Mediazona společně s BBC News identifikovala už 291 929 ruských vojáků padlých na Ukrajině. 
+          - Na frontě byl údajně zabit velitel čečenských speciálních jednotek Apti Alaudinov. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1038132039745526934)
+          - [Ze cvičáku rovnou na frontu](https://pixelfed.cz/p/dnesnaukrajine/1038131114612796546)
+          - [Lavrov v Miami](https://pixelfed.cz/p/dnesnaukrajine/1038131150155213955)
+          - [Ruské ztráty](https://pixelfed.cz/p/dnesnaukrajine/1038131200352517253)
+          - [Nevybuchl, naštěstí](https://pixelfed.cz/p/dnesnaukrajine/1038131301002587271)
+          - [Zastavené útoky](https://pixelfed.cz/p/dnesnaukrajine/1038131370031721608)
+          - [Ruské bombardování](https://pixelfed.cz/p/dnesnaukrajine/1038131395017477257)
+          - [Ruské ztráty](https://pixelfed.cz/p/dnesnaukrajine/1038131446675393674)
+          - [Mínus](https://pixelfed.cz/p/dnesnaukrajine/1038131478867057803)
+          - [Silnice u fronty](https://pixelfed.cz/p/dnesnaukrajine/1038131497320287372)
+          - [Voroněž](https://pixelfed.cz/p/dnesnaukrajine/1038131521728797837)
       - title: "Neděle" 
         year: "13. prosince 2026"
         sort: "2026-12-13"
@@ -60784,10 +60820,10 @@ timeline:
         year: "8. prosince 2022"
         sort: "2022-12-08"
         pictures:
-          - ["2022-12-08-1.jpg", ""]
-          - ["2022-12-08-2.jpg", ""]
-          - ["2022-12-08-3.jpg", ""]
-          - ["2022-12-08-4.jpg", ""]
+          - ["2022-12-08-1.jpg", "Bachmut po masivním ostřelování ze strany Rusů."]
+          - ["2022-12-08-2.jpg", "Ukrajinský pilot stíhačky."]
+          - ["2022-12-08-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-12-08-4.jpg", "\"Tati, mám tě ráda\" na jednom z nových hrobů."]
         image: assets/img/timeline/2022-12-08.jpg
         desc: "Namátkou jsem si projel vlastní Timeline na Facebooku a padl na mě splín, když jsem si uvědomil, že spousta z těch kluků a holek na fotkách z Ukrajiny už možná nežije. Člověk si zkrátka nemusí nutně přát válku, aby se v ní ocitl. Stačí, že si ji pro vás přeje někdo jiný tam za kopečkem. A tak se ze dne na den stane, že lidi, co plánovali, že budou kuchaři, zpěváci, programátoři, učitelky, doktorky nebo mechanici, jsou bez vlastního přičinění vojáci, co bojují o vlastní existenci. Vzpomeňte si na to pokaždé, když někdo v Česku říká, že bychom neměli pomáhat Ukrajině, protože „tu nechce válku“. Ti kluci a holky ji u sebe taky nechtěli. Ale pokud nezvítězí, pravděpodobnost, že se válka přelije dál na západ, ještě vzroste. Rusko jednoduše nesmí vyjít z téhle války stejné, jako dosud bylo. A každý z nás má byť malinkou šanci přispět k tomu, aby se tak stalo. A teď [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid02rZMzD5jb5GSqCJTgypkuC4fnzTCGMEYoQ7qzWZujTC8ehCE5WfQN82ypbsXTkqqel)"
         detail: |
