@@ -23,6 +23,118 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Tuesday
+    year: December 15, 2026
+    sort: '2026-12-15'
+    pictures:
+    - - 2026-12-15-1.jpg
+      - They're going home.
+    - - 2026-12-15-2.jpg
+      - They're going home.
+    - - 2026-12-15-3.jpg
+      - Ukrainians intercepted a Russian special forces unit at the drained Kakhovka
+        Reservoir. They killed most of the soldiers and made the survivors take a
+        selfie holding a sign that read “Zaporizhzhia”—the very image Russian propaganda
+        had been so eager to capture.
+    - - 2026-12-15-4.jpg
+      - A party for a war criminal in Miami.
+    image: assets/img/timeline/2026-12-15.jpg
+    podcast: 2026-12-15.mp3
+    desc: 'The largest prisoner exchange of the entire war began today in Belarus:
+      1,702 people from each side, for a total of 3,404. Three planes carrying Ukrainian
+      prisoners landed at the Gomel airport; the Russian delegation is led by Ombudswoman
+      Jana Lantratovová, and the Ukrainian delegation by Iryna Vereshchuk, deputy
+      head of the Presidential Office. The Novaya Huta crossing is ready, and the
+      exchange is set to continue tomorrow. Russia’s RT claims that today’s exchange
+      involves 501 people from each side, but this has not been confirmed. The Ukrainian
+      side, as usual, remains silent until the people are actually home—which, after
+      four years of experience with Russian promises, is more a matter of professional
+      caution than discourtesy. Reuters dryly notes that the prisoner exchange remains
+      the only concrete result of the November talks. And [this](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02UyDmfkvJuQ1r7EAnr5tfSLtnnAoQLVLgRDXAXvQWsckrSpX7QRZrofkCtLDWQjrJl)
+      also happened:
+
+      '
+    detail: "- The SBU, together with the military intelligence agency HUR and the\
+      \ Office of the Prosecutor General, announced that six Russian officers had\
+      \ been charged in absentia in connection with the missile strike on the residential\
+      \ neighborhood of Sum on November 17, 2024. An Iskander-M warhead exploded in\
+      \ the air above high-rise buildings, killing 14 people, including two children,\
+      \ and injuring over 80 civilians. According to investigators, the decision to\
+      \ strike the civilian target was made by the chief of staff and the first deputy\
+      \ commander of the Russian Joint Forces Group; the attack was prepared by the\
+      \ deputy commander for fire support and the head of the intelligence control\
+      \ center; the intelligence chief of the group provided the supporting data;\
+      \ the launch was commanded by the head of the formation’s missile and artillery\
+      \ forces in the Voronezh region; and the order to fire was issued by the commander\
+      \ of the 112th Missile Brigade of the Moscow Military District. The charge is\
+      \ “a war crime resulting in death committed by a group of persons under Part\
+      \ 2 of Article 438 of the Ukrainian Criminal Code.” The names of the perpetrators\
+      \ were not disclosed; only their positions were revealed.\n- Russian regions\
+      \ are running out of money for the war, and this is most evident in recruitment\
+      \ bonuses. According to the Ukrainian project DeepState, six regions have reduced\
+      \ their share of the one-time bonus for new recruits to 400,000 rubles, so that\
+      \ upon signing their contracts, they receive a total of 800,000 rubles—roughly\
+      \ 8,900 euros—half of which is paid by the federal budget. St. Petersburg made\
+      \ the deepest cut, reducing the bonus from 3.9 million rubles to 800,000—a 79\
+      \ percent reduction. Smolensk has reduced its contribution four times since\
+      \ the beginning of October, most recently on December 10, from 800,000 to 400,000.\
+      \ Tyumen went from three million to 400,000 on December 1 and reserved the higher\
+      \ amount only for those interested in drone units. In November, Bloomberg counted\
+      \ more than ten regions that had slashed war allowances due to budget deficits\
+      \ and weak funding from the central government. \n- The Ukrainian and Russian\
+      \ versions of the planned holiday ceasefire differ by exactly three days, and\
+      \ this is no mistake. After a phone call with Trump, Zelenskyy announced that\
+      \ negotiators had agreed at the political level on nine days of a complete ceasefire:\
+      \ December 24–26, December 31–January 2, and January 6–8. The Russian Ministry\
+      \ of Defense, however, announced three 48-hour pauses—totaling six days—beginning\
+      \ at one minute past midnight Moscow time on December 24, December 31, and January\
+      \ 6. Moscow is thus closing each window one day earlier than Kyiv plans, even\
+      \ though Trump publicly stated that Russia had agreed to “the 24th, 25th, and\
+      \ 26th.” \n- Overnight, Russia launched 131 attack drones toward Ukraine, equipped\
+      \ with Gerbera missiles and Parodiya decoys. By 7:30 a.m., air defenses had\
+      \ shot down or intercepted 113 drones, 85 of which were jet-powered, with strikes\
+      \ affecting twelve locations. Prime Minister Serhiy Koretsky reports damage\
+      \ in ten regions and eleven people injured, including a child: power substations\
+      \ in the Rivne, Zhytomyr, and Volyn regions; power lines in the Poltava region;\
+      \ port and railway infrastructure in Odesa; residential buildings and a school\
+      \ in Zaporizhzhia; and damaged businesses in the Odesa, Dnipropetrovsk, Chernihiv,\
+      \ and Zaporizhzhia regions.\n- According to the APA news agency, the Russian\
+      \ Ministry of Digital Development is considering a monthly limit of 50 gigabytes\
+      \ on international internet traffic, with an additional fee for exceeding that\
+      \ limit. The measure could also affect Russian websites and apps that load content\
+      \ from foreign servers. ISW reports that Russia plans to restrict domestic access\
+      \ to foreign websites and that the Kremlin needs to silence voices questioning\
+      \ its claims of success on the battlefield.\n- Russian Ambassador to the UN\
+      \ Vasily Nebenzia stated at the Security Council that Moscow is prepared to\
+      \ “document security guarantees for everyone—for Russia, Ukraine, and Europe”—and\
+      \ that Russia never intended to attack European countries. In the same speech,\
+      \ however, he noted that the signed documents could “easily end up in the trash\
+      \ tomorrow.” \n- Ukrenergo has implemented 24-hour rolling blackouts starting\
+      \ today in most regions of Ukraine, and consumption restrictions are in effect\
+      \ for industrial customers.\n- The SBU uncovered a Russian agent within the\
+      \ Ukrainian military who was helping to target drone operators.\n- Britain imposed\
+      \ sanctions on the FSB's cyber unit over attacks on the energy sector. \n- According\
+      \ to the Ukrainian Embassy, Israel may join the \"Bring Kids Back UA\" initiative.\n\
+      - Russian attacks over the past day killed five people and injured 46.\n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1038497984270211604)
+
+      - [The Russians have brought out their horses again](https://pixelfed.cz/p/dnesnaukrajine/1038496564196198903)
+
+      - [Merz on the Russians](https://pixelfed.cz/p/dnesnaukrajine/1038496594822887928)
+
+      - [They didn''t make it through](https://pixelfed.cz/p/dnesnaukrajine/1038496655172110842)
+
+      - [Train Evacuated Due to Russian Drones](https://pixelfed.cz/p/dnesnaukrajine/1038496679175973371)
+
+      - [Odessa](https://pixelfed.cz/p/dnesnaukrajine/1038496707595274748)
+
+      - [Casualties in a Single Russian Village](https://pixelfed.cz/p/dnesnaukrajine/1038496746438449662)
+
+      - [Trump the Idiot](https://pixelfed.cz/p/dnesnaukrajine/1038496784681490948)
+
+      - [They captured them and took a selfie with them](https://pixelfed.cz/p/dnesnaukrajine/1038496834951473669)
+
+      '
   - title: Monday
     year: December 14, 2026
     sort: '2026-12-14'

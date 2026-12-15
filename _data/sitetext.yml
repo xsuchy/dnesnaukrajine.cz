@@ -38,6 +38,40 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Úterý" 
+        year: "15. prosince 2026"
+        sort: "2026-12-15"
+        pictures:
+          - ["2026-12-15-1.jpg", "Jedou domů."]
+          - ["2026-12-15-2.jpg", "Jedou domů."]
+          - ["2026-12-15-3.jpg", "Ukrajinci zachytili na vypuštěné Kachovské nádrži jednotku ruských speciálních sil. Většinu jejích vojáků zabili, a těm zbylým dali selfiečko s cedulí \"Záporoží\", po které ruská propaganda tolik toužila."]
+          - ["2026-12-15-4.jpg", "Párty pro válečného zločince v Miami."]
+        image: assets/img/timeline/2026-12-15.jpg
+        podcast: "2026-12-15.mp3"
+        desc: |
+          V Bělorusku dnes začala největší výměna zajatců za celou válku: 1 702 lidí z každé strany, dohromady tedy 3 404. Na letišti v Homelu přistála tři letadla s ukrajinskými zajatci, ruskou delegaci vede ombudsmanka Jana Lantratovová, ukrajinskou zástupkyně vedoucího prezidentské kanceláře Iryna Vereščuková. Přechod Novaja Huta je připraven a výměna má pokračovat i zítra. Ruská RT tvrdí, že dnes jde o 501 lidí z každé strany, potvrzeno to ale není. Ukrajinská strana tradičně mlčí, dokud lidé nejsou skutečně doma, což je po čtyřech letech zkušeností s ruskými sliby spíš profesionální obezřetnost než nezdvořilost. Reuters k tomu suše poznamenává, že výměna zajatců zůstává jediným konkrétním výsledkem listopadových jednání. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02UyDmfkvJuQ1r7EAnr5tfSLtnnAoQLVLgRDXAXvQWsckrSpX7QRZrofkCtLDWQjrJl):
+        detail: |
+          - SBU společně s vojenskou rozvědkou HUR a Úřadem generálního prokurátora oznámily podezření in absentia šesti ruským důstojníkům kvůli raketovému úderu na obytnou čtvrť Sum ze 17. listopadu 2024. Hlavice Iskanderu-M tehdy explodovala ve vzduchu nad výškovými domy, zemřelo 14 lidí včetně dvou dětí a přes 80 civilistů bylo zraněno. Podle vyšetřovatelů o úderu na civilní cíl rozhodl náčelník štábu a první zástupce velitele ruského společného uskupení sil, útok připravovali zástupce velitele pro palebné údery a vedoucí střediska zpravodajské kontroly, podklady dodal vedoucí zpravodajství uskupení, odpalu velel vedoucí raketových vojsk a dělostřelectva formace ve Voroněžské oblasti a rozkaz ke střelbě vydal velitel 112. raketové brigády Moskevského vojenského okruhu. Kvalifikace zní „válečný zločin se smrtelným následkem spáchaný skupinou osob podle druhé části článku 438 ukrajinského trestního zákoníku“. Jména pachatelů zveřejněna nebyla, jen jejich funkce.
+          - Ruským regionům dochází peníze na válku a nejlíp je to vidět na náborových bonusech. Podle ukrajinského projektu DeepState snížilo šest regionů svůj podíl na jednorázové odměně novým rekrutům na 400 tisíc rublů, takže při podpisu smlouvy dostanou celkem 800 tisíc rublů, zhruba 8 900 eur, z čehož polovinu platí federální rozpočet. Nejhlouběji řízl Petrohrad, z 3,9 milionu rublů na 800 tisíc, tedy o 79 procent. Smolensk svůj příspěvek od začátku října snižoval čtyřikrát, naposledy 10. prosince z 800 na 400 tisíc. Ťumeň šla 1. prosince ze tří milionů na 400 tisíc a vyšší částku si nechala jen pro zájemce o dronové jednotky. Bloomberg v listopadu napočítal přes deset regionů, které kvůli rozpočtovým schodkům a slabému financování z centra osekaly válečné dávky. 
+          - Ukrajinská a ruská verze plánovaného svátečního příměří se liší přesně o tři dny a není to omyl. Zelenský po telefonátu s Trumpem oznámil, že vyjednavači se na politické úrovni dohodli na devíti dnech úplného klidu zbraní, tedy 24. až 26. prosince, 31. prosince až 2. ledna a 6. až 8. ledna. Ruské ministerstvo obrany ale oznámilo tři pauzy po 48 hodinách, dohromady šest dní, vždy od jedné minuty po půlnoci moskevského času 24. prosince, 31. prosince a 6. ledna. Každé okno tak Moskva zavírá o den dřív, než ho plánuje Kyjev, ačkoliv Trump veřejně mluvil o tom, že Rusko souhlasilo s „24, 25 a 26“. 
+          - Přes noc Rusko vyslalo na Ukrajinu 131 útočných dronů doplněných Gerberami a návnadami Parodija. Protivzdušná obrana do půl osmé ráno sestřelila nebo potlačila 113 strojů, z toho 85 proudových, a zásahy se projevily na dvanácti místech. Premiér Serhij Koreckyj hlásí poškození v deseti oblastech a jedenáct zraněných včetně dítěte: rozvodny v Rivnenské, Žytomyrské a Volyňské oblasti, vedení v Poltavské, přístavní a železniční infrastrukturu v Oděse, obytné domy a školu v Záporoží a poškozené podniky v Oděské, Dněpropetrovské, Černihivské a Záporožské oblasti.
+          - Ruské ministerstvo digitálního rozvoje podle agentury APA projednává měsíční limit 50 gigabajtů na zahraniční internetový provoz s příplatkem za překročení. Opatření by se mohlo dotknout i ruských webů a aplikací, které načítají obsah ze zahraničních serverů. ISW uvádí, že Rusko plánuje omezit domácí přístup k zahraničním webům a že Kreml potřebuje umlčet hlasy zpochybňující jeho tvrzení o úspěších na bojišti.
+          - Ruský velvyslanec při OSN Vasilij Nebenzja na Radě bezpečnosti prohlásil, že Moskva je připravena „zdokumentovat bezpečnostní záruky pro všechny, pro Rusko, Ukrajinu i Evropu“, a že Rusko nikdy nemělo v úmyslu zaútočit na evropské státy. V témže projevu ale poznamenal, že podepsané dokumenty mohou „zítra klidně skončit v koši“. 
+          - Ukrenerho zavedlo na dnešek odstávky elektřiny nepřetržitě po celých 24 hodin ve většině oblastí Ukrajiny a pro průmysl platí rozpisy omezení odběru.
+          - SBU odhalila v řadách ukrajinské armády ruského agenta, který pomáhal zaměřovat operátory dronů.
+          - Británie uvalila sankce na kybernetickou jednotku FSB kvůli útokům na energetický sektor. 
+          - Izrael se podle ukrajinského velvyslanectví možná připojí k iniciativě Bring Kids Back UA.
+          - Ruské útoky za uplynulý den zabily pět lidí a 46 jich zranily.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1038497984270211604)
+          - [Rusové opět vytáhli koně](https://pixelfed.cz/p/dnesnaukrajine/1038496564196198903)
+          - [Merz k Rusům](https://pixelfed.cz/p/dnesnaukrajine/1038496594822887928)
+          - [Neprojeli](https://pixelfed.cz/p/dnesnaukrajine/1038496655172110842)
+          - [Evakuace vlaku kvůli ruským dronům](https://pixelfed.cz/p/dnesnaukrajine/1038496679175973371)
+          - [Oděsa](https://pixelfed.cz/p/dnesnaukrajine/1038496707595274748)
+          - [Ztráty v jediné ruské vesnici](https://pixelfed.cz/p/dnesnaukrajine/1038496746438449662)
+          - [Idiot Trump](https://pixelfed.cz/p/dnesnaukrajine/1038496784681490948)
+          - [Zajali je a dali jim jejich selfiečko](https://pixelfed.cz/p/dnesnaukrajine/1038496834951473669)
       - title: "Pondělí" 
         year: "14. prosince 2026"
         sort: "2026-12-14"
@@ -64158,7 +64192,6 @@ timeline:
           - ["2022-09-30-2.jpg", ""]
           - ["2022-09-30-3.jpg", ""]
           - ["2022-09-30-4.jpg", ""]
-          - ["2022-09-30-5.jpg", ""]
         image: assets/img/timeline/2022-09-30.jpg
         desc: "Rusko je teroristický stát. A dnes ráno to opět dokázalo. Ruská raketa ze systému S-300 zasáhla parkoviště kousek od kontrolního stanoviště, kde se shromažďovala auta s lidmi, kteří chtěli projet do okupovaného Záporoží a odvézt odtamtud své příbuzné a přátele. Následkem útoku zahynulo 23 lidí a dalších 28 bylo zraněno. Pár dní nazpátek jsem viděl extrémně nepříjemné video, kde toulavá kočka okusovala obličej padlého ruského vojáka. Nedával jsem ho mezi „zajímavá videa“, protože ačkoliv je válka často velmi brutální, neviděl jsem v něm žádnou reportážní hodnotu, ale pouze strašlivou tragédii. Teď mi to ale připadá jako adekvátní konec války pro toho velitele, který útok na civilní kolonu nařídil. Omlouvám se za nepříjemný úvod, ale musel jsem si ulevit. A teď [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid038Kjx9KqgRwhs2mgezHUVNfwjiXX2X5n7iyekwbE4BE7pLu4tCFFf5vPg2YY91ooul)"
         detail: |
