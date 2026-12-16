@@ -23,6 +23,153 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Wednesday
+    year: December 16, 2026
+    sort: '2026-12-16'
+    pictures:
+    - - 2026-12-16-1.jpg
+      - They're home.
+    - - 2026-12-16-2.jpg
+      - The Assassination in Odessa.
+    - - 2026-12-16-3.jpg
+      - Russian Claims Versus Reality.
+    - - 2026-12-16-4.jpg
+      - Idiots in Belarus.
+    image: assets/img/timeline/2026-12-16.jpg
+    podcast: 2026-12-16.mp3
+    desc: 'Today, Russia and Ukraine exchanged a record 3,404 prisoners of war at
+      the Belarusian border, and while people on crutches and in wheelchairs were
+      stumbling off buses at the Novaya Huta crossing, Russian ballistic missiles
+      were once again killing people in Kyiv and Kharkiv. Against this backdrop, Donald
+      Trump declared at the conclusion of the G20 summit in Miami: “I believe Putin
+      wants to make a deal. I don’t believe Zelenskyy wants to make a deal.” In addition,
+      he rambled like a senile old man about how Russia “obviously attacked from the
+      sea, because Ukraine used to have a huge amount of sea, and now it has just
+      a tiny dot,” He also claimed that Putin could occupy Odessa at any time because
+      it’s easy, and stated that “Crimea is surrounded by oceans on all sides” and
+      that Ukraine should negotiate peace because Putin has massive stockpiles of
+      missiles. It’s unbelievable how low the United States has sunk under Trump.
+      And [this](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0gX1PswcG2Xq6yvoZYpiqsACqUwa7fLRLVrTksA9Y4KestgHULRcJkxfVjv31SsTnl)
+      also happened:
+
+      '
+    detail: "- A Permsk-based propellant plant in the Urals, roughly 1,470 kilometers\
+      \ from the front lines, caught fire following a nighttime missile strike by\
+      \ Ukraine. Permsk Governor Dmitry Makhonin confirmed the missile attack, the\
+      \ damage to an administrative building, one fatality, and seven injuries, but\
+      \ did not name the plant itself. The plant belongs to the Specchimija holding\
+      \ company, which is part of the state-owned Rostec corporation; it is on the\
+      \ U.S. sanctions list and produces solid rocket fuel, according to the OSINT-Varta\
+      \ project, for the Topol, Bulava, and Yars intercontinental ballistic missiles,\
+      \ as well as for the Grad and Smerch rocket launchers. The Krymskyj viter channel\
+      \ claims that the missiles were Flamingo models; the manufacturer, Fire Point,\
+      \ released a video of a nighttime launch without specifying the target. According\
+      \ to Euromaidan Press, this is already the fourth facility linked to missile\
+      \ production reported as having been struck since December 10.\n- Zelenskyy\
+      \ told Reuters that he is willing to step down and not run for re-election if\
+      \ it would end the war. He was responding to Putin’s video address at the G20,\
+      \ in which Putin stated that Ukraine needs a legitimate government before it\
+      \ can sign a peace treaty. “Am I the problem, or are the elections? If the issue\
+      \ is me, there are other ways to resolve it,” Zelenskyy said, adding that elections\
+      \ would require a 60- to 90-day ceasefire. He rejected Trump’s call on Friday\
+      \ to fly to Moscow to meet with Putin: Putin will not come to Kyiv, and he will\
+      \ not go to Moscow; instead, he offered a neutral country or a video call. He\
+      \ is willing to freeze the conflict along the current lines, but refuses to\
+      \ cede the rest of Donbas. He called Washington’s effort to save Putin’s face\
+      \ a “huge historical mistake.” Trump again told him that he should step down\
+      \ and call new elections.\n- On the Ukrainian side of the border with Belarus,\
+      \ delegations from Ukraine, the U.S., and Russia met behind closed doors. Representing\
+      \ Ukraine were Kyrylo Budanov, head of the Office of the President; his first\
+      \ deputy, Serhiy Kyslytsya; and Davyd Arachamiya, head of the Servant of the\
+      \ People parliamentary faction; according to Belarusian media, Ombudsman Dmytro\
+      \ Lubinec and Deputy Ombudsman Iryna Vereshchuk were also present. Representing\
+      \ the U.S. were the idiots Jared Kushner and Steve Witkoff. Russia was reportedly\
+      \ represented by Boris Gryzlov, the ambassador to Belarus, who is not a member\
+      \ of the official Russian negotiating team. Belarusian media claim that the\
+      \ participants left in good spirits and continued their conversation in the\
+      \ hallways.\n- Kharkiv has been hit by Russian missiles and jet drones since\
+      \ this morning. Oleh Synehubov, head of the regional military administration,\
+      \ reports three dead and 23 injured, including a child. In the Kyiv district,\
+      \ several missiles struck an industrial zone and severely damaged a civilian\
+      \ manufacturing plant; four people are trapped under the rubble. An 85-year-old\
+      \ woman was found dead on the ninth floor of a high-rise building. In the Industrialny\
+      \ district, a drone damaged the upper floors of a 16-story building, causing\
+      \ a partial collapse; another residential building in the Saltivsky district\
+      \ was also hit. Due to a drop in grid voltage, Ukrenergo announced emergency\
+      \ power outages in Kharkiv.\n- In Kyiv, a ballistic strike left at least seven\
+      \ people dead and twenty injured, including four children. Part of the city’s\
+      \ heating network has been damaged; 308 residential buildings in the Podilskyi\
+      \ district are without heat, and outages are also expected in the Obolonskyi\
+      \ district. The Russian Ministry of Defense stated on Telegram that the targets\
+      \ included Kyiv’s Heating Plant No. 2, the Yuzhmash plant, a workshop in Pavlohrad,\
+      \ a refinery in Belovodsk, and a substation in the Sumy region. In short, Russia\
+      \ has long since made no secret of its strikes on civilian targets. The Air\
+      \ Force reports that 116 drones were shot down and strikes were carried out\
+      \ at twenty locations. Power outages affected seven regions.\n- After the G20\
+      \ summit, Zelenskyy flew to Paris for a meeting of the 11-nation coalition for\
+      \ anti-ballistic defense, which includes Ukraine, France, Germany, the United\
+      \ Kingdom, Italy, Spain, Denmark, the Netherlands, Norway, Sweden, and Poland.\
+      \ The talks were led by French Minister of the Armed Forces Alice Rufo and,\
+      \ on behalf of Ukraine, Rustem Umerov. The topic was the joint Freyja program,\
+      \ which is designed to intercept Russian ballistic missiles and serve as a more\
+      \ affordable European alternative to the American Patriot system; the first\
+      \ tests are scheduled for mid-2027. Macron stated that defending Ukraine means\
+      \ defending peace in Europe. \n- In a joint statement, Anthropic, OpenAI, and\
+      \ Meta accused the Moscow-based software company Skala Technologies of using\
+      \ artificial intelligence and social media to lure foreigners into the Russian\
+      \ military. The operation involved at least 52 people and targeted roughly twenty\
+      \ countries, mainly in Africa. It promised prospective recruits jobs as drivers,\
+      \ plumbers, and technicians, a signing bonus of $15,000, and a monthly salary\
+      \ of $2,500. According to documents cited by Anthropic, they ended up on the\
+      \ front lines and never saw the bonus. \n- Russian gas accounts for 64 percent\
+      \ of Hungary and Slovakia’s total gas imports, compared to 61 percent in 2022.\
+      \ Together, the two countries receive about 71 percent of all Russian pipeline\
+      \ gas in the EU and paid roughly 3.18 billion euros for it from January through\
+      \ October—11 percent more than last year. The EU aims to end Russian pipeline\
+      \ gas imports by September 30, 2027.\n- The Institute for the Study of War believes\
+      \ that Putin will not begin meaningful negotiations until spring 2027, as he\
+      \ is confident that his army will be able to capture the Donetsk region in the\
+      \ coming months. According to the institute, Russia is also developing modified\
+      \ versions of the Geran-5 drone designed to temporarily disable Ukrainian bridges\
+      \ across the Dnieper River.\n- According to Zelenskyy, Russia did not launch\
+      \ a single successful offensive operation throughout all of 2026. He rejected\
+      \ the Russian claim that they are two kilometers from Zaporizhzhia, stating\
+      \ that the distance is actually 22 to 23 kilometers. The main task for Commander-in-Chief\
+      \ Mykhailo Drapaty in 2027 is to hold the Donbas.\n- On the front lines, according\
+      \ to the ISW, Russian forces have advanced south of the town of Dobropillya,\
+      \ while near Chasove Yar, Ukrainian forces repelled an attempt to break through.\
+      \ In the Zaporizhzhia sector, according to OSINT analyses, Ukrainian forces\
+      \ are advancing south of the Uspenivka-Novoivanivka road and are eliminating\
+      \ Russian positions on the flanks.\n- In November, while attempting to shoot\
+      \ down attacking drones, Russian air defense forces struck a passenger car on\
+      \ a highway near Donetsk. It has now come to light that a senior lieutenant\
+      \ and employee of the Ministry of the Interior of the Donetsk Region’s occupation\
+      \ administration died in the car. \n- A car exploded this morning in Odessa\
+      \ near an apartment building on Lyustdorfskaya Street; the driver of the BMW\
+      \ was injured. The SBU and the police are investigating the incident as a terrorist\
+      \ attack.\n- The Russian neo-Nazi unit DŠRG Rusič reported that, due to heavy\
+      \ casualties, it is not currently participating in combat operations. \n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1038824154339001796)
+
+      - [Kyiv](https://pixelfed.cz/p/dnesnaukrajine/1038822474489238965)
+
+      - [The Flamingo Is Flying](https://pixelfed.cz/p/dnesnaukrajine/1038822508062086582)
+
+      - [The Idiots Kushner and Witkoff in Belarus](https://pixelfed.cz/p/dnesnaukrajine/1038822549962847671)
+
+      - [Ibid.](https://pixelfed.cz/p/dnesnaukrajine/1038822579787199928)
+
+      - [The Russians…](https://pixelfed.cz/p/dnesnaukrajine/1038822608592250297)
+
+      - [Trump''s Insane Speech](https://pixelfed.cz/p/dnesnaukrajine/1038822639947167163)
+
+      - [Lithuanian Foreign Minister in Zaporizhzhia](https://pixelfed.cz/p/dnesnaukrajine/1038822659258303932)
+
+      - [Bull''s-eye!](https://pixelfed.cz/p/dnesnaukrajine/1038822708658562493)
+
+      - [He didn''t run away](https://pixelfed.cz/p/dnesnaukrajine/1038822729263203775)
+
+      '
   - title: Tuesday
     year: December 15, 2026
     sort: '2026-12-15'

@@ -38,6 +38,44 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Středa" 
+        year: "16. prosince 2026"
+        sort: "2026-12-16"
+        pictures:
+          - ["2026-12-16-1.jpg", "Jsou doma."]
+          - ["2026-12-16-2.jpg", "Atentát v Oděse."]
+          - ["2026-12-16-3.jpg", "Ruské tvrzení versus realita."]
+          - ["2026-12-16-4.jpg", "Idioti v Bělorusku."]
+        image: assets/img/timeline/2026-12-16.jpg
+        podcast: "2026-12-16.mp3"
+        desc: |
+          Na běloruské hranici si dnes Rusko a Ukrajina vyměňovaly rekordních 3 404 zajatců, a zatímco se u přechodu Novaja Huta potáceli z autobusů lidé o berlích a na invalidních vozících, ruské balistické rakety opět zabíjely v Kyjevě a Charkově. Na pozadí toho Donald Trump na závěr summitu G20 v Miami prohlásil: "Věřím, že Putin chce uzavřít dohodu. Nevěřím, že Zelenskyj chce uzavřít dohodu." Kromě toho blábolil jako dementní stařík o tom, že Rusko "zjevně zaútočilo z moře, protože Ukrajina měla obrovské množství moře, a teď má jen drobnou tečku", Oděsu by prý Putin mohl kdykoliv obsadit, protože je to snadné, prohlásil také, že „Krym je ze všech stran obklopen oceány“ a že Ukrajina by měla jednat o míru, protože Putin má obrovské zásoby raket. Neuvěřitelné, jak hluboko Spojené státy pod Trumpem klesly. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0gX1PswcG2Xq6yvoZYpiqsACqUwa7fLRLVrTksA9Y4KestgHULRcJkxfVjv31SsTnl):
+        detail: |
+          - Permský prachárenský závod na Urale, zhruba 1 470 kilometrů od fronty, hořel po nočním úderu ukrajinských raket. Permský gubernátor Dmitrij Machonin potvrdil raketový útok, poškozenou administrativní budovu, jednoho mrtvého a sedm zraněných, samotný závod ale nepojmenoval. Podnik patří do holdingu Specchimija pod státní korporací Rostec, je na americkém sankčním seznamu a vyrábí tuhé raketové palivo, podle projektu OSINT-Varta pro mezikontinentální rakety Topol, Bulava a Jars i pro raketomety Grad a Smerč. Kanál Krymskyj viter tvrdí, že šlo o rakety Flamingo, výrobce Fire Point zveřejnil video z noční odpalovací akce bez uvedení cíle. Podle Euromaidan Press je to už čtvrtý závod napojený na raketovou výrobu hlášený jako zasažený od 10. prosince.
+          - Zelenskyj řekl agentuře Reuters, že je ochoten odstoupit a znovu nekandidovat, pokud to ukončí válku. Reagoval na Putinův videoprojev na G20, podle kterého Ukrajina potřebuje legitimní vládu, než půjde podepsat mírovou smlouvu. "Problém jsem já, nebo volby? Pokud je otázka ve mně, dá se to vyřešit jinak," řekl Zelenský s tím, že volby by vyžadovaly příměří na 60 až 90 dní. Trumpovu páteční výzvu, aby letěl za Putinem do Moskvy, odmítl: Putin do Kyjeva nepřijede a on do Moskvy nepojede, nabídl neutrální zemi nebo videohovor. Je ochoten zmrazit konflikt na současné linii, zbytek Donbasu ale vydat odmítá. Snahu Washingtonu zachránit Putinovi tvář nazval "obrovskou historickou chybou". Trump mu opět vzkázal, že by měl odstoupit a vypsat nové volby.
+          - Na ukrajinské straně hranice s Běloruskem se za zavřenými dveřmi sešly delegace Ukrajiny, USA a Ruska. Za Ukrajinu jednali vedoucí Kanceláře prezidenta Kyrylo Budanov, jeho první náměstek Serhij Kyslycja a šéf frakce Sluha národa Davyd Arachamija, podle běloruských médií také ombudsman Dmytro Lubinec a náměstkyně Iryna Vereščuk. Za USA idioti Jared Kushner a Steve Witkoff. Rusko mělo zastupovat velvyslanec v Bělorusku Boris Gryzlov, který není členem oficiálního ruského vyjednávacího týmu. Běloruská média tvrdí, že účastníci odcházeli v dobré náladě a pokračovali v hovoru na chodbách.
+          - Charkov zasáhly od rána ruské rakety a proudové drony. Šéf krajské vojenské správy Oleh Syněhubov hlásí tři mrtvé a 23 zraněných včetně dítěte. V Kyjivském rajonu zasáhlo několik raket průmyslovou zónu a těžce poškodilo civilní výrobní podnik, pod sutinami uvízli čtyři lidé. V devátém patře výškového domu našli mrtvou pětaosmdesátiletou ženu. V rajonu Industrialnyj poškodil dron horní patra šestnáctipatrového domu, která se částečně zřítila, další zásah dostal obytný dům v Saltivském rajonu. Kvůli poklesu napětí v síti vyhlásilo Ukrenergo v Charkově nouzové odstávky elektřiny.
+          - V Kyjevě si balistický úder vyžádal nejméně sedm mrtvých a dvacet zraněných, mezi nimi čtyři děti. Poškozená je část městské teplárenské sítě, v Podilském rajonu zůstalo bez topení 308 obytných domů a výpadky hrozí i v Obolonském rajonu. Ruské ministerstvo obrany na Telegramu uvedlo, že cílem byla kyjevská Teplárna č. 2, dále závod Južmaš, dílna v Pavlohradu, rafinerie v Belovodsku a rozvodna v Sumské oblasti. Rusko se zkrátka údery na civilní cíle už dávno netají. Letectvo hlásí 116 sestřelených dronů a zásahy na dvaceti lokalitách. Výpadky proudu postihly sedm oblastí.
+          - Zelenskyj přiletěl po G20 do Paříže na jednání koalice jedenácti zemí pro protibalistickou obranu, kam patří Ukrajina, Francie, Německo, Británie, Itálie, Španělsko, Dánsko, Nizozemsko, Norsko, Švédsko a Polsko. Jednání vedli francouzská ministryně pro ozbrojené síly Alice Rufo a za Ukrajinu Rustem Umerov. Tématem je společný program Freyja, který má zachytávat ruské balistické rakety a být levnější evropskou alternativou k americkým Patriotům; první testy se plánují na polovinu roku 2027. Macron prohlásil, že bránit Ukrajinu znamená bránit mír v Evropě. 
+          - Anthropic, OpenAI a Meta ve společném prohlášení obvinily moskevskou softwarovou firmu Skala Technologies, že pomocí umělé inteligence a sociálních sítí lákala cizince do ruské armády. Operaci zajišťovalo nejméně 52 lidí a mířila do zhruba dvaceti zemí, převážně v Africe, zájemcům slibovala práci řidičů, instalatérů a techniků, podpisový bonus 15 000 dolarů a plat 2 500 dolarů měsíčně. Podle dokumentů, které zmiňuje Anthropic, měli skončit na frontě a bonus nikdy neviděli. 
+          - Ruský plyn tvoří 64 procent celkového dovozu plynu Maďarska a Slovenska, zatímco v roce 2022 to bylo 61 procent. Obě země dohromady odebírají asi 71 procent veškerého ruského potrubního plynu v EU a od ledna do října za něj zaplatily zhruba 3,18 miliardy eur, o 11 procent víc než loni. Dovoz ruského plynu potrubím chce EU ukončit do 30. září 2027.
+          - Institut pro studium války soudí, že Putin smysluplná jednání nezahájí dřív než na jaře 2027, protože věří, že jeho armáda stihne dobýt Doněckou oblast v nejbližších měsících. Rusko podle ústavu také vyvíjí upravené verze dronu Geran-5, které mají dočasně vyřadit ukrajinské mosty přes Dněpr.
+          - Rusko podle Zelenského za celý rok 2026 nezahájilo jedinou úspěšnou ofenzivní operaci. Ruské tvrzení, že jsou dva kilometry od Záporoží, odmítl, podle něj je to 22 až 23 kilometrů. Hlavním úkolem vrchního velitele Mychajla Drapatého pro rok 2027 má být udržení Donbasu.
+          - Na frontě ruské síly podle ISW postoupily jižně od města Dobropillja, u Časového Jaru Ukrajinci odrazili pokus o průlom. V Záporožském sektoru podle OSINT analýz Ukrajinci postupují jižně od silnice Uspenivka-Novoivanivka a likvidují ruské pozice na křídlech.
+          - Ruská PVO v listopadu během pokusu sestřelit útočící drony zasáhla palbou osobní auto na dálnici u Doněcku. Nyní vyšlo najevo, že v autě zemřela starší poručice a zaměstnankyně ministerstva vnitra okupační správy Doněcké oblasti. 
+          - V Oděse dnes ráno vybuchlo auto u obytného domu v Ljustdorfské ulici, zraněn byl řidič BMW. SBU a policie případ vyšetřují jako teroristický útok.
+          - Ruská neonacistická jednotka DŠRG Rusič informovala, že se kvůli vysokým ztrátám aktuálně neúčastní bojových akcí. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1038824154339001796)
+          - [Kyjev](https://pixelfed.cz/p/dnesnaukrajine/1038822474489238965)
+          - [Plameňák letí](https://pixelfed.cz/p/dnesnaukrajine/1038822508062086582)
+          - [Idioti Kushner a Witkoff v Bělorusku](https://pixelfed.cz/p/dnesnaukrajine/1038822549962847671)
+          - [Tamtéž](https://pixelfed.cz/p/dnesnaukrajine/1038822579787199928)
+          - [Rusové…](https://pixelfed.cz/p/dnesnaukrajine/1038822608592250297)
+          - [Trumpův dementní projev](https://pixelfed.cz/p/dnesnaukrajine/1038822639947167163)
+          - [Litevský ministr zahraničí v Záporoží](https://pixelfed.cz/p/dnesnaukrajine/1038822659258303932)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1038822708658562493)
+          - [Neutekl](https://pixelfed.cz/p/dnesnaukrajine/1038822729263203775)
       - title: "Úterý" 
         year: "15. prosince 2026"
         sort: "2026-12-15"
@@ -64349,10 +64387,10 @@ timeline:
         year: "24. září 2022"
         sort: "2022-09-24"
         pictures:
-          - ["2022-09-24-1.jpg", ""]
-          - ["2022-09-24-2.jpg", ""]
-          - ["2022-09-24-3.jpg", ""]
-          - ["2022-09-24-4.jpg", ""]
+          - ["2022-09-24-1.jpg", "Je to tak, Bělorusové vytvořili v pořadí třetí prapor."]
+          - ["2022-09-24-2.jpg", "\"Omlouváme se, nikdy jsme nechtěli nikomu ublížit.\" Zajímavý vzkaz objevili Ukrajinci po ústupu ruské armády."]
+          - ["2022-09-24-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-09-24-4.jpg", "German je Estonec bojující po boku Ukrajinců, držitel ukrajinského Řádu za odvahu. Dvakrát ho zranili, ale jak sám říká: \"Je potřeba dokončit práci.\""]
         image: assets/img/timeline/2022-09-24.jpg
         desc: "Přestože se v Rusku událo několik demonstrací proti ohlášené mobilizaci, rozhodně nenabyly masový rozměr. Častým argumentem (nebo spíš omluvou), proč Rusové neprotestují, je, že by za účast na protestech mohli jít do vězení. Ano, mohli, tak už to v totalitních státech bývá. Zkuste ale podobný argument říct Íráncům. V autokratickém Íránu před pár dny zemřela ve vazbě žena, kterou zatkla mravnostní policie za špatně nasazený hidžáb, což vyvolalo masové protesty napříč zemí. Nad některými městy už vláda úplně ztratila kontrolu a demonstranti se nebojí ani přímých střetů s policií, kvůli čemuž už několik desítek demonstrantů zemřelo. Na mnoha místech demonstrace vedou ženy, které si hromadně sundávají pokrývky hlavy a společně s ostatními volají po pádu prezidenta a konci islámské republiky. Za to všechno jim hrozí nejen vězení, ale také poprava. Mezitím Rusové mají víc práce s točením videí na mobily, jak pořádková policie odvádí z davu další a další protestující – a těch je navíc zoufale málo. Větší davy vytvořili příznivci připojení okupovaných oblastí k Rusku. Pořád tedy čekám na tisíce lidí v ulicích a týdny trvající nepokoje po vzoru Íránu. Ale čím dál víc se zdá, že se toho nedočkám. Tak přeji příjemnou mohylizaci! Tady jsou [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid0A3muwpwTSjeU7FzYSGSPKM9nBRZ2Gbf2dnbGGPewaqLH1SbEyDeeYcBGQt2sk1Tbl)"
         detail: |
@@ -64372,10 +64410,10 @@ timeline:
         year: "23. září 2022"
         sort: "2022-09-23"
         pictures:
-          - ["2022-09-23-1.jpg", ""]
-          - ["2022-09-23-2.jpg", ""]
-          - ["2022-09-23-3.jpg", ""]
-          - ["2022-09-23-4.jpg", ""]
+          - ["2022-09-23-1.jpg", "Ukrajinci odpočívají v typicky ukrajinské přírodě."]
+          - ["2022-09-23-2.jpg", "Z USA míří další zásilka zbraní a munice."]
+          - ["2022-09-23-3.jpg", "Hlasovací listy referenda."]
+          - ["2022-09-23-4.jpg", "Aktualizované ruské ztráty."]
         image: assets/img/timeline/2022-09-23.jpg
         desc: "Rusové na okupovaných územích včetně částí Záporožské a Chersonské oblasti spustili svá „referenda“. A představitelé Ukrajiny správně poznamenali, že je to v první řadě propagandistické divadlo. Volební „komisaři“ obchází lidi, a ti hlasují přímo na ulici nebo dokonce doma za zavřenými dveřmi. V praxi to znamená, že vám na dveře zazvoní „komisaři“ s doprovodem vojáků, abyste hlasovali, když neotevřete, hrozí, že dveře vyrazí, a když hlasujete 'ne', dělají si poznámky. Teprve 27. se prý umožní lidem hlasovat i na veřejných místech. Neexistují žádné plenty, tedy ani žádná tajná volba, na místě nejsou žádní pozorovatelé ani nezávislé organizace. Prostě komedie. Smysl referend je podle analytiků nejspíš dvojí: jednak ospravedlnit mobilizaci v očích ruské veřejnosti a potenciálně mobilizovat další muže na nově „ruských“ územích, jednak mít možnost eskalovat konflikt, protože v případě anexe všech čtyřech (ale i pouze některých) oblastí by Rusko mohlo tvrdit, že se neválčí na Ukrajině, ale na ruském zemí. Rusko nicméně považuje za svůj i Krym, přesto po ukrajinských útocích na krymské instalace k žádné eskalaci nedošlo. Je to každopádně naprosto cynický a odporný krok, který (nejen) Západ nemůže Rusku nechat projít už jen proto, že by se tím vytvořil nebezpečný precedens v mezinárodních vztazích. Každý by příště mohl vpadnout s tanky na cizí území, zinscenovat tam referendum a pak tvrdit, že je okupované území legálně jeho. Jedna nizozemská televize to trefně glosovala a vyhlásila referendum o připojení Ruska k Nizozemsku. Že je to absurdní? Ano. Přesně tak. A ještě se stalo [tohle](https://www.facebook.com/tomak.dvorak/posts/pfbid02PGeV6W9dBhqLHKvGoTbXJqhBEgkFbAUZQDb8y49dqNpbDzYsgfWt4ayNxRvioZmVl)"
         detail: |
@@ -64398,12 +64436,10 @@ timeline:
         year: "22. září 2022"
         sort: "2022-09-22"
         pictures:
-          - ["2022-09-22-1.jpg", ""]
-          - ["2022-09-22-2.jpg", ""]
-          - ["2022-09-22-3.jpg", ""]
-          - ["2022-09-22-4.jpg", ""]
-          - ["2022-09-22-5.jpg", ""]
-          - ["2022-09-22-6.jpg", ""]
+          - ["2022-09-22-1.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-09-22-2.jpg", "Protesty v Rusku."]
+          - ["2022-09-22-3.jpg", "Hezká chvíle mezi boji."]
+          - ["2022-09-22-4.jpg", "Ptáček jede domů!"]
         image: assets/img/timeline/2022-09-22.jpg
         desc: "S napětím jsem očekával, s jakou historkou přijdou dezinformační kanály pro vysvětlení mobilizace. Jeden konzument mi to dneska sám napsal do Messengeru: Rusové prý vyčerpali ukrajinskou armádu tím, že o ní zničili svoji starou techniku, a teď tam pošlou 300 000 lidí s moderní výzbrojí. Jakoby... eh... kde začít. Tak v první řadě tanky T-90M, T-80BV a T-72B3M JSOU moderní ruská výzbroj. Stejně tak letouny Su-30M, Su-34, raketomety TOS-1M, pušky AK-12, ASM-VAL nebo různá obrněná vozidla. Rusko NEMÁ nic modernějšího, než co už na Ukrajině nasadilo (a ve velkých počtech ztratilo). Naopak kupící se ztráty nutí Rusko používat čím dál starší techniku i výzbroj a analytici aktuálně spekulují, že Rusko nemá ani jak ohlášených 300 000 branců vyzbrojit, aby měli na bojišti 21. století šanci. Byla by ta tvrzení legrační, pokud by za půl roku jejich šiřitelé uznali, že se mýlili, jako se mýlili ve všem doteď. Jenže takhle oni bohužel nepřemýšlí. Chyba není cokoliv, co by dokázali uznat. Tak jsem zvědavý, s čím přijdou potom. A teď už [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid02tE5aRtpjp2cbzqwYVyyTiPL1NGkdYGCig99n9ibdaojQNpsnq9ju9bAmp9aFyhual)"
         detail: |
@@ -64424,12 +64460,10 @@ timeline:
         year: "21. září 2022"
         sort: "2022-09-21"
         pictures:
-          - ["2022-09-21-1.jpg", ""]
-          - ["2022-09-21-2.jpg", ""]
-          - ["2022-09-21-3.jpg", ""]
-          - ["2022-09-21-4.jpg", ""]
-          - ["2022-09-21-5.jpg", ""]
-          - ["2022-09-21-6.jpg", ""]
+          - ["2022-09-21-1.jpg", "Bezolovnatý neměli."]
+          - ["2022-09-21-2.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-09-21-3.jpg", "Ruští zajatci."]
+          - ["2022-09-21-4.jpg", "Ne, to není rekonstrukce bitvy 2. světové války, ale výzbroj ruského brance."]
         image: assets/img/timeline/2022-09-21.jpg
         desc: "Putin dnes ráno ohlásil částečnou mobilizaci. Znamená to mimo jiné, že se každý, kdo prošel vojenským výcvikem, musí hlásit do služby a nesmí opustit Rusko, dokonce ani oblast svého bydliště. Údajně je cílem vyzbrojit a poslat na Ukrajinu až 300 000 vojáků. Zároveň dekret o mobilizaci obsahuje bod, kterým se prodlužují na neurčito kontrakty všech smluvních vojáků, kteří už nyní bojují. Finský prezident krok komentoval slovy, že Putin zahrál „all-in“. Rusko tak nyní stojí před poslední šancí zbavit se diktátora. Pokud ji nevyužije a nepřijdou masové protesty vedoucí ke svržení stávající moci, pak si Rusové právem zaslouží cokoliv, co v příštích měsících přijde. Putin také taky – jako obvykle – pohrozil světu použitím jaderných zbraní a ministr obrany Šojgu dokonce během briefingu otevřeně prohlásil, že Rusko nebojuje pouze s Ukrajinou, nýbrž vede válku s celým „kolektivním Západem“. Ano, podle Šojgua s námi Rusko nyní válčí. Není tedy na čase vzít Rusy za slovo a začít se vypořádávat s kolaboranty v našich řadách tak, jak se na válečný stav sluší? Ale víc o mobilizaci a reakcích na ni rozebereme v jednotlivých bodech dnešních [aktualit](https://www.facebook.com/tomak.dvorak/posts/pfbid0UKf7m1iukbNyGepmWGbW8yQhvYwAE8qMhHWpV3NLWivZemW7qWK2XfDAkaMwFifMl)"
         detail: |
@@ -64455,10 +64489,10 @@ timeline:
         year: "20. září 2022"
         sort: "2022-09-20"
         pictures:
-          - ["2022-09-20-1.jpg", ""]
-          - ["2022-09-20-2.jpg", ""]
-          - ["2022-09-20-3.jpg", ""]
-          - ["2022-09-20-4.jpg", ""]
+          - ["2022-09-20-1.jpg", "Osvobození Svjatohirsku,"]
+          - ["2022-09-20-2.jpg", "Rusové u vraku vlastního tanku."]
+          - ["2022-09-20-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-09-20-4.jpg", "Ne, to nejsou makety v nadživotní velikosti."]
         image: assets/img/timeline/2022-09-20.jpg
         desc: "Ukrajinci spustili iniciativu „Chci žít“ určenou ruským vojákům. Obsahuje výzvu ke složení zbraní a telefonní čísla nebo kanály na Telegramu, kam se můžou Rusové obrátit, pokud se rozhodnou vzdát. Zároveň ukrajinská SBU zveřejnila několik hovorů, kdy už Rusové výzvu využili. Rusko podle všech objektivních měřítek začíná válku prohrávat a ukrajinské velení Jih navíc už několik dní mluví o tom, že s Rusy sevřenými mezi postupující ukrajinskou armádou u Chersonu a Dněprem vede dialog o jejich kapitulaci. Legrační je ve světle posledního vývoje – už tradičně – ruská propaganda, která si nemůže vybrat, jestli bude svým posluchačům tvrdit, že na Ukrajině svádí válku s NATO, nebo bude varovat NATO a zastrašovat jeho členy atomovými zbraněmi, aby do války nevstupovalo. A tak dělá pro jistotu oboje. Tak či tak tím Rusko přiznává, že jakmile proti němu stojí technika NATO, jím vycvičení vojáci a jeho strategie, tak si neškrtá. A to je fajn slyšet. Na rozdíl od některých [novinek](https://www.facebook.com/tomak.dvorak/posts/pfbid0pNrV9A8G8vptmSr15vjQrbN2YWSf5fgmFQhXKRxhJBENc47zsSHTzpxBMgpTDwucl)"
         detail: |
@@ -64482,10 +64516,10 @@ timeline:
         year: "19. září 2022"
         sort: "2022-09-19"
         pictures:
-          - ["2022-09-19-1.jpg", ""]
-          - ["2022-09-19-2.jpg", ""]
-          - ["2022-09-19-3.jpg", ""]
-          - ["2022-09-19-4.jpg", ""]
+          - ["2022-09-19-1.jpg", "Vyšetřovatelé pospávají v pauzách mezi exhumací dalších těl z hromadného hrobu v Izjumu."]
+          - ["2022-09-19-2.jpg", "Osvobození občané Srí Lanky."]
+          - ["2022-09-19-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-09-19-4.jpg", "8letá Maria právě pohřbila tátu."]
         image: assets/img/timeline/2022-09-19.jpg
         desc: "Kolaborant Stremousov, Rusy dosazený šéf Chersonské oblasti, byl zachycený na videu, jak mluví k dětem v jedné ze středních škol v Chersonu. V projevu, který nápadně připomínal projevy těch nejtupějších příznivců stran, jako je SPD nebo Trikolóra, prohlásil mimo jiné, že „nedovolí (Západu), aby dělal z jejich kluků holky“ nebo že se postará, aby „američtí kazatelé dál neučili 13leté dívky, jak používat kondomy“. Podle výrazů v dětském publiku ani středoškoláci nedokázali skrývat, jak moc jim celý projev přišel debilní. Někteří kroutili hlavou, někteří se nevěřícně usmívali, jiní si pokládali dlaň na čelo. Nešlo si ale nevšimnout právě té podobnosti s hoaxy a narativy, které mezi nevzdělanou částí české populace (ale třeba i mezi americkými konzervativci) šíří ruská propaganda: zkažený Západ, dekadentní liberální dekadence, zlá antikoncepce, nutnost chránit naše děti... Nenechte s sebou podobně manipulovat. Liberální demokracie sice umožňuje i hodně divné názory a postoje, ale jejím opakem je totalita. A právě za ní lidé, kteří takovou propagandu šíří, možná nevědomky, ale tak či tak bojují. No a pak se dělo ještě [tohle](https://www.facebook.com/tomak.dvorak/posts/pfbid0pnSePhWUpt6jgKxZNB2uri8Set88Bn7VT3CZywV6oh8M4oTjAcMdjGbvhxN1dY7tl)"
         detail: |
@@ -64510,8 +64544,6 @@ timeline:
           - ["2022-09-18-2.jpg", ""]
           - ["2022-09-18-3.jpg", ""]
           - ["2022-09-18-4.jpg", ""]
-          - ["2022-09-18-5.jpg", ""]
-          - ["2022-09-18-6.jpg", ""]
         image: assets/img/timeline/2022-09-18.jpg
         desc: "Od vypuknutí války na Ukrajině se Česko opakovaně dostává do titulků zahraničních novin. A tentokrát nejen kvůli skandálům, naopak! Ostrá česká kritika Ruska, rychlá a efektivní pomoc Ukrajině a jasné postoje současných vládních činitelů k celé válce nám během několika měsíců vytvořily ve světě image malého, ale odhodlaného národa a spolehlivého partnera pro demokratický svět. Nyní opět zahraniční deníky citují pirátského ministra zahraničí Jana Lipavského, který volá po vytvoření mezinárodního tribunálu pro vyšetřování a trestání válečných zločinů Ruska tak, jako když v devadesátých letech vznikl Mezinárodní trestní tribunál pro bývalou Jugoslávii. Znovu díky všem, kteří ve volbách volili demokratickou opozici a zajistili tím, že za nás teď do světa nemluví Babiš. To by byla strašlivá ostuda. Ale teď už [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid02HHMdAcFhvyDV5bRBck14XL4j6TBT4PbP8ZBXwxb7BZCR9CbUFAKappo8yX8KEbwEl) – ty totiž tak pozitivní nejsou."
         detail: |
@@ -64539,6 +64571,8 @@ timeline:
         pictures:
           - ["2022-09-17-1.jpg", ""]
           - ["2022-09-17-2.jpg", ""]
+          - ["2022-09-17-3.jpg", ""]
+          - ["2022-09-17-4.jpg", ""]
         image: assets/img/timeline/2022-09-17.jpg
         desc: "Den, který trávím v Krkonoších na svatbě. Je fajn si občas při tom všem připomenout, že jsou na tom světě i hezké věci. Internet nás propojil na takové vzdálenosti a takovou rychlostí, že bohužel také víme o všem špatném, co se na světě děje a můžeme to sledovat doslova z první ruky. Nebo můžeme počítač zaklapnout a všechny ty hrůzy ignorovat – stejně na ně nemáme žádný vliv, ne? Je pravda, že vliv na dění ve světě máme minimální. Ale přesto považuju za důležitou věc se nepřestat zajímat. Už jenom proto, že se pak můžeme poučit z chyb ostatních a neopakovat je. A to za to stojí, nemyslíte? Ale teď už [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid01MmSpdikJQS2VnksFFCCMhwNWRrJmpqjYKbvc8GEsoE1EsbqB1rk9BUaTSDuZ8Tsl)."
         detail: |
