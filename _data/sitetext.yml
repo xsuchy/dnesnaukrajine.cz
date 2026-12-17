@@ -38,6 +38,42 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Čtvrtek" 
+        year: "17. prosince 2026"
+        sort: "2026-12-17"
+        pictures:
+          - ["2026-12-17-1.jpg", "Ruská jednosměrná jízdenka na frontu."]
+          - ["2026-12-17-2.jpg", "Mínus ruský vlak."]
+          - ["2026-12-17-3.jpg", "Další čtyřnohý hrdina Ukrajiny."]
+          - ["2026-12-17-4.jpg", "Ukrajinský voják po roce v ruském zajetí."]
+        image: assets/img/timeline/2026-12-17.jpg
+        podcast: "2026-12-17.mp3"
+        desc: |
+          Zelenskyj v rozhovoru pro francouzskou BFM TV reagoval na Trumpův proslov, jehož úryvky dnes sám Trump šířil na síti X. V proslovu totiž Trump tvrdil, že Rusko chce mír, zatímco Ukrajina ne. Zelenskyj na to konto prohlásil, že to jen ukazuje, že se Trump staví na stranu Ruska, a dodal: "Ukončit válku na úkor Ukrajiny je rozhodně nespravedlivé. Je (pro Trumpa) zkrátka jednodušší nechat cenu za ukončení války zaplatit menší z obou zemí." Každopádně, zatímco americký prezident nazývá přítelem Putina, Evropa dnes Zelenskému v Bruselu rozvinula červený koberec a členské státy ráno formálně odblokovaly poslední dva vyjednávací clustery pro vstup Ukrajiny do EU. Maďarsko a Slovensko své výhrady nakonec stáhly, největší zdržení tak způsobily obavy Polska z konkurence ukrajinského zemědělství a dopravy. S Ursulou von der Leyenovou pak Zelenskyj podepsal memorandum o obranném průmyslu a v sídle NATO ho přijal Mark Rutte. Financování Ukrajiny na rok 2027 ovšem Evropská rada znovu odložila, nové půjčky odmítají Bulharsko, Česko, Maďarsko a Slovensko. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0ckomLiZrfKpu1urV5Z5RoBzYr67VbSKKBko1Tpf6BUpv7X77Sb7BjBD3hfyc7RfWl):
+        detail: |
+          - Generální štáb potvrdil, že ukrajinské síly v noci zasáhly rafinerii v Rjazani, jednu z největších v Rusku s projektovanou kapacitou 17,1 milionu tun ropy ročně. Poškozeny jsou podle hlášení dvě primární destilační jednotky AVT-1 a AVT-4, tedy srdce celého závodu. Bez nich se ropa nemá kde rozdělit na benzin, naftu a letecký petrolej a stojí proto veškerá navazující výroba. Část produkce rafinerie přitom putuje k ruské armádě. Exilový kanál Astra podle svědeckých záběrů identifikoval zásah také u trakční rozvodny Lisok, která napájí železniční síť. Ruské ministerstvo obrany tvrdí, že mezi středečním večerem a čtvrtečním ránem sestřelilo nad Ruskem a Krymem 408 ukrajinských dronů, z toho 117 nad Rjazaňskou oblastí.
+          - Rusko v noci vypustilo 152 útočných dronů, z toho 90 proudových. Protivzdušná obrana jich podle letectva sestřelila nebo potlačila 105, zásahy jsou hlášeny na devatenácti místech a padající trosky na osmi. Terčem byla znovu energetika. Ve Vinnycké oblasti šlo o masivní útok, který si naštěstí nevyžádal oběti, poškozené rozvody hlásí také Dněpropetrovsko, Doněcko, Záporoží, Mykolajivsko, Charkovsko a Chersonsko. Ukrenergo ráno potvrdilo výpadky v sedmi oblastech, jen v Záporožské přišlo o proud přes 14 800 odběratelů. Za uplynulý den si ruské útoky podle místních úřadů vyžádaly dvanáct mrtvých, mezi nimi jedno dítě, a nejméně 73 zraněných.
+          - SBU a generální prokuratura obvinily v nepřítomnosti další tři ruské velitele z raketového úderu na obytný dům v Umani z 28. dubna 2023, při němž zahynulo 24 lidí, z toho šest dětí, a osm dalších bylo zraněno. Jde o generálmajora Sergeje Kuvaldina, velitele ruského dálkového letectva, plukovníka Ilju Korjakina, zástupce velitele a náčelníka štábu 22. divize těžkých bombardérů, a podplukovníka Oleksandra Senčenka ze 121. pluku. Střely Ch-101 podle vyšetřovatelů odstartovaly z letounu Tu-95MSM z letiště Oleňja v Murmanské oblasti.
+          - Velitel ukrajinských výsadkových vojsk Oleh Apostol veřejně prohlásil, že náčelník ruského generálního štábu Valerij Gerasimov "podává Putinovi nepravdivé informace a věří hlášením podřízených, aniž by je ověřoval". Naráží na Gerasimovovo tvrzení z 9. prosince, že ruské jednotky dobyly Orichiv a stojí dva kilometry od Záporoží. Projekt DeepState i ukrajinští analytici to odmítli: Orichiv zůstává pod ukrajinskou kontrolou a od samotného Záporoží jsou ruské síly nejméně dvacet kilometrů. 
+          - Rusové podle ukrajinské 154. samostatné mechanizované brigády shromáždili v huljajpolském směru 50 000 až 70 000 vojáků, a přitom fakticky ničeho nedosahují. Taktika se ale prý mění: obrněná vozidla mají dovézt útočné skupiny pouze co nejblíž k linii a zbytek už chodí vojáci pěšky. Pokus o mechanizovaný útok na začátku prosince skončil podle brigády odhalením a zničením techniky pomocí dronů.
+          - Noční nálet na Záporoží zranil nejméně 23 lidí včetně dvou dětí. Hořel vysoký obytný dům v městské části Kosmičnyj a několik aut, zasažené jsou i části Dniprovská a Ševčenkivská, záchranáři vytáhli z poškozených budov tři lidi. Ruské ministerstvo obrany zároveň hlásí zásah dvou mostů přes Dněpr v oblasti, jeden z nich už třetí den po sobě.
+          - Rusko podle tajných služeb Ukrajiny a baltských zemí plánuje rozmístit v Kaliningradu až 40 000 vojáků. Podle ISW už tam Rusové přesouvají některé jednotky z fronty na Ukrajině. 
+          - Kreml oznámil, že se Putin zúčastní rozšířeného zasedání kolegia ministerstva obrany a zvlášť, za zavřenými dveřmi, promluví k velitelům okruhů a seskupení vojsk.
+          - Okupační soud v Melitopolu poslal na třináct let do vězení 74letou ženu z Berďansku za to, že ukrajinské armádě darovala v přepočtu zhruba 242 dolarů.
+          - Británie zadržela dalšího amerického vojáka. Ten podle MI5 soukromě kontaktoval ruskou ambasádu v Londýně a nabízel jí svoje „služby“. 
+          - V Srbsku hořela rozvodna, která dodává elektřinu do muničního závodu Krušik. 
+          - Putin nařídil armádě rozšířit základny u hranic se státy NATO. 
+          - EU schválila 22. balík sankcí proti Rusku. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1039283212363352034)
+          - [Ruský dron loví zdravotníky](https://pixelfed.cz/p/dnesnaukrajine/1039282375897946071)
+          - [Ukrajinský generál v obci, o které Rusové tvrdí, že ji okupují](https://pixelfed.cz/p/dnesnaukrajine/1039282416234076120)
+          - [Mínus rušička](https://pixelfed.cz/p/dnesnaukrajine/1039282472549791705)
+          - [Krušik](https://pixelfed.cz/p/dnesnaukrajine/1039282488967669723)
+          - [Mínus Shahed](https://pixelfed.cz/p/dnesnaukrajine/1039282509066356700)
+          - [Idiot Trump](https://pixelfed.cz/p/dnesnaukrajine/1039282533695502301)
+          - [Zima u Záporoží](https://pixelfed.cz/p/dnesnaukrajine/1039282600812988382)
+          - [Na frontě](https://pixelfed.cz/p/dnesnaukrajine/1039282694055725023)
       - title: "Středa" 
         year: "16. prosince 2026"
         sort: "2026-12-16"
@@ -66055,12 +66091,10 @@ timeline:
         year: "24. července 2022"
         sort: "2022-07-24"
         pictures:
-          - ["2022-07-24-1.jpg", ""]
-          - ["2022-07-24-2.jpg", ""]
-          - ["2022-07-24-3.jpg", ""]
-          - ["2022-07-24-4.jpg", ""]
-          - ["2022-07-24-5.jpg", ""]
-          - ["2022-07-24-6.jpg", ""]
+          - ["2022-07-24-1.jpg", "Michelangelo na frontě."]
+          - ["2022-07-24-2.jpg", "Oči to řeknou za něj."]
+          - ["2022-07-24-3.jpg", "Aktualizované ruské ztráty."]
+          - ["2022-07-24-4.jpg", "Nová dobrovolnická rota Tobol z Tjumenu se po výcviku přesune na frontu."]
         desc: |
           Čím dál víc mě děsí, kolik lidí v Evropě, tedy nejen Česku, nechápe nebo nechce chápat souvislosti s válkou na Ukrajině. Může se proto snadno stát, že v příštích volbách budou v Evropě vítězit populistické strany jenom proto, že ignorantům zhýčkaným dekádami míru a prosperity budou příští roky tlouct do hlavy, že za vysoké ceny a energetickou krizi můžou domácí vlády, a ne to, že Rusko vede proti Západu válku. Ta bezmoc tváří v tvář téhle davové stupiditě mě úplně ničí. Tak vás prosím, zajímejte se o politiku. Aktivně a svědomitě. Protože politika se zajímá o vás. A teď [novinky](https://www.facebook.com/tomak.dvorak/posts/pfbid0iHF7EjqwReKA2JR6beeJDuRSBkiMgfX5SUyZdMkYy32ogVntygm2PJm5Bs3NzHsfl):
         detail: |
