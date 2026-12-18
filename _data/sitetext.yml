@@ -38,6 +38,37 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pátek" 
+        year: "18. prosince 2026"
+        sort: "2026-12-18"
+        pictures:
+          - ["2026-12-18-1.jpg", "Rusko vybombardovalo historický kostel."]
+          - ["2026-12-18-2.jpg", "450 dní strávili na frontě."]
+          - ["2026-12-18-3.jpg", "Zasažený most."]
+          - ["2026-12-18-4.jpg", "Jak to vidí ukrajinský dron."]
+        image: assets/img/timeline/2026-12-18.jpg
+        podcast: "2026-12-18.mp3"
+        desc: |
+          Ukrajina v noci znovu udeřila na Kerčský most. Podle monitorovacího kanálu Crimean Wind dopadlo krátce po 3:38 ráno pět až šest projektilů na železniční oblouk mostu. Rusy dosazený šéf Krymu Sergej Aksjonov napsal na Telegramu, že most byl napaden a že na místě zasahují záchranné složky. Ruské ministerstvo dopravy pak ujistilo, že nikdo nebyl zraněn a příměstské vlaky zase pojedou. Železniční provoz byl přerušen na nejméně pět hodin. Jen připomínám, že silniční část mostu Rusko pořád opravuje po 17. listopadu, kdy střely Flamingo strhly celý úsek silnice, a po 19. listopadu, kdy Neptuny srazily kapacitu železnice na polovinu. Podle dopoledních satelitních snímků byl při aktuálním úderu silně poškozen železniční oblouk, ale zatím zasažená sekce stále stojí. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0XMNdFpqaQRUgNkrQXg6MjP2vriUEypJQCvL36L7aGLjkjcFDzFgnM8agYXPmXwCpl): 
+        detail: |
+          - Před americkou Helsinskou komisí vystoupil na slyšení s názvem "Another Winter of Russian Terror in Ukraine" generálporučík ve výslužbě a bývalý Trumpův zvláštní vyslanec pro Ukrajinu Keith Kellogg a jeho shrnutí situace zní jinak, než jak válku popisuje Kreml: Ukrajinské síly stabilizovaly frontu a přešly na některých úsecích do protiútoku. Ukrajinské protiútoky podle něj v roce 2026 osvobodily už přes 1 200 km² území, zatímco ruské zisky do konce listopadu činily zhruba 560 km² – výrazně méně než loni. Ukrajinské bojové ztráty po půlroční obměně velení klesly asi o čtvrtinu. Zásluhu přisoudil adaptaci armády, dronům, lepšímu cílení, úderům na ruský vojenský a energetický průmysl a disciplinovanějšímu náboru. Systematické útoky na teplo a elektřinu označil za záměrnou strategii Ruska. Varoval, že nejbližší měsíce můžou být pro ukrajinská města nejtěžší od začátku plnohodnotné invaze, že chybí interceptory a že na rok 2027 hrozí díra ve financování obrany. A k mírovému optimismu dodal, že „bychom neměli mít iluze o mírových intencích Rusů".
+          - Rusko letos na armádu utratí zhruba 223 miliard dolarů, tedy asi o 54 % více, než samo plánovalo v rozpočtu na 145 miliard. Spočítala to agentura Reuters z čísel, která včera na výroční schůzi ministerstva obrany za Putinovy přítomnosti zveřejnil ministr Andrej Belousov. Činí to okolo 8 % ruského HDP oproti loňským 7,4 %. Belousov zároveň přiznal, že Rusko omezilo nákupy některých obrněnců, dělostřelectva a munice, protože muselo navyšovat počty mobilní protivzdušné obrany a budovat celý systém obrany proti dronům. Jinými slovy: ukrajinské drony přinutily Moskvu platit za to, aby se bránila doma, místo aby nakupovala to, čím útočí.
+          - Národní garda rozšiřuje nábor cizinců a spustila pro ně samostatné náborové centrum. Velitel Oleksandr Pivnenko na uzavřeném setkání s novináři uvedl, že v gardě slouží přes tisíc cizinců a velká část z nich je u 2. sboru Chartija, který má s jejich náborem nejvíc zkušeností. Vláda schválila možnost nabírat cizince a osoby bez státní příslušnosti na smluvní službu 18. září. Pro představu, jak velké ambice to jsou: bývalý ministr obrany Mychajlo Fedorov v červnu řekl, že cílem armády je naplnit útočné pluky z 30 až 50 % právě cizinci. 
+          - Finská bezpečnostní a zpravodajská služba SUPO varovala, že ruská speciální služba cílí phishingovou kampaní na finské státní zaměstnance, především na lidi pracující v zahraniční a bezpečnostní politice, na zaměstnance soukromých zbrojovek a na společenské influencery. Útočí na účty v aplikaci Signal dvěma způsoby: falešným naléhavým upozorněním, které žádá "obnovovací klíč" k účtu, a QR kódem, který připojí druhé zařízení a tváří se, že přišel od známého. 
+          - Mluvčí ukrajinského ministerstva zahraničí Heorhij Tychyj na briefingu uvedl, že ruští energetičtí experti předávají armádě mapy, souřadnice a technické údaje o ukrajinských energetických zařízeních, tedy přesně to, co je potřeba k jejich zasahování. Ministerstvo kvůli tomu žádá sankce proti konkrétním lidem i organizacím a v dalších balíčcích chce prosazovat sankce proti Rosatomu.
+          - Ukrenergo dnes ráno hlásilo, že po ruských útocích zůstali někteří odběratelé bez proudu v sedmi oblastech: Dněpropetrovské, Žytomyrské, Záporožské, Rivenské, Poltavské, Charkovské a Chersonské. Operátor na Telegramu napsal, že nepřítel na energetická zařízení útočí dál a opravy běží tam, kde to bezpečnostní situace dovolí. 
+          - Ruský dron ve čtvrtek večer zasáhl centrum Dnipra a poškodil katedrálu Moskevského patriarchátu, sousední školu, obytné domy a správní budovu. Nejméně tři lidé byli zraněni, dva skončili v nemocnici. Podle šéfa krajské vojenské správy Oleksandra Hanži šlo o přímý zásah.
+          - Partyzáni zveřejnili na kanálu Crimean Wind stálé stanoviště ruské mobilní protivzdušné palebné skupiny u vesnice Orlivka za Sevastopolem. Skupina podle nich vyjíždí, když se k Sevastopolu blíží drony ze severu, a partyzáni tvrdí, že mají i rozpis směn a rotací posádek.
+          - Rusko přes noc vypustilo 192 dronů, z toho 131 proudových, ukrajinské letectvo hlásí sestřel nebo potlačení 153 z nich. Zásahy byly hlášeny na 19 místech, padající trosky na devíti. Útoky za poslední den zabily pět lidí a nejméně 46 zranily, mezi nimi tři děti.
+          - Zelenskyj si poprvé telefonoval s novým izraelským premiérem Gadim Eisenkotem, pozval ho do Kyjeva a navrhl užší bezpečnostní spolupráci. Vztahy obou zemí se po odchodu Benjamina Netanjahua podle všeho oteplují.
+          - Obranné síly Ukrajiny uvádějí, že za jediný měsíc zasáhly téměř sto cílů podél klíčové ruské zásobovací trasy na Krym.
+          - Rumunsko odhalilo a překazilo ruské pokusy o sabotáže energetické infrastruktury a továrny na výrobu výbušnin.
+          - Estonsko zakáže Rusům a Bělorusům bez trvalého pobytu kupovat v zemi nemovitosti. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1039520167385526149)
+          - [Rusové vybombardovali historický kostel](https://pixelfed.cz/p/dnesnaukrajine/1039518992380215162)
+          - [Mínus Uragán](https://pixelfed.cz/p/dnesnaukrajine/1039519028543455100)
+          - [Mínus Tor](https://pixelfed.cz/p/dnesnaukrajine/1039519056623406973)
       - title: "Čtvrtek" 
         year: "17. prosince 2026"
         sort: "2026-12-17"
