@@ -38,6 +38,40 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Sobota" 
+        year: "19. prosince 2026"
+        sort: "2026-12-19"
+        pictures:
+          - ["2026-12-19-1.jpg", "Momentky z kamer ukrajinských dronů."]
+          - ["2026-12-19-2.jpg", "Momentky z kamer ukrajinských dronů."]
+          - ["2026-12-19-3.jpg", "Momentky z kamer ukrajinských dronů."]
+          - ["2026-12-19-4.jpg", "Momentky z kamer ukrajinských dronů."]
+        image: assets/img/timeline/2026-12-19.jpg
+        podcast: "2026-12-19.mp3"
+        desc: |
+          Rumunský prezident Nicusor Dan po sobotním bezpečnostním briefingu na ministerstvu vnitra sdělil bez obalu, že drony, které včera u ústí Sulinského kanálu zapálily tři obchodní lodě, vypustilo Rusko z Krymu. Jasným důkazem je podle něj letová dráha. K úderu došlo v teritoriálních vodách členského státu NATO, rumunské radary zachytily drony východně od Hadího ostrova, z 86. letecké základny ve Fetești vzlétly v rámci spojenecké letecké ochrany dvě turecké F-16 a obyvatelé okresu Tulcea dostali výstrahu, protože se tam během dne objevilo sedm dronů. Kapitán panamského tankeru Oris Sofi, který se čtrnáctičlennou posádkou mířil z Turecka do ukrajinského Izmajilu, je stále nezvěstný. Nákladní loď GMA Sultan pod togskou vlajkou stihla po zásahu vyslat nouzové volání a požár na palubě následně uhasil záchranný člun SAR Apollo. Třetí loď, Queen B II, oznámila, že při úderu nebyl nikdo zraněn. To všechno pět dní předtím, než má začít první ze tří svátečních pauz, o kterých Dmitrij Peskov slíbil, že se vztáhnou i na Černé moře. Rumunské ministerstvo zahraničí mluví o "další nezodpovědné eskalaci", což je ale po více než roce úderů na tankery, potopených lodí a odhalených sabotáží formulace, nad kterou se člověk nemůže jinak než pousmát. Rumunsku nicméně dnes pomocí stíhaček F-16 sestřelilo ruský dron, který narušil jeho vzdušný prostor. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02Lb8RyrnwvkhuX6kjBb76rgT1jqkY8XX8ag744YqdYea27W4Zd5gFjNJcgLBifW6Yl):
+        detail: |
+          - Server LB.ua spočítal, co ruské tažení proti ukrajinským přístavům a lodím reálně stojí. Přístavy Velké Oděsy zvládnou odbavit asi šest milionů tun měsíčně, nicméně v říjnu přes ně prošlo jen 1,3 milionu tun nákladu. Od 22. července, kdy do nich poprvé od otevření koridoru nevplula ani jedna loď, se jim společnosti Maersk i CMA CGM úplně vyhýbají a pojišťovny přestaly vydávat nové pojistky proti válečným rizikům. Dunajské přístavy ani západní železniční hranice výpadek nenahradí. Dunaj uveze při maximálním vytížení 2,5 až 3 miliony tun měsíčně, ponor lodí je kvůli nízké vodě omezený na 1,8 metru a v Sulinském kanálu čekalo koncem léta až osmdesát lodí, přičemž ukrajinskou trasou projely maximálně dvě až tři denně. Ekonom Oleksij Kuš odhaduje ztráty za srpen až prosinec až na čtyři miliardy dolarů. ArcelorMittal Kryvyj Rih mezitím jde do studené odstávky, Metinvest zastavil Zaporižstal i Kametstal a Ferrexpo pozastavilo poltavský závod. Ukrajina požádala Evropskou komisi o 220 milionů eur na podporu zemědělců, ale nedostala je.
+          - Ukrajinská SBU po osmi dnech oznámila, koho považuje za strůjce bomby, která 11. prosince vybuchla na Velké Žytomyrské v centru Kyjeva a zabila brigádního generála Serhije Sirčenka, dva další důstojníky a řidiče. Má jít o šestašedesátiletého Rusa původem z Tomské oblasti, který žil v okupovaném Myrnohradu v Doněcké oblasti a podle vyšetřovatelů pracoval pro ruské tajné služby. Aby se důstojníci do auta vůbec posadili, vymysleli Rusové fiktivní mezinárodní fórum o obranném průmyslu a nabídli jim odvoz na místo konání. Ve voze byl podle SBU GSM modul a odposlouchávací zařízení, takže Rusové vozidlo sledovali a nálož odpálili na dálku. Řidiče prý naverbovali, aniž by o tom věděl. Zemřel v autě s ostatními. Podezřelý přijel na Ukrajinu z Polska, z Kyjeva odjel ještě před výbuchem a přes Polsko se dostal do Běloruska. Obviněn byl proto v nepřítomnosti.
+          - Přes noc na sobotu odpálilo Rusko na Ukrajinu tři balistické rakety a 155 dronů, ukrajinské letectvo hlásí 126 sestřelených nebo potlačených dronů a zásahy na čtrnácti místech. Za uplynulý den si ruské útoky vyžádaly osm mrtvých a nejméně devětatřicet zraněných, mezi nimi čtyři děti. V Doněcké oblasti zemřeli čtyři lidé, dva v Kramatorsku a po jednom ve Slovjansku a Prelesném. V Čerkaské oblasti vytáhli záchranáři z trosek pětašedesátiletého muže, guvernér Ihor Taburec hlásil nejprve čtyři zraněné, do odpoledne jich bylo sedm, a poškozené bylo zařízení kritické infrastruktury. V Sumské oblasti zabil dva lidi ruský vrtulník Ka-52. V Záporoží zahynul čtyřiačtyřicetiletý muž a zraněni byli pětiletá dívka, osmapadesátiletý muž a šedesátiletá žena.
+          - Ukrajinské drony v noci zasáhly Rostov na Donu a podle ruského nezávislého serveru Astra byl cílem areál Rostvertolu, tedy jednoho z největších ruských výrobců vojenských vrtulníků, který patří pod holding Vrtulníky Ruska a státní koncern Rostec. Guvernér Jurij Sljusar přiznal jen poškození tří vícepodlažních obytných domů a jednoho zraněného, z budov se evakuovalo 350 lidí. V Mjasnikovském okrese zůstalo po poškození elektrárny 150 domácností bez proudu. Ruské ministerstvo obrany tvrdí, že přes noc sestřelilo 180 ukrajinských dronů nad Rostovskou oblastí, Krasnodarským krajem, Krymem a Černým a Azovským mořem.
+          - Japonsko dá Ukrajině dalších 3,5 miliardy dolarů na státní rozpočet, a to přes mechanismy Světové banky. Oznámil to v sobotu Volodymyr Zelenský a poděkoval osobně premiérce Sanae Takaiči. Den předtím japonská vláda schválila revizi národní bezpečnostní strategie a pětiletý obranný rozpočet ve výši 66,3 bilionu jenů, v přepočtu 411 miliard dolarů, místo dosavadních 43 bilionů. Čína to označila za "vážnou hrozbu pro regionální mír a stabilitu".
+          - V Chersonu zabilo ruské dělostřelectvo krátce po poledni šedesátiletou ženu, která stála venku u vícepodlažního domu v Dniprovském okrese. Zemřela na místě. 
+          - Podle deníku New York Times označila americká rozvědka za pachatele explozí v srbské muniční fabrice ruské tajné služby. 
+          - Ukrajina koupí čtyři české letouny L-39 Skyfox na boj proti dronům. 
+          - Česko dodalo Ukrajině 5-6 železničních lokomotiv. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1040174879071385924)
+          - [Dva frajeři](https://pixelfed.cz/p/dnesnaukrajine/1040171035761846550)
+          - [Mínus artilerie](https://pixelfed.cz/p/dnesnaukrajine/1040171108903999769)
+          - [Ve Volgogradu vyhořela vojenská nemocnice](https://pixelfed.cz/p/dnesnaukrajine/1040171130048485658)
+          - [Ilsky](https://pixelfed.cz/p/dnesnaukrajine/1040171154135922971)
+          - [Rostov](https://pixelfed.cz/p/dnesnaukrajine/1040171184037927196)
+          - [Optická vlákna na frontě v zimě](https://pixelfed.cz/p/dnesnaukrajine/1040171259477350685)
+          - [Perm](https://pixelfed.cz/p/dnesnaukrajine/1040171307596749086)
+          - [Ruský dron zasáhl mobilní PVO](https://pixelfed.cz/p/dnesnaukrajine/1040171342309730591)
+          - [Ruská evakuace](https://pixelfed.cz/p/dnesnaukrajine/1040171421620742432)
+          - [Na večírku propagandistů v Moskvě hořelo](https://pixelfed.cz/p/dnesnaukrajine/1040171455672441122)
       - title: "Pátek" 
         year: "18. prosince 2026"
         sort: "2026-12-18"
