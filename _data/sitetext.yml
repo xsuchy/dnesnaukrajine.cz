@@ -38,6 +38,38 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Neděle" 
+        year: "20. prosince 2026"
+        sort: "2026-12-20"
+        pictures:
+          - ["2026-12-20-1.jpg", "Plameňák a Krymský most."]
+          - ["2026-12-20-2.jpg", "Rusové zasáhli civilní evakuaci i evakuaci vojáků."]
+          - ["2026-12-20-3.jpg", "Rusové zasáhli civilní evakuaci i evakuaci vojáků."]
+          - ["2026-12-20-4.jpg", "Optická vlákna na frontě."]
+        image: assets/img/timeline/2026-12-20.jpg
+        podcast: "2026-12-20.mp3"
+        desc: |
+          Krymský most byl zasažen už třetí noc po sobě a Sergej Aksjonov, šéf okupační správy poloostrova, napočítal přes dvě stě dronů a raket, což se zdá trochu přitažené za vlasy, nicméně železniční provoz se opět zastavil a v nedaleké Kerči podle monitorovacího kanálu Crimean Wind hoří ropný terminál TES-Terminal-1. Zásahy očividně dostala i energetická infrastruktura. Bez proudu se ocitly Kerč, Sevastopol, Feodosija, Bilohirsk, Novyj Svit i Simferopolský okres. Dmitrij Peskov přitom ještě v pátek ujišťoval TASS, že most slouží „výhradně mírovým účelům" a bude co nejrychleji opraven. „Výhradně mírové účely“ má obvykle třeba lanovka nebo vyhlídková loď, ale rozhodně ne hlavní tepna, po které se na Krym vozí munice a přepravuje bojová technika. Do začátku vánočního příměří, které ruské ministerstvo obrany samo vyhlásilo na 23. prosince od 23:01, zbývají tři dny. Rusko mezitím za stejnou noc poslalo na Ukrajinu přes tři sta dronů a v Záporoží zabilo další lidi. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0PMfmcEnuuRXsFR8CeuhFer9e61NJxjUoFb5EcQYzZTdZFRALKhQxCnCWPrc4uTXLl):
+        detail: |
+          - Záporoží má za sebou nejhorší víkend posledních týdnů. Zelenskyj mluví o „neustálém a brutálním" bombardování. Ranní dronový útok na Vozněsenivský a Chortycký obvod zabil dva lidi přímo v jedoucím autě, čtyři další zranil a ve druhém patře vzdělávacího zařízení založil požár, který mezitím hasiči uhasili. Přes noc byla zasažena další elektrická rozvodna a bez elektřiny zůstalo přes 40 000 domácností. Za posledních čtyřiadvacet hodin podle gubernátora Ivana Fedorova zemřeli v oblasti čtyři lidé včetně dvou dětí a 65 jich bylo zraněno, ruské síly měly podle něj udeřit 755krát na 47 sídel. Mychajlo Semikin z oblastní vojenské správy uvádí za posledních dvanáct hodin tři mrtvé a přes dvacet zraněných, takže konečná čísla se ještě budou upřesňovat.
+          - Ruské ministerstvo obrany oznámilo, že jednotky skupiny Sever převzaly kontrolu nad obcí Berežnoje v Charkovské oblasti, údajně kdesi u Vovčansku. Tvrzení není nezávisle ověřené a ministerstvo ani neupřesnilo, které z několika stejnojmenných obcí se to má týkat. Samo přitom Berežnoje zmiňovalo už v září, říjnu i listopadu, pokaždé ale jako cíl úderů, nikoli jako kořist. Ukrajinský generální štáb ruská tvrzení nekomentoval. Mluvčí Spojených sil Viktor Tregubov ale k podobným hlášením 12. prosince poznamenal, že Rusko pravidelně ohlašuje postup v místech, kde jeho vojáci nikdy nebyli.
+          - Charkov dostal přes noc sedm dronových zásahů do Osnovjanského obvodu. Šéf oblasti Oleh Synjehubov hlásí nejméně dvanáct zraněných, mezi nimi pět dětí, starosta Ihor Terechov mluví o více než padesáti poškozených rodinných domech a poškozené civilní infrastruktuře. Šest charkovských dětí podle úřadů ošetřovali záchranáři s akutní stresovou reakcí, což je věc, která se do statistik zraněných obvykle nepočítá, i když by možná měla, protože na lidech často zanechává dlouhodobé následky.
+          - Přes noc vypustilo Rusko 311 dronů dlouhého doletu, z toho 125 proudových. Protivzdušná obrana podle letectva sestřelila 230 z nich, z toho 110 proudových, zasaženo bylo dvanáct lokalit a na pěti dalších dopadly trosky. Zasaženo bylo sedm regionů: kromě Záporoží a Charkova i železniční trať v Nikopolu a mobilní komunikace na Rivnensku. Výbuchy byly v noci slyšet také v Čerkasech a v Rivném.
+          - Ombudsman Dmytro Lubinec oznámil, že Rusko poprvé souhlasilo s doručením svátečních balíčků s jídlem, léky a teplým oblečením všem ukrajinským zajatcům. Zároveň připomněl, že Ukrajina předala Rusku a Spojeným státům seznam dvou tisíc civilistů držených v ruském zajetí, jejichž návrat je právně mimo rámec výměn zajatců, protože civilisty nelze vyměňovat za vojáky.
+          - Ruské ministerstvo obrany tvrdí, že zasáhlo loď s vojenským nákladem pro ukrajinské síly mířící do oděského přístavu. Tvrzení není samozřejmě nijak dokázáno. Rusové si také připisují sestřelení 1 289 ukrajinských dronů, pětačtyřiceti řízených raket dlouhého doletu a jedné rakety ze systému HIMARS.
+          - Wall Street Journal tvrdí, že evropské tajné služby přestaly se Spojenými státy sdílet zpravodajské informace o plánovaných úderech na cíle v Rusku z obavy před jejich předáním Rusku Trumpem nebo jeho administrativou. 
+          - Rusové svrhli leteckou pumu na tým humanitárních pracovníků, který evakuuje z frontových oblastí civilisty. Výbuch poškodil domy a vozidla, ale naštěstí všichni vyvázli bez zranění. 
+          - Ve francouzském leteckém závodě Safran v Alsasku včera hořelo. Příčina se zatím stále vyšetřuje. 
+          - Srbsko požádalo o mezinárodní pomoc s vyšetřováním příčiny explozí v muničním závodě. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1040230365958466420)
+          - [Plameňák a Krymský most](https://pixelfed.cz/p/dnesnaukrajine/1040226615594642267)
+          - [Dobří Rusové](https://pixelfed.cz/p/dnesnaukrajine/1040226664009915228)
+          - [Zasažený evakuační tým](https://pixelfed.cz/p/dnesnaukrajine/1040226714751482717)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1040226754122931038)
+          - [Lov na orky](https://pixelfed.cz/p/dnesnaukrajine/1040226813137083231)
+          - [Příprava bomb](https://pixelfed.cz/p/dnesnaukrajine/1040226859990219616)
+          - [Zkusil to](https://pixelfed.cz/p/dnesnaukrajine/1040226891014769506)
       - title: "Sobota" 
         year: "19. prosince 2026"
         sort: "2026-12-19"
@@ -67616,8 +67648,6 @@ timeline:
           - ["2022-06-02-2.jpg", ""]
           - ["2022-06-02-3.jpg", ""]
           - ["2022-06-02-4.jpg", ""]
-          - ["2022-06-02-5.jpg", ""]
-          - ["2022-06-02-6.jpg", ""]
         desc: |
           V posledních dnech se objevilo několik protichůdných informací o dodávce amerických raketových systémů HIMARS. Vypadá to ale, že Spojené státy systémy poskytnou, podmínkou převodu ale bylo, že nebudou nikdy použity k ostřelování území Ruské federace. [Další zprávy](https://www.facebook.com/tomak.dvorak/posts/pfbid0273p67Q6jGUhXjv2wErcq2rE1vHseoHjpMjmxdP3TU2sSrXNKCoAsotgpLS1gr3THl) najdete tu:
         detail: |
