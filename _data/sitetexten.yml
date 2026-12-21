@@ -23,6 +23,127 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Monday
+    year: December 21, 2026
+    sort: '2026-12-21'
+    pictures:
+    - - 2026-12-21-1.jpg
+      - The Condition of the Crimean Bridge.
+    - - 2026-12-21-2.jpg
+      - A damaged Ukrainian F-16 undergoing repairs.
+    - - 2026-12-21-3.jpg
+      - The Russian jet-powered Geran.
+    - - 2026-12-21-4.jpg
+      - Night shift.
+    image: assets/img/timeline/2026-12-21.jpg
+    podcast: 2026-12-21.mp3
+    desc: 'During a nighttime airstrike, Ukrainian forces struck the 68th arsenal
+      of the Main Missile and Artillery Directorate (GRAU) of the Russian Ministry
+      of Defense near Mozdok in North Ossetia—a complex covering an area of approximately
+      2.2 square kilometers. The republic’s head, Sergey Menyailo, confirmed the drone
+      attack, stating that eighteen drones were shot down and that there were reportedly
+      no damages or casualties. Air traffic in Vladikavkaz and Mozdok was temporarily
+      restricted during the airstrike. The strike on the arsenal has not yet been
+      confirmed. In the Stavropol Krai, drones targeted the Nevinnomyssk industrial
+      zone for the second time this month; the area is home to the Nevinnomysskiy
+      Azot chemical plant, part of the EuroChem group. Governor Vladimir Vladimirov
+      claims that all of them were intercepted and that the facilities were not damaged;
+      at the same time, however, he urged residents not to photograph or publish images
+      of the impact sites—which is often an even more reliable confirmation of strikes
+      than official denials of damage. In the Krasnodar Krai, the alert lasted over
+      four hours. The Russian Ministry of Defense reports that 164 Ukrainian drones
+      were shot down overnight. And [this](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02Q2mNcojAfeghWqCwVHxoGNYvf4oCV8WtHoZWU2U8MCYeijykmLCANV4WY3UZiSbJl)
+      also happened:
+
+      '
+    detail: "- Vitaliy Kim, Minister of Veterans Affairs and former head of the Mykolaiv\
+      \ Regional Military Administration, announced on Telegram that he is joining\
+      \ the armed forces. “I have decided to join the armed forces,” he wrote, adding,\
+      \ “I will not change my decision.” He justified this by noting that the war\
+      \ is dragging on and Russia shows no willingness to seek a diplomatic solution,\
+      \ and that “everyone—including businesspeople, civil servants, politicians,\
+      \ and ministers—should get involved.” According to his own account, he discussed\
+      \ his duties over the weekend with Marine Corps Commander Vadym Sukharevsky.\
+      \ The context is worth noting: Since his appointment in July, Kim has been criticized\
+      \ for lacking combat experience; in mid-November, he caused a stir with a remark\
+      \ about a possible rise in crime due to returning veterans (he later apologized);\
+      \ and a petition calling for his dismissal gathered the required 25,000 signatures\
+      \ in four days. As of December 1, his own ministry had only 34 employees with\
+      \ combatant status, or roughly 16 percent of its staff.\n- In the Dnipropetrovsk\
+      \ region, drones—including FPV drones—struck three districts. In the Nikopol\
+      \ region, Nikopol and the villages of Marhanets and Pokrov came under attack;\
+      \ in the Vasylkiv village of the Synelnykiv district, three private homes and\
+      \ a farm building were damaged, and a private business was damaged in Samara.\
+      \ In the Poltava district, a Russian drone struck, and the shock wave and debris\
+      \ damaged four residential buildings, a farm building, and two cars. According\
+      \ to Governor Vitaliy Dyakivnych, no one was injured. In Cherkasy, air defense\
+      \ systems shot down one guided missile and six drones over the past day, but\
+      \ a falling target damaged power lines in the Cherkasy district.\n- Three days\
+      \ before the start of the planned ceasefire, Russia sent 126 drones into Ukraine,\
+      \ 113 of which were jet-powered. By 7:30 a.m., the Ukrainian Air Force had shot\
+      \ down or intercepted 101 of them, but recorded strikes at ten locations, and\
+      \ debris fell at five others. In the Zaporizhzhia region, the latest day of\
+      \ fighting left six dead and seventeen wounded, including a child. In the Chernihiv\
+      \ region, approximately 124,000 customers in the Nizhyn and Pryluky districts\
+      \ were left without power following a strike on an energy facility. \n- Brigadier\
+      \ General Andriy Biletsky, commander of the \"Centr\" Group and the 3rd Army\
+      \ Corps, announced on Facebook the results of the fifth follow-up phase of Operation\
+      \ Vivaldi, titled \"Vivaldi: Encore.\" According to him, during this phase,\
+      \ Ukrainian forces liberated approximately 100 square kilometers and neutralized\
+      \ over 5,000 Russian soldiers, regaining control of the settlements of Ivanivka,\
+      \ Novolyubivka, and Bilohorivka, as well as the town of Myrne. Over the five\
+      \ phases of the operation, the total area liberated is estimated at approximately\
+      \ 400 square kilometers, encompassing twenty settlements. \n- The Southern Military\
+      \ Group has once again refuted claims by the Russian command that the occupiers\
+      \ are advancing toward Zaporizhzhia. According to Ukrainian soldiers, the front\
+      \ line is stable, defensive forces are holding their positions, and are launching\
+      \ counterattacks. They say that over the past few months, Russia has increased\
+      \ the number of missile and drone attacks on the city fivefold, and Zaporizhzhia’s\
+      \ air defenses have been reinforced. In the Zavodskyi district, a 71-year-old\
+      \ woman was injured during a nighttime attack, and a house and surrounding buildings\
+      \ were damaged.\n- Rail service across the Kerch Bridge remains suspended following\
+      \ Sunday’s Ukrainian strike on the bridge’s rail section. The Russian carrier\
+      \ Grand Service Express stated that service will not resume until experts “complete\
+      \ a thorough inspection of the bridge and carry out the necessary repairs.”\
+      \ No one has specified when service will resume.\n- The General Staff reports\
+      \ the heaviest fighting in the Pokrovsk sector, where defenders repelled attacks\
+      \ near Vilne and in the directions of Novomykolaivka, Zolotyi Kolodiaz, and\
+      \ Dobropillia. Fighting also continued near Kostyantynivka and in the Huliaipole\
+      \ sector near Bilohirya and in the directions of Verkhnia Tersa, Novoselivka,\
+      \ and Charivne. \n- The Bundeswehr has incorporated lessons learned from Russia's\
+      \ war against Ukraine into new operational guidelines for its ground forces.\
+      \ At the same time, Germany plans to expand its cooperation with the Ukrainian\
+      \ armed forces in the areas of unmanned systems, digitalization, and artificial\
+      \ intelligence.\n- The ATEŠ guerrilla movement announced that it had disabled\
+      \ a distribution transformer in Novorossiysk, in the Krasnodar Krai, that was\
+      \ powering a Russian airborne troops base. It published the report along with\
+      \ photographs and a video.\n- Poland foiled a Russian attempt to sabotage a\
+      \ warehouse containing tires intended for the Ukrainian military. Four perpetrators\
+      \ were arrested, and two of them are also suspected of attacking a humanitarian\
+      \ aid warehouse in Latvia. \n- French presidential candidate Marine Le Pen backtracked\
+      \ and stated in a television interview that, even if she were elected, France\
+      \ would continue to supply weapons to Ukraine, but would not provide financial\
+      \ support. \n- Václav Herzinger, a Czech man who believed Putin’s lies about\
+      \ prosperity in Russia, ended up on the front lines in Ukraine. There are no\
+      \ further details about his current situation. \n- The Russians have repeatedly\
+      \ struck the dam at Zaporizhzhia with missiles, bombs, and drones. As a result,\
+      \ it is now impassable to vehicles and pedestrians alike. \n- The Estonian foreign\
+      \ minister described Russia's destruction of Ukraine's cultural heritage as\
+      \ a loss for all of Europe.\n- Latvia is returning to Ukraine historical documents\
+      \ that were confiscated by the Nazis during World War II.\n- Fico accused Ukrainian\
+      \ officials of allegedly “standing in the way of peace.” \n- Ukraine has received\
+      \ another IRIS-T system from Germany. \n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1040564400901486429)
+
+      - [Russia at a Glance](https://pixelfed.cz/p/dnesnaukrajine/1040563213155063622)
+
+      - [Ukrainians use lard to lubricate propellers and…](https://pixelfed.cz/p/dnesnaukrajine/1040563325569832775)
+
+      - [The Air Raid on Zaporizhzhia](https://pixelfed.cz/p/dnesnaukrajine/1040563344595404616)
+
+      - [The Dam in Zaporizhzhia](https://pixelfed.cz/p/dnesnaukrajine/1040563383236347721)
+
+      '
   - title: Sunday
     year: December 20, 2026
     sort: '2026-12-20'

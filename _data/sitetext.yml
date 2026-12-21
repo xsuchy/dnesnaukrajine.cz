@@ -38,6 +38,42 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pondělí" 
+        year: "21. prosince 2026"
+        sort: "2026-12-21"
+        pictures:
+          - ["2026-12-21-1.jpg", "Stav Krymského mostu."]
+          - ["2026-12-21-2.jpg", "Poškozená ukrajinská F-16 během oprav."]
+          - ["2026-12-21-3.jpg", "Ruský proudový Geran."]
+          - ["2026-12-21-4.jpg", "Noční šichta."]
+        image: assets/img/timeline/2026-12-21.jpg
+        podcast: "2026-12-21.mp3"
+        desc: |
+          Ukrajinské síly při nočním náletu zasáhly 68. arzenál Hlavní raketové a dělostřelecké správy (GRAU) ruského ministerstva obrany u Mozdoku v Severní Osetii – areál o rozloze zhruba 2,2 kilometru čtverečního. Šéf republiky Sergej Menjajlo potvrdil dronový útok s tím, že bylo sestřeleno osmnáct strojů a nevznikly prý žádné škody ani oběti. Letecký provoz ve Vladikavkazu a v Mozdoku byl během náletu dočasně omezen. Zásah arzenálu zatím potvrzen není. Ve Stavropolském kraji mířily drony už podruhé tento měsíc na průmyslovou zónu Nevinnomysska, kde sídlí chemička Nevinnomysskij Azot koncernu EuroChem. Gubernátor Vladimir Vladimirov tvrdí, že byly všechny zachyceny a podniky poškozeny nebyly, zároveň ale obyvatele vyzval, ať místa dopadů nefotografují a nezveřejňují, což bývá ještě o chlup spolehlivější potvrzení zásahů než oficiální popření škod. V Krasnodarském kraji trval poplach přes čtyři hodiny. Ruské ministerstvo obrany uvádí 164 sestřelených ukrajinských dronů za noc. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02Q2mNcojAfeghWqCwVHxoGNYvf4oCV8WtHoZWU2U8MCYeijykmLCANV4WY3UZiSbJl):
+        detail: |
+          - Ministr pro záležitosti veteránů Vitalij Kim, dřívější šéf Mykolajivské oblastní vojenské správy, oznámil na Telegramu, že vstupuje do ozbrojených sil. "Rozhodl jsem se vstoupit do řad ozbrojených sil," napsal s dodatkem "své rozhodnutí nezměním". Zdůvodnil to tím, že se válka protahuje a Rusko neprojevuje ochotu k diplomatickému řešení, a že by se zapojit měli "všichni, tedy i podnikatelé, úředníci, politici nebo ministři". O víkendu podle svých slov probral úkoly s velitelem námořní pěchoty Vadymem Sucharevským. Kontext stojí za zmínku: Kimovi se od jmenování v červenci vyčítá, že nemá bojové zkušenosti, v polovině listopadu vyvolal rozruch výrokem o možném nárůstu kriminality kvůli vracejícím se veteránům (později se omluvil) a petice za jeho odvolání nasbírala potřebných 25 000 podpisů za čtyři dny. Jeho vlastní resort měl k 1. prosinci jen 34 zaměstnanců se statusem účastníka bojů, tedy zhruba 16 procent personálu.
+          - Na Dnipropetrovsku zasáhly drony včetně FPV tři okresy. Na Nikopolsku byly pod útokem Nikopol a hromady Marhanec a Pokrov, ve Vasylkivské hromadě Synelnykivského okresu byly poškozeny tři soukromé domy a hospodářská budova, v Samaru soukromý podnik. V Poltavském okrese dopadl ruský dron a tlaková vlna s úlomky poškodila čtyři obytné domy, hospodářskou budovu a dvě auta. Podle gubernátora Vitalije Djakivnyče se nikdo nezranil. Na Čerkasku zničila protivzdušná obrana za poslední den jednu řízenou střelu a šest dronů, padající cíl ale poškodil v Čerkaském okrese elektrické vedení.
+          - Tři dny před začátkem plánovaného příměří poslalo Rusko na Ukrajinu 126 dronů, z toho 113 proudových. Ukrajinské letectvo jich do 7:30 sestřelilo nebo potlačilo 101, zásahy ale zaznamenalo na deseti lokalitách a trosky dopadly na dalších pěti. V Záporožské oblasti si poslední den vyžádal šest mrtvých a sedmnáct zraněných, mezi nimi dítě. Na Černihivsku zůstalo po úderu na energetické zařízení bez proudu zhruba 124 000 odběratelů v Nižynském a Prylukském okrese. 
+          - Brigádní generál Andrij Bileckyj, velitel uskupení Centr a 3. armádního sboru, oznámil na Facebooku výsledky páté následné fáze operace Vivaldi, nazvané "Vivaldi: Repríza". Podle něj ukrajinské jednotky v této fázi osvobodily zhruba 100 čtverečních kilometrů a vyřadily přes 5 000 ruských vojáků, obnovily kontrolu nad osadami Ivanivka, Novoljubivka a Bilohorivka a nad obcí Myrne. Za pět fází operace má jít celkem o zhruba 400 čtverečních kilometrů a dvacet sídel. 
+          - Uskupení vojsk Jih opět popřelo tvrzení ruského velení, že se okupanti blíží k Záporoží. Podle ukrajinských vojáků je fronta stabilní, obranné síly drží pozice a vedou protiútoky. Rusko podle nich za poslední měsíce pětkrát zvýšilo počet raketových a dronových útoků na město a protivzdušná obrana Záporoží byla posílena. V Zavodském obvodu byla při nočním útoku zraněna jedenasedmdesátiletá žena a poškozen dům i okolní zástavba.
+          - Železniční provoz přes Kerčský most zůstává mimo provoz po nedělním ukrajinském úderu na jeho železniční část. Ruský dopravce Grand Service Express uvedl, že se jezdit nebude, dokud odborníci "nedokončí kompletní kontrolu mostu a neprovedou nezbytné opravy". Termín obnovení provozu nikdo neuvedl.
+          - Nejtěžší boje hlásí generální štáb z Pokrovského směru, kde obránci odráželi útoky u Vilného a ve směrech na Novomykolajivku, Zolotyj Kolodjaz a Dobropillja. Dál se bojovalo u Kosťantynivky a na Huljajpolském směru u Bilohirja a ve směrech na Verchňu Tersu, Novoselivku a Čarivne. 
+          - Bundeswehr zapracoval zkušenosti z ruské války proti Ukrajině do nových operačních směrnic pozemních sil. Němci zároveň plánují rozšířit spolupráci s ukrajinskými ozbrojenými silami v oblasti bezpilotních systémů, digitalizace a umělé inteligence.
+          - Partyzánské hnutí ATEŠ oznámilo, že v Novorossijsku v Krasnodarském kraji vyřadilo z provozu distribuční transformátor, který napájel základnu ruských výsadkářů. Zprávu zveřejnilo i s fotografiemi a videem.
+          - Polsko překazilo ruský pokus o sabotáž skladu s pneumatikami určený pro potřeby ukrajinské armády. Čtyři pachatelé byli zadrženi a dva z nich jsou podezřelí i z útoku na sklad humanitární pomoci v Lotyšsku. 
+          - Kandidátka na francouzskou prezidentku Marine Le Pen otočila a v televizním rozhovoru prohlásila, že Francie i v případě jejího zvolení bude dál vyzbrojovat Ukrajinu, pouze ji nepodpoří finančně. 
+          - Václav Herzinger, Čech, který uvěřil Putinovým lžím o blahobytu v Rusku, skončil na frontě na Ukrajině. O jeho aktuálním osudu nejsou bližší informace. 
+          - Rusové opakovaně zasáhli hráz přehrady v Záporoží raketami, bombami i drony. Ta je tak nyní neprůjezdná i neprůchodná pro pěší. 
+          - Estonský ministr zahraničí označil ničení ukrajinského kulturního dědictví Ruskem za ztrátu pro celou Evropu.
+          - Lotyšsko vrací Ukrajině historické dokumenty, které zabavili nacisté za druhé světové války.
+          - Fico obvinil ukrajinské představitele z toho, že prý „překáží míru“. 
+          - Ukrajina obdržela od Německa další systém IRIS-T. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1040564400901486429)
+          - [Rusko v kostce](https://pixelfed.cz/p/dnesnaukrajine/1040563213155063622)
+          - [Ukrajinci používají sádlo na mazání vrtulí a…](https://pixelfed.cz/p/dnesnaukrajine/1040563325569832775)
+          - [Nálet na Záporoží](https://pixelfed.cz/p/dnesnaukrajine/1040563344595404616)
+          - [Hráz v Záporoží](https://pixelfed.cz/p/dnesnaukrajine/1040563383236347721)
       - title: "Neděle" 
         year: "20. prosince 2026"
         sort: "2026-12-20"
