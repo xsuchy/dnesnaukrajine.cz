@@ -38,6 +38,51 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Úterý" 
+        year: "22. prosince 2026"
+        sort: "2026-12-22"
+        pictures:
+          - ["2026-12-22-1.jpg", "Výroba nadílky."]
+          - ["2026-12-22-2.jpg", "CV-90 jako ježek."]
+          - ["2026-12-22-3.jpg", "Macron dostal obraz od ukrajinského dítěte."]
+          - ["2026-12-22-4.jpg", "Sovětské vlajka na ruské straně hranice s Litvou."]
+        image: assets/img/timeline/2026-12-22.jpg
+        podcast: "2026-12-22.mp3"
+        desc: |
+          Idiot Jared Kushner, profesionální zeť a bohužel také hlavní americký vyjednavač s Ruskem, vzkázal Evropě, že než Spojené státy vůbec zváží bezpečnostní záruku pro Ukrajinu, musí se Evropa domluvit s Ruskem na novém bezpečnostním uspořádání kontinentu. "Bezpečnostní záruka USA je významný a závažný závazek," napsal Kushner v písemném vyjádření pro Politico s tím, že Washington je takovému závazku otevřený, ale nemůže o něm rozhodnout "ve vakuu". Nejdříve prý potřebuje pochopit bezpečnostní prostředí, závazky Ukrajiny a Evropy a "uspořádání, kterého lze dosáhnout s Ruskem" ohledně deeskalace a prevence budoucích konfliktů. Teprve potom USA posoudí, zda záruka slouží jejich národním zájmům. Přeloženo do češtiny: Evropa má vyjednat novou bezpečnostní architekturu s někým, kdo tu starou rozložil, a za „odměnu“ možná dostane slib, že se Amerika nad věcí zamyslí. Evropská komise ústy zástupkyně mluvčího Arianny Podesty sdělila, že o bezpečnostním rámci se dá jednat až po příměří na Ukrajině. Evropský vyjednávací tým (EU, Francie, Německo, Británie, Polsko, Itálie a NATO) přitom už 4. prosince oznámil, že je připraven se k jednáním připojit co nejdřív, Putin ale s plnou účastí Evropanů dosud nesouhlasí. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0br4W4EsKJHqTZ5nkN7fdcqT4byA5HTqmvBWqEmo9SrJTcVwwEhT7nBUx6iVwKLPdl):
+        detail: |
+          - Evropská komise poslala Ukrajině 9,82 miliardy eur (zhruba 10,5 miliardy dolarů), z toho 8,37 miliardy na drony, munici a protivzdušnou a obranu včetně nedávno dodaných raket Patriot. Kyjev tím dostal 99,5 procenta úvěrů EU vyčleněných na rok 2026 (celkem 44,75 z 45 miliard eur). Zbylých 250 milionů z fondu Ukraine Facility zůstalo nevyčerpaných, protože Ukrajina nestihla termíny reforem: chybí zákon o transparentním a na zásluhách založeném náboru vedoucích prokurátorů, zákon o nezávislosti energetického regulátora NEURC, protikorupční strategie na roky 2026 až 2030 schválená parlamentem a posílení systému boje proti praní špinavých peněz, což je podmínka pro připojení k SEPA. V dopise ze 4. prosince Komise upozornila, že Ukrajina do listopadu splnila jen 15 procent požadované práce a bez "výrazné konsolidace úsilí na ukrajinské straně" hrozí prodloužení harmonogramu. Do listopadu 2027 musí Kyjev zbývající zákony přijmout, jinak přijde o miliardy eur.
+          - Záporoží bylo za jediný den cílem 756 úderů na 43 sídel: šest raketových útoků na samotné krajské město, 25 leteckých úderů a 574 dronů. Úřady přijaly 422 hlášení o škodách na domech, autech a infrastruktuře, jeden člověk zemřel a nejméně 36 bylo zraněno, mezi nimi dvě děti. Guvernér Mychajlo Semykin uvedl, že Dněperská vodní elektrárna i visutý most jsou mimo provoz. Prezident Volodymyr Zelenskyj na akci ke Dni ukrajinských diplomatických pracovníků popsal ruský záměr takto: "Nepřítel chce vytvořit dvě Záporoží. To je nepochybně jeho cíl – zničit všechny mosty." Město leží zhruba dvacet kilometrů od fronty a podle Zelenského je poškozena víc než polovina tamních bytových domů. Ruské ministerstvo obrany dnes tvrdí, že v Záporoží opět zasáhlo most.
+          - Ukrajinské drony zasáhly most u Henyčesku, který spojuje město s Arabatskou kosou a slouží Rusům jako alternativní pozemní trasa na Krym obcházející Čonhar. Dosazený šéf okupované části Chersonské oblasti Volodymyr Saldo uvádí, že na most bylo vysláno víc než deset dronů a provoz byl zastaven. Úder potvrdil i Petro Andriuščenko z Centra pro studium okupace. Rozsah škod ani případné oběti známy nejsou a ukrajinská strana se k útoku oficiálně nevyjádřila. Rusku tak zbývá čím dál méně cest, kudy Krym zásobovat.
+          - Ve čtvrtek 24. prosince v 00:01 moskevského času začíná první ze tří svátečních příměří. Vánoční pauza má trvat do 26. prosince, novoroční od 31. prosince do 2. ledna a pravoslavná vánoční od 6. do 8. ledna. Ruské ministerstvo obrany slíbilo zastavit dělostřeleckou palbu, raketové a letecké útoky i nasazení dronů a dalekonosných přesných zbraní na celém území Ukrajiny, zároveň ale varovalo před "adekvátní reakcí", pokud by příměří porušila ukrajinská strana. Kyjev všechna tři příměří podpořil.
+          - Ruská těžba ropy spadla v listopadu na 8,48 milionu barelů denně, což je podle dat OPEC a iniciativy JODI nejméně od roku 2003. Za rok to je pokles zhruba o 900 tisíc barelů denně, a to i když se povolená ruská kvóta v rámci OPEC+ ve stejném období zvýšila asi o 500 tisíc. Reálná těžba tak byla téměř 1,5 milionu barelů denně pod limitem, který Rusko samo vyjednalo.
+          - Z východu Doněcké oblasti se má evakuovat 658 dětí. Guvernér Vadym Filaškin znovu vyzval obyvatele, aby oblast opustili. Od začátku roku 2026 odešlo z ukrajinsky kontrolované části oblasti 154 tisíc lidí a zůstává jich tam zhruba 46 tisíc. Ukrajina drží 26,3 procenta Doněcké oblasti a Kramatorsk se Slovjanskem jsou necelých deset kilometrů od „šedé zóny“.
+          - Zelenskyj navrhl na uvolněná velvyslanecká místa nová jména: dosavadní vyslanec v Norsku Oleksij Havryš má vést misi ve Washingtonu a velvyslanec v Dánsku Andrij Janevskyj má nahradit v Londýně Valerije Zalužného. Bývalý vrchní velitel podal rezignaci minulý týden. Podle jeho poradce na něj zesílil tlak poté, co odmítl "společný politický projekt" se Zelenským.
+          - Zelenskyj si dnes telefonoval s Donaldem Trumpem a poděkoval mu za rozhodnutí o protivzdušné obraně. Oba muži probrali také diplomatické úsilí a další výměny zajatců, u nichž USA vystupují jako prostředník. Kyjev počítá s návratem dalších 700 Ukrajinců.
+          - Čech Václav Herzinger, který se přestěhoval do Ruska a byl následně naverbován do ruské armády, je podle nepotvrzených informací těžce raněný nebo dokonce mrtvý poté, co ho na frontě zasáhl FPV dron. 
+          - Ukrajina poprvé úspěšně použila vlastní balistickou střelu FP-7 proti ruskému vojenskému cíli. Ruští vojenští blogeři jsou zaskočeni. 
+          - Německý kancléř Friedrich Merz vidí šanci na mír na jaře. Zároveň varoval, že letošní zima bude těžká kvůli cílenému ničení civilní infrastruktury.
+          - Ruské ministerstvo obrany tvrdí, že zasáhlo nákladní loď v ukrajinském přístavu Chornomorsk a další plavidlo, které do téhož přístavu mířilo.
+          - Ukrajina letos více než zdvojnásobila nákupy dronů a objednávky interceptorových dronů vzrostly pětinásobně.
+          - Nový italský balík vojenské pomoci Ukrajině má obsahovat 12 stíhaček Eurofighter Typhoon. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1041069929089342743)
+          - [Záporoží po ruském náletu](https://pixelfed.cz/p/dnesnaukrajine/1041065674254744786)
+          - [FP-7 letí](https://pixelfed.cz/p/dnesnaukrajine/1041065702067449043)
+          - [FP-7 dopadá](https://pixelfed.cz/p/dnesnaukrajine/1041065726930472148)
+          - [Mínus 40 vozidel](https://pixelfed.cz/p/dnesnaukrajine/1041066234479566041)
+          - [Ruský dron zasáhl byt v Kyjevě](https://pixelfed.cz/p/dnesnaukrajine/1041066253890919642)
+          - [Ruský nálet na most](https://pixelfed.cz/p/dnesnaukrajine/1041066272777624795)
+          - [Mínus most v Heničesku](https://pixelfed.cz/p/dnesnaukrajine/1041066324554034400)
+          - [Dobrou](https://pixelfed.cz/p/dnesnaukrajine/1041066348518427873)
+          - [Ruský nálet dronem na civilní auta](https://pixelfed.cz/p/dnesnaukrajine/1041066398251502818)
+          - [Jednání CIS v Petrohradu](https://pixelfed.cz/p/dnesnaukrajine/1041066425521315043)
+          - [Rusové nevědomky sestřelili vlastní dron](https://pixelfed.cz/p/dnesnaukrajine/1041066446455741668)
+          - [Zastavený ruský útok](https://pixelfed.cz/p/dnesnaukrajine/1041066481988062437)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1041066501812071654)
+          - [Překvápko](https://pixelfed.cz/p/dnesnaukrajine/1041066541189930215)
+          - [Bradley](https://pixelfed.cz/p/dnesnaukrajine/1041067264054349038)
+          - [Měli se vzdát](https://pixelfed.cz/p/dnesnaukrajine/1041067313388461295)
       - title: "Pondělí" 
         year: "21. prosince 2026"
         sort: "2026-12-21"
