@@ -70336,10 +70336,10 @@ timeline:
         year: "2. březen 2022"
         sort: "2022-03-02"
         pictures:
-          - ["2022-03-02-1.jpg", ""]
-          - ["2022-03-02-2.jpg", ""]
-          - ["2022-03-02-3.jpg", ""]
-          - ["2022-03-02-4.jpg", ""]
+          - ["2022-03-02-1.jpg", "."]
+          - ["2022-03-02-2.jpg", "."]
+          - ["2022-03-02-3.jpg", "Hlasování odsuzující agresi vůči Ukrajině."]
+          - ["2022-03-02-4.jpg", "."]
         desc: |
           [Druhá půlka středy](https://www.facebook.com/tomak.dvorak/posts/pfbid02B3zbPWJgpjYEMLjMHY19k8puJo5UEZx8M3PToBxf9e9zdCs495JQEZFZGct7Dvwwl). Plus [Vlákno britského Telegraphu s odvoláním na Pentagon a útržky komunikací, které zachytila britská informační služba](https://www.facebook.com/tomak.dvorak/posts/pfbid0fLmSgNhkExGrTAhaxD4wh5e5ym5ve1CHZHNZNmryFajrujDLj3DkhNgsykrweNiFl) a [první půlka středy](https://www.facebook.com/tomak.dvorak/posts/pfbid0i3hfmcFtJr39LsPQ3mkDkKrYo5HqtLpysg1pbCZE8bhisvnX6PeWpYVH8SdqhaPgl):
         detail: |
@@ -70380,9 +70380,9 @@ timeline:
         year: "1. březen 2022"
         sort: "2022-03-01-2"
         pictures:
-          - ["2022-03-01-2-1.jpg", ""]
-          - ["2022-03-01-2-2.jpg", ""]
-          - ["2022-03-01-2-3.jpg", ""]
+          - ["2022-03-01-2-1.jpg", "."]
+          - ["2022-03-01-2-2.jpg", "."]
+          - ["2022-03-01-2-3.jpg", "Nápis, který se objevil na silnici před ruskou ambasádou v Litvě."]
         desc: |
           Dnešní dopoledne bylo bohužel jen klid před bouří. Rusové masivně ostřelovali celý den i večer civilní oblasti v ukrajinských městech. A [nejen to](https://www.facebook.com/tomak.dvorak/posts/pfbid0YGLvrHS8XUbNLECT6UuM5g2AgALHHmykrdaAqf3RRpUPHXGnxwSoy94aDADWeUbl):
         detail: |
@@ -70406,9 +70406,9 @@ timeline:
         year: "1. březen 2022"
         sort: "2022-03-01-1"
         pictures:
-          - ["2022-03-01-1-1.jpg", ""]
-          - ["2022-03-01-1-2.jpg", ""]
-          - ["2022-03-01-1-3.jpg", ""]
+          - ["2022-03-01-1-1.jpg", "Ruské ztráty."]
+          - ["2022-03-01-1-2.jpg", "."]
+          - ["2022-03-01-1-3.jpg", "."]
         desc: |
           V posledních 24 hodinách se situace na Ukrajině nijak výrazně nezměnila, přesto je tu [pár věcí](https://www.facebook.com/tomak.dvorak/posts/pfbid0Q6PCjArpJYG1hEYRcMZhJPZDorf9LaGmRKdPhP7sFv8J4SYkZRwfNNn233HBFFCnl), co stojí za to vypíchnout:
         detail: |
@@ -70431,9 +70431,9 @@ timeline:
         year: "28. únor 2022"
         sort: "2022-02-28"
         pictures:
-          - ["2022-02-28-1.jpg", ""]
-          - ["2022-02-28-2.jpg", ""]
-          - ["2022-02-28-3.jpg", ""]
+          - ["2022-02-28-1.jpg", "."]
+          - ["2022-02-28-2.jpg", "."]
+          - ["2022-02-28-3.jpg", "."]
         desc: |
           [Pondělní dopoledne](https://www.facebook.com/tomak.dvorak/posts/pfbid02NddpCgHYTNTWPKNumtrBnpFjitrtwHmvidLT4FzF55XDqkbrBc93gNQE6kjEUAoEl):
         detail: |
@@ -70453,7 +70453,7 @@ timeline:
         year: "27. únor 2022"
         sort: "2022-02-27-4"
         pictures:
-          - ["2022-02-27-4-1.jpg", ""]
+          - ["2022-02-27-4-1.jpg", "Každý šestý příslušník ukrajinské armády je žena."]
         desc: |
           [Krátký sumář z druhé půlky neděle](https://www.facebook.com/tomak.dvorak/posts/pfbid0wp2a57NQgy9aFC8SEhGZF6nTzhNkwaZfvGznnZWTY1EisBgcNGqeEUhdYRyeb7oEl):
         detail: |
@@ -70474,9 +70474,9 @@ timeline:
         year: "27. únor 2022"
         sort: "2022-02-27-3"
         pictures:
-          - ["2022-02-27-3-1.jpg", ""]
-          - ["2022-02-27-3-2.jpg", ""]
-          - ["2022-02-27-3-3.jpg", ""]
+          - ["2022-02-27-3-1.jpg", "Typická ukrajinská koktejl party posledních dní."]
+          - ["2022-02-27-3-2.jpg", "."]
+          - ["2022-02-27-3-3.jpg", "."]
         desc: |
           [Malý přehled](https://www.facebook.com/tomak.dvorak/posts/pfbid02b6c9oaGg6to25q9Ffq2QCvq81VCs1sHrYWgtJRh14YAKNS5nVbMecv2AuADeUCVJl) z nedělního dopoledne:
         detail: |
@@ -70494,7 +70494,7 @@ timeline:
         year: "27. únor 2022"
         sort: "2022-02-27-2"
         pictures:
-          - ["2022-02-27-2-1.jpg", ""]
+          - ["2022-02-27-2-1.jpg", "."]
         desc: |
           [Neděle](https://www.facebook.com/tomak.dvorak/posts/pfbid0hz6e8vMKfmPbubPuEewC9x36eYMENZmvWU7utoYqHU9X6AwvEVJud6Yh2PEW7fefl): Ruská raketa zasáhla skladiště paliv jižně od Kyjeva. Starostka Vasilkova hlásí nutnost evakuovat desítky tisíc lidí kvůli toxickému dýmu.
           Rusové taky poškodili sarkofág elektrárny v Černobylu. Prý ale nehrozí větší katastrofa. Snad.
@@ -70503,7 +70503,7 @@ timeline:
         year: "27. únor 2022"
         sort: "2022-02-27-1"
         pictures:
-          - ["2022-02-27-1-1.jpg", ""]
+          - ["2022-02-27-1-1.jpg", "Hackeři ze skupiny Anonymous nabourali vysílání ruských státních televizí a namísto oficiálního programu vysílali Rusům záběry z Ukrajiny a ukrajinskou hymnu."]
         # https://www.facebook.com/tomak.dvorak/posts/pfbid02kitWhcUZvpwpyp8MjAYjkUzYWRsHdQK8ogrXEaB3JniNoQU5jcvBrQawbTE9jmYgl
         desc: |
           Hackeři ze skupiny Anonymous nabourali vysílání ruských státních televizí a namísto oficiálního programu vysílali Rusům záběry z Ukrajiny a ukrajinskou hymnu. 👌
@@ -70511,7 +70511,7 @@ timeline:
         year: "26. únor 2022"
         sort: "2022-02-26-2"
         pictures:
-          - ["2022-02-26-2-1.jpg", ""]
+          - ["2022-02-26-2-1.jpg", "Tushayev, čečenský generál a Kadyrovec byl zabit při útoku na letiště Hostomel."]
         # https://www.facebook.com/tomak.dvorak/posts/pfbid0zpYbnySGDu2WFeZWNQfYehheqXVvVvJgTiWkKERWht5wCJuMzhkQocFZYaQzQrKsl
         desc: |
           Tushayev, čečenský generál a Kadyrovec byl zabit při útoku na letiště Hostomel. Cha, zmrde, shoř v pekle!
@@ -70521,9 +70521,9 @@ timeline:
         year: "26. únor 2022"
         sort: "2022-02-26-1"
         pictures:
-          - ["2022-02-26-1-1.jpg", ""]
-          - ["2022-02-26-1-2.jpg", ""]
-          - ["2022-02-26-1-3.jpg", ""]
+          - ["2022-02-26-1-1.jpg", "."]
+          - ["2022-02-26-1-2.jpg", "."]
+          - ["2022-02-26-1-3.jpg", "."]
         desc: |
           [Rychlý přehled z rána](https://www.facebook.com/tomak.dvorak/posts/pfbid0WvAJ1e24iKDYMgroz9EwKre5dLosFrXGH7LXh6ZihsCniL6X9X5ZrzNhSKk6rLuDl):
           - Ukrajinci v noci ubránili Kyjev. Rusové mají těžké ztráty. Čím dál víc ale pálí taky na civilní pozice. Budovu dole zasáhla ruská balistická raketa. Jiná videa ukazují ruské vojáky rabující obchody pro zásoby.
@@ -70545,8 +70545,8 @@ timeline:
         sort: "2022-02-25-3"
         # https://www.facebook.com/tomak.dvorak/posts/pfbid0aanxLEVGFNyV33BpmoAiEdT9B8LbEN9e3qwcGxRd8JFHk2tjHKyu8BSp9jMY5xyUl
         pictures:
-          - ["2022-02-25-3-1.jpg", ""]
-          - ["2022-02-25-3-2.jpg", ""]
+          - ["2022-02-25-3-1.jpg", "."]
+          - ["2022-02-25-3-2.jpg", "."]
         desc: |
           Ten kluk vlevo získal od lidí přezdívku "Kyjevský duch". On sám ve svém MiG-29 sestřelil všech 6 ruských Suchojů (zřejmě Su-35) nad Kyjevem a stále hlídá tamější nebe.
           Ten vpravo se jmenoval Vitaly. Jeho jednotka měla za úkol zaminovat a odpálit most, aby zastavila postup ruské armády na východě země. Když zjistil, že nemají čas na dálkovou detonaci, řekl vysílačkou své jednotce, že most odpálí ručně. Potom vyhodil most do vzduchu společně se sebou.
@@ -70558,7 +70558,7 @@ timeline:
         sort: "2022-02-25-2"
         # https://www.facebook.com/tomak.dvorak/posts/pfbid02sv55aZvYTeTLBT6aqzZC1Z3JXCap9cgqnBre8FB8X7HXfUFhA4tv6b9zcxLxic7gl
         pictures:
-          - ["2022-02-25-2-1.jpg", ""]
+          - [ ]
         desc: |
           [Výslech zraněného ruského okupanta. Pokud mluví pravdu, znamenalo by to, že jim jejich velitelé lhali. Prý jim řekli, že Ukrajina Rusko napadla.](https://twitter.com/nexta_tv/status/1497224719518486531)
       - title: "Pátek"
@@ -70566,7 +70566,7 @@ timeline:
         sort: "2022-02-25-1"
         # https://www.facebook.com/tomak.dvorak/posts/pfbid02VqN5Rt9VU7jguvY8jzoi2R3iKYPuSamsT9QAW8zhbksNXYaaw9KgQsJq3LrqV5H2l
         pictures:
-          - ["2022-02-25-1-1.jpg", ""]
+          - ["2022-02-25-1-1.jpg", "."]
         desc: |
           Ukrajincům se podařilo lokalizovat a zničit jednotku, která se zmocnila dvou ukrajinských transportérů a snažila se proniknout do centra Kyjeva v přestrojení za ukrajinské vojáky.
           I tak ruské jednotky dnes nad ránem vstoupily na několika místech do Kyjeva. Bojuje se ve čtvrti Obolon. Vláda vyzvala lidi k zapůjčení malých dronů a výrobě Molotovů.
@@ -70576,7 +70576,7 @@ timeline:
         sort: "2022-02-24-2"
         # https://www.facebook.com/tomak.dvorak/posts/pfbid028obYtHWgWSQMo7aH18LxTdz3dztcPCBdA8ghFxgmYVvLXo5Ay724gBALtHTqnckcl
         pictures:
-          - ["2022-02-24-2-1.jpg", ""]
+          - ["2022-02-24-2-1.jpg", "."]
         desc: |
           Ukrajinská jednotka vycvičená podle NATO dobyla kolem osmé večerní zpátky letiště Hostomel. Asi 200 ruských výsadkářů ho drželo celé odpoledne ve snaze připravit letecký most k útoku na Kyjev. Podle StratCom byla okupující jednotka "úplně zničena", její zbytky prchly do okolních lesů.
           Je to neskutečně pozitivní zpráva po velmi náročném dni.
@@ -70587,7 +70587,7 @@ timeline:
         sort: "2022-02-24-1"
         # https://www.facebook.com/tomak.dvorak/posts/pfbid02p2merTuVEYAw5dpVuvonE5GnRqJcXC9T1m39gpSuXNqsEYhyBEhUzephhda5vkDvl
         pictures:
-          - ["2022-02-24-1-1.jpg", ""]
+          - [ ]
         desc: |
           Rusko časně nad ránem napadlo Ukrajinu ze všech tří stran.
           Budíme se do války.
