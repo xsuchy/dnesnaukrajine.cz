@@ -38,6 +38,43 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Středa" 
+        year: "23. prosince 2026"
+        sort: "2026-12-23"
+        pictures:
+          - ["2026-12-23-1.jpg", "Na frontě."]
+          - ["2026-12-23-2.jpg", "Sestřelený dron ve Finsku."]
+          - ["2026-12-23-3.jpg", "Mapa náletu."]
+          - ["2026-12-23-4.jpg", "Záporoží."]
+        image: assets/img/timeline/2026-12-23.jpg
+        podcast: "2026-12-23.mp3"
+        desc: |
+          Pár hodin předtím, než mělo ve 22:01 našeho času začít dohodnuté vánoční příměří, poslalo Rusko na Ukrajinu zhruba 36 balistických raket, 40 řízených a vzdušných střel a přes 240 útočných dronů. Výsledkem je nejméně sedmnáct mrtvých a desítky zraněných: V Záporoží byla zabita matka se dvěma dcerami ve věku 11 a 13 let. V Kyjevě hořel devítipatrový obytný dům v Solomjanském okrese, poškozená je škola, školka, obchody i autoservis a bez proudu zůstalo přes 330 tisíc lidí, takže se také zastavily tramvaje i metro. Zelenskyj nazval ruský nálet „naprosto absurdním zlem" a „touhou ničit lidské životy", ministr zahraničí Sybiha mluví o válečném zločinu. Kreml mezitím ústy Dmitrije Peskova ujišťoval, že dnešní příměří platí – pokud ho prý dodrží Ukrajina, jinak prý ruská armáda odpoví okamžitě. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid027eCiRj5DVp4RFFkae93dUMxp72oyHPYyvvs5P9hkAy3z7xWhw4bp2xu1CE3nCoRbl):
+        detail: |
+          - New York Times s odvoláním na západní představitele píše, že za výbuchem v srbské muničce Prva Iskra v Bariči u Bělehradu z 12. prosince stojí drony řízené ruskou vojenskou rozvědkou GRU. Zahynulo při něm nejméně dvacet lidí a téměř 1 800 jich bylo zraněno, srbská vláda zatím potvrdila totožnost čtrnácti obětí. Srbské úřady příčinu oficiálně neurčily, ale sabotáž nevylučují. Rusko samozřejmě účast na incidentu popírá a ministr hospodářského rozvoje Maxim Rešetnikov prohlásil, že Moskva očekává pozvání k mezinárodnímu vyšetřování. Ruská rozvědka SVR přitom dříve obvinila srbské firmy Krušik a Sloboda, které jsou s továrnou obchodně propojené, z dodávek munice Ukrajině. 
+          - Ukrajinci nečekali nečinně na ruský nálet, ale provedli také vlastní. Ruské ministerstvo obrany tvrdí, že přes noc zachytilo 852 ukrajinských dronů nad osmnácti regiony a okupovaným Krymem. Moskevský starosta Sergej Sobjanin uvedl, že k Moskevskému regionu mířilo 581 dronů a 94 z nich bylo sestřeleno při přiblížení k městu. Obyvatelé hlásili výbuchy v Naro-Fominsku už od druhé hodiny ranní, letiště Šeremeťjevo muselo omezit provoz. V Bělgorodské a Brjanské oblasti bylo podle místních úřadů zraněno devatenáct lidí, v Kurské oblasti zemřel osmapadesátiletý muž, který si podle ruské verze přišel prohlédnout dron ležící na zemi.
+          - Šéf NATO Mark Rutte v rozhovoru pro agenturu DPA vyzval západní státy, aby zvýšily podporu Ukrajiny, a varoval: „Nenechme se chytit do Putinovy pasti." Moskva podle něj cílí na rozdělení západních společností žhářstvím, pokusy o atentáty, kybernetickými útoky a údery na obranné firmy a termín „hybridní hrozby" závažnost situace nevystihuje. Zmínil také ruskou stínovou flotilu obcházející ropné sankce a vyzval k tvrdšímu postupu proti ní. Přímou vojenskou konfrontaci Ruska s NATO nečeká, obranné a odstrašovací schopnosti aliance považuje za výrazně silnější.
+          - Mezi cíli nočního dnešního úderu byla i přehrada Kyjevské vodní elektrárny severně od Kyjeva. Ministr zahraničí Andrij Sybiha označil úmyslné údery na tento objekt za válečný zločin s nepřijatelnými humanitárními riziky. Zelenskyj potvrdil, že Rusko mířilo i na mosty přes Dněpr: Podilský most, jedno z hlavních spojení mezi západní a východní částí Kyjeva, je po zásahu uzavřen. Pro ty, kdo by to chtěli bagatelizovat, je tu malá připomínka: zničení Kachovské přehrady v červnu 2023 zaplavilo rozsáhlé území a škody se odhadují na více než 14 miliard dolarů.
+          - Kreml odmítl, aby Evropa hrála roli zprostředkovatele mírových jednání. Peskov řekl, že Evropa „si jen stěží může nárokovat jakoukoli zprostředkovatelskou roli, protože mnohé země EU jsou aktivně zapojeny do války na straně Ukrajiny". Dohoda mezi Ruskem a Evropou bude podle něj nakonec stejně nutná a stane se součástí vypořádání s Ukrajinou, americké zprostředkování naopak Moskva vítá. Zapadá to do postoje Jareda Kushnera, který americké bezpečnostní záruky pro Ukrajinu podmínil širším bezpečnostním rámcem mezi Evropou a Ruskem.
+          - Premiér Serhij Koreckyj označil ruské údery na energetiku, topení a vodu za „cynické a opovrženíhodné". Ruské ministerstvo obrany se jimi netají, naopak hrdě mluví o „masivním úderu" na energetická zařízení, dopravu, sklady a přístavní infrastrukturu a tvrdí, že zasáhlo i továrny na rakety a drony.
+          - Nad Leningradskou oblastí byla podle mluvčího gubernátora poprvé od začátku války sestřelena ukrajinská raketa, konkrétně nad Ladožským jezerem. Typ rakety ani cíl ruská strana neuvedla a žádné škody nehlásí.
+          - Finské stíhačky F/A-18 startovaly naproti neznámému dronu, který vletěl do finského vzdušného prostoru z ruské strany. Nakonec dron sestřelily. 
+          - Ukrajina tvrdí, že zasáhla dva ruské zásobovací mosty. Navazuje tím na sérii úderů na spojení s okupovaným Krymem, která běží už přes týden.
+          - Polsko podle TVP World nabízí až 3,6 miliardy dolarů za rozšíření americké vojenské základny na svém území a čeká na souhlas Washingtonu.
+          - Ukrajina vyvíjí vlastní průzkumný dron, který má nahradit čínské stroje DJI Mavic a Matrice a snížit závislost na dodávkách z Číny.
+          - Slovensko se podle deníku Foreign Policy stalo klíčovou základnou pro ruské zpravodajské operace v Evropě. 
+          - Ruský dron poškodil v Kyjevě kanceláře Mezinárodního Červeného kříže. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1041431960519723677)
+          - [Tohle nechceš natočit](https://pixelfed.cz/p/dnesnaukrajine/1041427987191601789)
+          - [Kyjev](https://pixelfed.cz/p/dnesnaukrajine/1041428008532417150)
+          - [Normální den v ruském parlamentu](https://pixelfed.cz/p/dnesnaukrajine/1041428050830703231)
+          - [Ruské ztráty](https://pixelfed.cz/p/dnesnaukrajine/1041428073915157120)
+          - [Šest do sbírky](https://pixelfed.cz/p/dnesnaukrajine/1041428437511961217)
+          - [Atrapa](https://pixelfed.cz/p/dnesnaukrajine/1041428461331126914)
+          - [Kyjev](https://pixelfed.cz/p/dnesnaukrajine/1041428501264501381)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1041428526944639622)
+          - [Redukce stáda](https://pixelfed.cz/p/dnesnaukrajine/1041428895135439496)
       - title: "Úterý" 
         year: "22. prosince 2026"
         sort: "2026-12-22"
