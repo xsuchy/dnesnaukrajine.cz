@@ -38,6 +38,42 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Čtvrtek" 
+        year: "24. prosince 2026"
+        sort: "2026-12-24"
+        pictures:
+          - ["2026-12-24-1.jpg", "Vánoce na Ukrajině."]
+          - ["2026-12-24-2.jpg", "Ruský úder na kyjevský most."]
+          - ["2026-12-24-3.jpg", "Rusové zasáhli řeckou nákladní loď."]
+          - ["2026-12-24-4.jpg", "Trumpův velvyslanec v Belgii na párty na jachtě ruského oligarchy."]
+        image: assets/img/timeline/2026-12-24.jpg
+        podcast: "2026-12-24.mp3"
+        desc: |
+          Vánoční příměří, které si Donald Trump připsal jako „důležitý krok vpřed k MÍRU", začalo přesně tak, jako obvykle: Rusko těsně před půlnocí vypálilo všechno, co mělo po ruce. Od večera 22. prosince podle Zelenského dopadlo na Ukrajinu 36 balistických raket, 40 řízených střel a přes 240 dronů. Do kyjevského Podilského mostu odpoledne udeřila raketa, zabila pět lidí a zapálila čtrnáct aut, letecký poplach v metropoli trval přes deset hodin. Dron zasáhl také hlavní kyjevskou kancelář Mezinárodního výboru Červeného kříže, jiný budovu, v níž bydlí kanadští diplomaté. Bilance za poslední den činila 14 mrtvých a 93 zraněných, část zdrojů mluví až o dvaceti obětech napříč zemí. Minutu po půlnoci moskevského času, varování před nálety konečně zmlkly a Kreml pochválil vlastní „zodpovědný přístup" k dodržování příměří. Tento „zodpovědný přístup“ vypadá tak, že Rusko sice přestalo vypouštět dálkové projektily, ale na frontová města bez ustání prší klouzavé pumy, dělostřelecké granáty a drony krátkého doletu. Rusové taky cíleně napadaly evakuační týmy, které chtěli pauzu v bojích využít k evakuaci raněných vojáků nebo ohrožených civilistů. Fakticky tedy žádné příměří neexistuje, pouze se neútočí na týlová města. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02axJ61RWBVsTxk3ti4D5JUBWDyZB49PctRdgGAb6PC9fdtuAEoPKtDG6QbaVXHiuPl):
+        detail: |
+          - SpaceX přiznal, že v Ukrajině záměrně přiškrtil Starlink, ačkoliv to doposud vehementně popíral. Od poloviny října firma u všech připojení v zemi nastavila výchozí rychlostní limit odpovídající 80 mílím v hodině (zhruba 129 km/h), tedy nejvyšší povolené rychlosti na ukrajinských silnicích, a to poté, co podle svých slov zjistila „rozsáhlé neoprávněné využívání sítě pro vojenské operace přes civilní terminály Starlink mini koupené v obchodech“, nikoli přes vojenské terminály autorizované americkým letectvem. Elon Musk už 24. října na X napsal, že „ukrajinská armáda porušila podmínky služby Starlink". Ukrajinští představitelé tvrdí, že omezení přišla bez varování, přerušila spojení s drony letícími nad limitem a některé stroje tak spadly na zem. Demokratický kongresman Sam Liccardo předložil návrh zákona, který by pozastavil federální financování SpaceX do skončení šetření. Limit rychlosti u terminálů Ukraine Group Service Plan mezitím firma sama zrušila, v Ruskem okupovaných oblastech ale zůstává.
+          - Mapy frontové linie postavené na listopadovém hodnocení Institutu pro studium války ukazují, že se Putinovo vyprávění o vítězném roce zásadně rozchází s reálnými čísly. Od 1. ledna 2026 Rusko získalo asi 112 km² ukrajinského území, od 1. září ale nejméně 113 km² dříve dobytého prostoru ztratilo. V Doněcké oblasti je letos v minusu o nejméně 80 km². V Záporožské a Dněpropetrovské oblasti Ukrajina za zhruba devět měsíců získala zpět kolem 1 200 km². Za samotný listopad Rusko obsadilo asi 36 km², Ukrajina přes 214 km². Putin přitom tvrdí, že Rusko letos dobylo až 6 500 km². Šéfka ruské sekce ISW Kateryna Stepaněnková označila jeho tvrzení za „neukotvená v realitě" a ruské postupy po započtení ztracených pozic označila za „čistou nulu". 
+          - Dodržování příměří hlídá nově zřízený monitorovací mechanismus při Velitelství ozbrojených sil USA pro Evropu. Oznámil to šéf poslaneckého klubu Sluha národa a člen vyjednávacího týmu David Arachamija: skupina zahrnuje zástupce ukrajinské rozvědky HUR i ruské vojenské rozvědky GRU a americká strana má „sledovat situaci a připravovat pravidelné zprávy několikrát denně". Trump na Truth Social napsal, že „očekává, že obě strany plně dostojí svým závazkům". Zelenskyj podpořil prodloužení příměří a dodal, že by si přál, aby se po těchto příměřích už k válce vůbec nevracelo.
+          - Ruské úřady poprvé od začátku války tvrdí, že nad Leningradskou oblastí sestřelily ukrajinskou raketu. Prý byla zachycena poblíž Ladožského jezera východně od Petrohradu, nezávislé potvrzení ale neexistuje a Ukrajina se k věci nevyjádřila. V Rostově na Donu podle nezávislého ruského kanálu Astra hořela čerpací stanice firmy Donregiongaz a poškozen byl i obytný dům ve čtvrti Pervomajskij. Monitorovací kanál Exilenova+ ale tvrdí, že dům ve skutečnosti poškodila ruská protivzdušná obrana.
+          - Ministr zahraničí Andrij Sybiha potvrdil, že část ruských raket při útoku z 23. prosince přeletěla běloruský vzdušný prostor, a to samé potvrzují i Bělorusové žijící v oblastech, nad kterými rakety přeletěly. Bělorusko označil za spolupachatele agrese, které poskytuje území i zdroje, a vyzval k silnějšímu tlaku na Minsk. Podle analytiků se Putin stále pokouší vtáhnout Bělorusko do války. 
+          - Energetická situace v Kyjevě a okolí zůstává velmi složitá. Bez proudu jsou lidé v Dněpropetrovské, Doněcké, Charkovské, Poltavské a Záporožské oblasti, jinde běží hodinové plánované odstávky a průmysloví odběratelé mají omezenou spotřebu. Část kyjevských domácností dostala elektřinu zpátky až kolem poledne na Štědrý den.
+          - Idiot Jared Kushner oznámil, že USA dokončují poslední fázi výměny zajatců, která má vrátit domů dalších 1 400 lidí, po 700 z každé strany. Ukrajinská média upozorňují, že opět není jisté, zda budou ve výměnách zahrnuti příslušníci Azovu. Třístranná jednání v Abú Zabí chce Kyjev obnovit až po svátcích.
+          - Rusové se včera pokusili o mohutný výpad na město, o kterém Putin opakovaně tvrdil, že ho dávno ruská armáda drží a že už je desítky kilometrů za frontou: Malou Tokmačku. Při útoku bylo zničeno nejméně 19 obrněnců a zabito okolo 70 ruských vojáků.
+          - Ve štědrovečerním projevu Zelenskyj prohlásil: „Prosíme o mír pro Ukrajinu. Bojujeme za něj. A modlíme se za něj. A zasloužíme si ho." Rusy označil za „bezbožné" a jejich počínání za něco, co nemá nic společného s křesťanstvím ani s lidskostí.
+          - Rusko podle analýzy IntelliNews zasáhlo za dvanáct dní nejméně šest mostů přes Dněpr. Cílem je přetnout zásobování ze západu Ukrajiny na Donbas a na jih. Záporoží už je prakticky Dněprem rozděleno na dvě města.
+          - Evropská komise tento týden poslala Ukrajině bezmála 10 miliard eur, většinu na obranu. Z letošních plánovaných 45 miliard je tak vyplaceno 44,7 miliardy. O dalších 45 miliardách mají lídři EU rozhodnout 21. ledna.
+          - Kanadská ministryně zahraničí Anita Anandová si předvolala ruského velvyslance poté, co dron zasáhl budovu s kanadskými diplomaty v Kyjevě. Premiér Mark Carney úder označil za zavrženíhodný.
+          - Belgie oznámila, že předá Ukrajině dalších 10 stíhaček F-16 z vlastních zásob. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1041824394366183435)
+          - [Nové video ruské státní propagandy](https://pixelfed.cz/p/dnesnaukrajine/1041822963638048759)
+          - [Mínus ruský velitelský post](https://pixelfed.cz/p/dnesnaukrajine/1041822991293962232)
+          - [Vzdal se](https://x.com/Bodbe6/status/2136138290478588357)
+          - [Záporoží](https://pixelfed.cz/p/dnesnaukrajine/1041829407543011396)
+          - [Sabotáž ruského vlaku v Karélii](https://pixelfed.cz/p/dnesnaukrajine/1041829433305544778)
+          - [Zastavený ruský útok](https://pixelfed.cz/p/dnesnaukrajine/1041829499932141645)
+          - [U Malé Tokmačky](https://pixelfed.cz/p/dnesnaukrajine/1041829524349368398)
+          - [Dron a Rusové v Azovském moři](https://pixelfed.cz/p/dnesnaukrajine/1041829543148841039)
       - title: "Středa" 
         year: "23. prosince 2026"
         sort: "2026-12-23"

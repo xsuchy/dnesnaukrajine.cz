@@ -23,6 +23,139 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Thursday
+    year: December 24, 2026
+    sort: '2026-12-24'
+    pictures:
+    - - 2026-12-24-1.jpg
+      - Christmas in Ukraine.
+    - - 2026-12-24-2.jpg
+      - Russian strike on a bridge in Kyiv.
+    - - 2026-12-24-3.jpg
+      - The Russians struck a Greek cargo ship.
+    - - 2026-12-24-4.jpg
+      - Trump's ambassador to Belgium at a party on a Russian oligarch's yacht.
+    image: assets/img/timeline/2026-12-24.jpg
+    podcast: 2026-12-24.mp3
+    desc: 'The Christmas truce, which Donald Trump hailed as an “important step forward
+      toward PEACE,” began exactly as it usually does: Just before midnight, Russia
+      fired everything it had at its disposal. According to Zelenskyy, 36 ballistic
+      missiles, 40 guided missiles, and over 240 drones struck Ukraine beginning on
+      the evening of December 22. A missile struck the Podilsky Bridge in Kyiv that
+      afternoon, killing five people and setting fourteen cars on fire; the air raid
+      alert in the capital lasted over ten hours. A drone also struck the International
+      Committee of the Red Cross’s main office in Kyiv, while another hit a building
+      housing Canadian diplomats. The toll for the past day stood at 14 dead and 93
+      wounded; some sources report as many as twenty casualties across the country.
+      One minute past midnight Moscow time, the air raid warnings finally ceased,
+      and the Kremlin praised its own “responsible approach” to observing the ceasefire.
+      This “responsible approach” appears to mean that while Russia has stopped firing
+      long-range missiles, glide bombs, artillery shells, and short-range drones continue
+      to rain down relentlessly on frontline cities. The Russians have also deliberately
+      targeted evacuation teams that sought to use the lull in fighting to evacuate
+      wounded soldiers or civilians in danger. In effect, therefore, there is no ceasefire;
+      attacks are simply not being directed at cities in the rear. And [this](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02axJ61RWBVsTxk3ti4D5JUBWDyZB49PctRdgGAb6PC9fdtuAEoPKtDG6QbaVXHiuPl)
+      also happened:
+
+      '
+    detail: "- SpaceX has admitted that it intentionally throttled Starlink in Ukraine,\
+      \ even though it had vehemently denied doing so until now. Since mid-October,\
+      \ the company has set a default speed limit for all connections in the country\
+      \ equivalent to 80 miles per hour (roughly 129 km/h), which is the speed limit\
+      \ on Ukrainian roads, after it reportedly discovered “widespread unauthorized\
+      \ use of the network for military operations via civilian Starlink Mini terminals\
+      \ purchased in stores,” rather than through military terminals authorized by\
+      \ the U.S. Air Force. Elon Musk had already written on X on October 24 that\
+      \ “the Ukrainian military violated Starlink’s terms of service.” Ukrainian officials\
+      \ claim that the restrictions came without warning, cutting off connections\
+      \ to drones flying above the speed limit and causing some of the drones to crash.\
+      \ Democratic Congressman Sam Liccardo has introduced a bill that would suspend\
+      \ federal funding for SpaceX until the investigation is complete. Meanwhile,\
+      \ the company has lifted the speed limit for Ukraine Group Service Plan terminals\
+      \ on its own, though it remains in effect in Russian-occupied areas.\n- Front-line\
+      \ maps based on a November assessment by the Institute for the Study of War\
+      \ show that Putin’s narrative of a victorious year diverges significantly from\
+      \ the actual figures. Since January 1, 2026, Russia has gained about 112 km²\
+      \ of Ukrainian territory, but since September 1, it has lost at least 113 km²\
+      \ of previously captured territory. In the Donetsk region, Russia is down by\
+      \ at least 80 km² this year. In the Zaporizhzhia and Dnipropetrovsk regions,\
+      \ Ukraine has recaptured around 1,200 km² in roughly nine months. In November\
+      \ alone, Russia occupied about 36 km², while Ukraine recaptured over 214 km².\
+      \ Meanwhile, Putin claims that Russia has captured as much as 6,500 km² this\
+      \ year. Kateryna Stepanenko, head of the Russian section of the ISW, described\
+      \ his claim as “detached from reality” and characterized Russia’s gains—after\
+      \ accounting for lost territory—as “a net zero.” \n- Compliance with the ceasefire\
+      \ is being monitored by a newly established monitoring mechanism at U.S. European\
+      \ Command. This was announced by David Arachamija, head of the Servant of the\
+      \ People parliamentary faction and a member of the negotiating team: the group\
+      \ includes representatives of the Ukrainian military intelligence agency HUR\
+      \ and the Russian military intelligence agency GRU, and the U.S. side is to\
+      \ “monitor the situation and prepare regular reports several times a day.” Trump\
+      \ wrote on Truth Social that he “expects both sides to fully honor their commitments.”\
+      \ Zelenskyy supported the extension of the ceasefire and added that he would\
+      \ like to see the war come to an end for good following these ceasefires.\n\
+      - For the first time since the start of the war, Russian authorities claim to\
+      \ have shot down a Ukrainian missile over the Leningrad Region. They say it\
+      \ was intercepted near Lake Ladoga, east of St. Petersburg, but there is no\
+      \ independent confirmation, and Ukraine has not commented on the matter. In\
+      \ Rostov-on-Don, according to the independent Russian channel Astra, a Donregiongaz\
+      \ gas station caught fire, and a residential building in the Pervomaisky district\
+      \ was also damaged. However, the monitoring channel Exilenova+ claims that the\
+      \ building was actually damaged by Russian air defenses.\n- Foreign Minister\
+      \ Andriy Sybiha confirmed that some of the Russian missiles flew over Belarusian\
+      \ airspace during the December 23 attack, a fact also confirmed by Belarusians\
+      \ living in the areas over which the missiles flew. He labeled Belarus an accomplice\
+      \ to the aggression, providing both territory and resources, and called for\
+      \ stronger pressure on Minsk. According to analysts, Putin is still trying to\
+      \ drag Belarus into the war. \n- The energy situation in Kyiv and the surrounding\
+      \ area remains very difficult. People in the Dnipropetrovsk, Donetsk, Kharkiv,\
+      \ Poltava, and Zaporizhzhia regions are without power; elsewhere, there are\
+      \ hourly scheduled outages, and industrial customers are subject to consumption\
+      \ restrictions. Some households in Kyiv did not have their power restored until\
+      \ around noon on Christmas Eve.\n- That idiot Jared Kushner announced that the\
+      \ U.S. is completing the final phase of a prisoner exchange that is set to bring\
+      \ home another 1,400 people—700 from each side. Ukrainian media point out that,\
+      \ once again, it is unclear whether members of the Azov Regiment will be included\
+      \ in the exchanges. Kyiv plans to resume the trilateral talks in Abu Dhabi only\
+      \ after the holidays.\n- Yesterday, the Russians attempted a massive assault\
+      \ on a town that Putin has repeatedly claimed the Russian army has long held\
+      \ and that lies dozens of kilometers behind the front lines: Malaya Tokmachka.\
+      \ At least 19 armored vehicles were destroyed and about 70 Russian soldiers\
+      \ were killed during the attack.\n- In his Christmas Eve address, Zelenskyy\
+      \ declared: “We ask for peace for Ukraine. We are fighting for it. And we are\
+      \ praying for it. And we deserve it.” He described the Russians as “godless”\
+      \ and their actions as something that has nothing to do with Christianity or\
+      \ humanity.\n- According to an analysis by IntelliNews, Russia has struck at\
+      \ least six bridges across the Dnieper River in twelve days. The goal is to\
+      \ cut off supply routes from western Ukraine to the Donbas and the south. Zaporizhzhia\
+      \ is already effectively divided into two cities by the Dnieper.\n- The European\
+      \ Commission sent nearly 10 billion euros to Ukraine this week, most of it for\
+      \ defense. Of the 45 billion euros planned for this year, 44.7 billion has now\
+      \ been disbursed. EU leaders are set to decide on an additional 45 billion on\
+      \ January 21.\n- Canadian Foreign Minister Anita Anand summoned the Russian\
+      \ ambassador after a drone struck a building housing Canadian diplomats in Kyiv.\
+      \ Prime Minister Mark Carney called the attack reprehensible.\n- Belgium announced\
+      \ that it will provide Ukraine with an additional 10 F-16 fighter jets from\
+      \ its own stockpile. \n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1041824394366183435)
+
+      - [New video from Russian state propaganda](https://pixelfed.cz/p/dnesnaukrajine/1041822963638048759)
+
+      - [Minus the Russian command post](https://pixelfed.cz/p/dnesnaukrajine/1041822991293962232)
+
+      - [He gave up](https://x.com/Bodbe6/status/2136138290478588357)
+
+      - [Zaporizhzhia](https://pixelfed.cz/p/dnesnaukrajine/1041829407543011396)
+
+      - [Sabotage of a Russian Train in Karelia](https://pixelfed.cz/p/dnesnaukrajine/1041829433305544778)
+
+      - [Russian Offensive Halted](https://pixelfed.cz/p/dnesnaukrajine/1041829499932141645)
+
+      - [Near Malá Tokmačka](https://pixelfed.cz/p/dnesnaukrajine/1041829524349368398)
+
+      - [A Drone and the Russians in the Sea of Azov](https://pixelfed.cz/p/dnesnaukrajine/1041829543148841039)
+
+      '
   - title: Wednesday
     year: December 23, 2026
     sort: '2026-12-23'
