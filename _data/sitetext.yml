@@ -38,6 +38,40 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pátek" 
+        year: "25. prosince 2026"
+        sort: "2026-12-25"
+        pictures:
+          - ["2026-12-25-1.jpg", "Vánoce na frontě."]
+          - ["2026-12-25-2.jpg", "Sestřelená raketa ve Finsku."]
+          - ["2026-12-25-3.jpg", "Ukrajinci zajali Mexičana."]
+          - ["2026-12-25-4.jpg", "Trasa rakety."]
+        image: assets/img/timeline/2026-12-25.jpg
+        podcast: "2026-12-25.mp3"
+        desc: |
+          Finský prezident Alexander Stubb dnes oznámil, že objekt, který finské stíhačky F/A-18 Hornet sestřelily 23. prosince nad regionem Ostrobotnie, byla „velmi pravděpodobně“ ruská řízená střela Kh-101 s výbušninou, což ostatně dokazují i snímky trosek. Podle rekonstrukce ji ráno 23. prosince vypustily bombardéry Tu-160 a Tu-95 při masivním úderu na Ukrajinu, při kterém letělo celkem 36 střel, a v 11:18 překročila finskou východní hranici. Analytici navíc podle trajektorie a geolokace trosek spočítali, že při zachování směru a rychlosti by střela za další 3,5 minuty doletěla k vojenskému skladu výbušnin u Haapajärvi – jednomu z největších ve Finsku. Stubb označil incident za „extrémně vážný a výjimečný“, zároveň ale diplomaticky prohlásil, že Finsko „nemá důvod se domnívat, že šlo o úmyslný akt“. Ministryně zahraničí Elina Valtonenová předvolala ruského velvyslance a znovu žádala vysvětlení. Na předchozí dotazy finské pohraniční stráže Rusko neodpovědělo. Peskov ve čtvrtek klasicky prohlásil, že objekt mohl přiletět „odkudkoli“. Generální tajemník NATO Mark Rutte mluví o dalším nebezpečném incidentu, předseda Evropské rady António Costa ocenil rychlou a rozhodnou reakci finských úřadů. Finsko má s Ruskem hranici dlouhou 1 340 kilometrů a v NATO je teprve od roku 2023. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0e1SDpcDtaq2Y68FA7F26B5bvaUxERvcpDjvEnffyCr4JoT5BkUaz3ZjhX3QFAkzJl):
+        detail: |
+          - Vánoční příměří drží, pokud se slovem „drží“ rozumí, že už druhý den nehořela velká ukrajinská města. Ruské ministerstvo obrany nicméně oznámilo k poledni moskevského času 3 556 porušení příměří ze strany Ukrajiny, zatímco ukrajinský generální štáb hlásí ruské útoky na pozice, údery dronů a ostřelování obydlených obcí a v noci na dnešek zasáhl ruský dron bytový dům v Chersonu. Vladimir Putin to shrnul slovy, že příměří se „v zásadě dodržuje“ a že jsou tu „některá drobná porušení, ale nejsou významná“. Mluvčí Kremlu Dmitrij Peskov prohlásil: „Zatím příměří dodržujeme a hodláme v tom pokračovat.“ Tisíce útoků denně tedy podle Moskvy očividně spadají do kolonky „drobností“. Na tom, že v Kyjevě zůstává po ruském úderu z 23. prosince 2 100 bytových domů bez tepla a město zřizuje centra odolnosti, to každopádně nemění vůbec nic. Dnes pozdě večer navíc první ze tří příměří končí, druhé má přijít na Nový rok a třetí na pravoslavné Vánoce. 
+          - Ještě před startem příměří podniklo Rusko u Orichivu v Záporožské oblasti největší obrněný útok roku 2026 – včera zmíněný pokus prorazit k obcím Mala Tokmačka a Novodanylivka. Podle Operačního velitelství Jih šlo o dvě útočné skupiny, až 30 obrněných vozidel a zhruba 60 vojáků. Ukrajinské velitelství hlásí nejméně 19 zničených obrněnců a 30 mrtvých: 65. mechanizovaná brigáda u Novodanylivky uvádí, že ze 7 tanků a 6 obrněných transportérů zůstal nepoškozený jediný. A dronová jednotka 7. výsadkového sboru si připisuje 9 tanků a 6 dalších vozidel. Nezávislý ISW mluví o nejméně 28 tancích a 30 obrněných bojových vozidlech zasažených ten den dvěma ukrajinskými dronovými brigádami. A francouzský OSINT analytik Clément Molin odhaduje dokonce asi 70 zničených obrněnců.
+          - Koordinační štáb pro zacházení s válečnými zajatci dnes oznámil, že Ukrajina je připravena na výměnu všech za všechny a nabízí Rusku návrat dalších 989 vojáků, u kterých Moskva nepotvrdila přes Mezinárodní výbor Červeného kříže, že je drží. Jde o „stínové zajetí“, kdy o zajatci existují jasné důkazy, ale v oficiálních dokumentech neexistuje. Rusko přes MVČK potvrdilo 12 343 ukrajinských zajatců, štáb jich dalších zhruba 5 716 ověřil dřív, než je MVČK potvrdil, a 1 334 z této kategorie se už podařilo dostat domů. Výměnný fond je podle štábu „dostatečný k provedení výměny všech za všechny“ a výměnu lze zorganizovat prakticky okamžitě. Za oněch 989 mužů Ukrajina nabízí ruské bojovníky, které Moskva také nepotvrdila. Čísla o této kategorii zajatců bude štáb nově zveřejňovat každý týden.
+          - Americký prezident Donald Trump na tiskové konferenci v Mar-a-Lagu oznámil, že USA pomohou Ukrajině získat další rakety Patriot. Dodal, že je zaplatí NATO. Kolik raket, za kolik a kdy dorazí, neřekl. Francouzský prezident Emmanuel Macron 16. prosince vyzval všech dvanáct zemí, které interceptory Patriot mají, tedy sedm nejmenovaných evropských států, Jižní Koreu, Japonsko, Spojené arabské emiráty, Saúdskou Arábii a USA, aby dodaly všechno, co dodáno být může.
+          - Ukrajinští představitelé uvedli, že americké velitelství EUCOM spolu se zástupci obou stran spustilo mechanismus monitorování příměří. Peskov na to odpověděl, že Kreml o ničem takovém nic neví. Kreml zároveň fakticky odmítl nepřetržité příměří od 24. prosince do 8. ledna, které navrhl Volodymyr Zelenskyj a podpořili premiéři a prezidenti Británie, Německa, Francie, Itálie a Polska i předsedové Evropské rady a Evropské komise.
+          - Provozovatel přenosové soustavy Ukrenergo dnes ráno uvedl, že nové výpadky způsobené útoky nehlásí, ale „situace s dodávkami elektřiny v Kyjevě a Kyjevské oblasti zůstává obtížná“. Ve většině regionů platí dnes celodenní plánované odstávky. V Kyjevě má být topení obnoveno za pět až sedm dní, zlepšení u elektřiny se čeká za tři až čtyři dny.
+          - Na ukrajinské straně Záporožské oblasti hlásí její šéf Ivan Fedorov 516 ruských útoků na 47 obcí za jediný den a čtyři zraněné. V Doněcké oblasti zemřeli ve čtvrtek dva lidé a šest jich bylo zraněno, v Chersonu si zásah bytového domu vyžádal dva zraněné. 
+          - Zelenskyj popřál Ukrajincům veselé Vánoce a ocenil, že si lidé i téměř pět let po ruské invazi drží tradice a rodinné vazby. Ve čtvrtek k příměří uvedl, že Ukrajina nezaznamenala ruské raketové údery, použití leteckých pum ani hromadné útoky dronů.
+          - Ruské příjmy z ropy a plynu klesly podle agentury Reuters o 6 procent na 7,94 bilionu rublů, tedy zhruba 96 miliard dolarů. Je to nejníže od roku 2020.
+          - Ukrajina získala 1,2 miliardy dolarů z půjček Světové banky se zárukou Velké Británie.
+          - Ukrajinská námořní pěchota zničila na Krymu ruskou stanici elektronického boje.
+          - Do Záporožské oblasti míří dalších 18 generátorů.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1042153734642414116)
+          - [Zastavený útok](https://pixelfed.cz/p/dnesnaukrajine/1042150263460225545)
+          - [Kyjev](https://pixelfed.cz/p/dnesnaukrajine/1042150291792527882)
+          - [Fašistka Weidelová poděkovala Rusům v Německu](https://pixelfed.cz/p/dnesnaukrajine/1042150354471780875)
+          - [Mínus ruská technika](https://pixelfed.cz/p/dnesnaukrajine/1042150498005688844)
+          - [Dvojitá demobilizace](https://pixelfed.cz/p/dnesnaukrajine/1042150525019066893)
+          - [Mínus ruský generál (léto)](https://pixelfed.cz/p/dnesnaukrajine/1042150940763615765)
+          - [Koleda v ruinách](https://pixelfed.cz/p/dnesnaukrajine/1042151040354898454)
       - title: "Čtvrtek" 
         year: "24. prosince 2026"
         sort: "2026-12-24"
