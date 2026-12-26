@@ -38,6 +38,44 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Sobota" 
+        year: "26. prosince 2026"
+        sort: "2026-12-26"
+        pictures:
+          - ["2026-12-26-1.jpg", "Do sbírky."]
+          - ["2026-12-26-2.jpg", "Nadílka."]
+          - ["2026-12-26-3.jpg", "Po ruském náletu."]
+          - ["2026-12-26-4.jpg", "Azov vystavil účet za ruský pokus o průlom."]
+        image: assets/img/timeline/2026-12-26.jpg
+        podcast: "2026-12-26.mp3"
+        desc: |
+          Vánoční příměří „drželo“ přesně 48 hodin a ani o minutu víc. Ve čtvrtek ve 22:01 začalo, v pátek ve 22:01 skončilo a ještě, než v Kyjevě dozněly koledy, kterými stovky lidí slavily v centru pauzu v každodenním ruském teroru, letěly na město opět balistické rakety. Formálně Rusko příměří neporušilo, jen si počkalo, až vyprší lhůta, a pak opět cynicky pálilo tam, kam pálí každou zimu už několik let v řadě: na elektrárny, na vodárny i na další civilní infrastrukturu. Rusové použili proti elektrárně v Kyjevě balistické rakety – mimo jiné ty ze Severní Koreje – a o teplo tak přišlo okolo tří tisíc kyjevských bytovek. Letectvo napočítalo od 23:00 do 08:30 jedenáct balistických raket typu Iskander-M, S-400 a severokorejské KN-23 odpálených z Voroněžské a Brjanské oblasti a také 73 útočných dronů Shahed, z toho 57 proudových, k tomu průzkumné Gerbery a klamné Parodije. Zasaženy byly i další elektrárny, rozvodna i jedna z čerpacích stanic, které zásobují Kyjev pitnou vodou. V Desňanském okrese poškodil zásah pětipatrový dům. Jeden ze zraněných zemřel v nemocnici a zraněných je celkem čtrnáct, sedm z nich těžce. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02pkv5etPGtnRyAeVzYYuhYxT7r71EQUfPTHtQLVRDEFifQiSq8tuoDNkHGtQNY9qgl):
+        detail: |
+          - Ruské ministerstvo obrany si noční útok pochvalovalo: tvrdí, že „přesnými zbraněmi zasáhlo kyjevskou teplárnu TEC-4 Darnycká“, protože prý „zásobuje ukrajinský vojensko-průmyslový komplex“. Zároveň prý na moři potopilo nákladní loď mířící do Oděsy s vojenským nákladem. Nad ruskými regiony mělo být přes noc sestřeleno 87 ukrajinských dronů. Nic z toho není nezávisle potvrzeno a sluší se připomenout, že kyjevská teplárna zásobuje především obyčejné byty. Armáda a vojenská infrastruktura mají často vlastní zdroje energie právě pro tyto případy. 
+          - Ve Vinnycji začaly dopady v 06:07 a zasáhly několik civilních podniků, obytné domy i auta. Starosta Serhij Morhunov napočítal nejméně poškozených 71 bytů ve dvanácti bytových domech a ve čtyřech rodinných domech, k tomu rozbitá okna, dveře, balkony, střechy a přes patnáct aut. Podle šéfky oblastní vojenské správy Natalije Zabolotné utrpěla poškození také stanice záchranky, knihovna, obchod a školka. Zranění jsou nejméně dva, oba starší lidé byli s akutní stresovou reakcí ošetřeni na místě.
+          - Nejhlouběji v ruském týlu se v noci ozývaly výbuchy v Permském kraji, víc než 1 500 kilometrů od ukrajinských hranic. Gubernátor Dmitrij Machonin tvrdí, že protivzdušná obrana sestřelila 48 dronů, připustil "nepatrná poškození" několika soukromých domů a žádné zraněné. Permské letiště během náletu přerušilo provoz. Podle Meduzy mohl být cílem permský závod na střelný prach, od jehož směru místní slyšeli hlasité výbuchy.
+          - Generální štáb ukrajinské armády spočítal, že Rusko za 48 hodin vánočního příměří porušilo klid zbraní 7 383krát. Moskva paralelně tvrdila, že porušení má na kontě Ukrajina, konkrétně 3 210 za jeden den, a že ruské síly příměří "přísně dodržují". Nezávislé ověření neexistuje ani u jednoho z těch čísel, ale alespoň se obě strany shodly na tom, že žádné dálkové údery se minulé dva dny nekonaly.
+          - Zelenskyj večer uvedl, že Rusko podle rozvědky (GUR) hromadí rakety na nový masivní úder v posledních dnech roku. Tedy přesně do mezery mezi vánočním příměřím a tím novoročním, které má začít 30. prosince ve 22:01 a trvat do 1. ledna. Po partnerech chce posílení protivzdušné obrany s tím, že svět má všechny páky, jak masové údery před další pauzou zastavit.
+          - V 08:50 zasáhla ruská letecká bomba centrum Slavjansku v Doněcké oblasti. Část vícepatrového obytného domu se zřítila, další dopad přišel do zástavby rodinných domů. Jeden člověk zahynul a ze sutin vyprostili živou ženu, kterou odvezli do nemocnice. Pod troskami ale mohli zůstat další lidé. 
+          - Ředitel třetího evropského departmentu ruského ministerstva zahraničí Oleg Ťapkin pohrozil, že Rusko přijme "všechna nezbytná opatření", pokud Berlín předá Kyjevu zpravodajské údaje o cílech v Rusku. Vztahy s Německem označil za nejhorší v historii. Kdo za to asi může…? 
+          - Podle ministerstva energetiky jsou kromě Kyjeva bez elektřiny i odběratelé ve Volyňské, Žytomyrské a Záporožské oblasti, opakované útoky navíc prodlužují opravy, protože opraváři se často k poškozeným uzlům nedostanou dřív, než přiletí další vlna.
+          - Deník Moscow Times píše, že šéfové velkých ruských firem po setkání s Putinem nepočítají s brzkým koncem války. Stěžovali si na pomalý růst, drahé úvěry, hrozbu vyšetřování a nové daně. Putin jim žádný harmonogram ukončení války nepředstavil.
+          - Okupační správa na Krymu "znárodnila" tři vinařství, k tomu vinice a nedostavěný výrobní závod. Konfiskace ukrajinského majetku na poloostrově nikdy neskončila, jen se rozšířila na další odvětví.
+          - Na frontě podle zpráv nepřibyla žádná obec, kterou by Rusové obsadili. Ale ne proto, že by se nesnažili. Nejvíc útoků odrazili Ukrajinci na lymanském směru, dále na pokrovském a huljajpolském.
+          - Ruský úder na obytný dům v Záporožské oblasti zabil jednoho člověka a pět dalších zranil. V Oděské oblasti začal po útocích na civilní infrastrukturu hořet soukromý dům.
+          - Polské stíhačky musely startovat naproti ruskému průzkumnému letounu nad Baltem letícímu s vypnutou identifikací. 
+          - Ukrajinci hlásí, že problémy s připojením už se netýkají jen civilních Starlinků, ale i vojenských terminálů Starshield. 
+          - Do Polska vletěl během náletu ruský proudový dron. Polská PVO ho sestřelila nedaleko hranic. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1042542863649531591)
+          - [Azov ukázal, jak rozebral ruský vánoční útok](https://pixelfed.cz/p/dnesnaukrajine/1042538313485403825)
+          - [Ruská legie proti krajanům](https://x.com/TheDeadDistrict/status/2136895193177624932)
+          - [Kyjev](https://pixelfed.cz/p/dnesnaukrajine/1042542166975600321)
+          - [Ruská pěchota okem dronu](https://pixelfed.cz/p/dnesnaukrajine/1042542214112081602)
+          - [Ruské video z útoku na Malou Tokmačku](https://pixelfed.cz/p/dnesnaukrajine/1042542271772260035)
+          - [Nedojeli](https://pixelfed.cz/p/dnesnaukrajine/1042542325462451908)
+          - [Nadílka](https://pixelfed.cz/p/dnesnaukrajine/1042542390705931973)
+          - [Nedojeli](https://pixelfed.cz/p/dnesnaukrajine/1042542443034941126)
       - title: "Pátek" 
         year: "25. prosince 2026"
         sort: "2026-12-25"
