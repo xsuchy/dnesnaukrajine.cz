@@ -38,6 +38,40 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Neděle" 
+        year: "27. prosince 2026"
+        sort: "2026-12-27"
+        pictures:
+          - ["2026-12-27-1.jpg", "Družkivka."]
+          - ["2026-12-27-2.jpg", "Nadílka."]
+          - ["2026-12-27-3.jpg", "Vyměněný agent."]
+          - ["2026-12-27-4.jpg", "Betlém ve Lvově."]
+        image: assets/img/timeline/2026-12-27.jpg
+        podcast: "2026-12-27.mp3"
+        desc: |
+          Ukrajina poprvé za téměř pět let války zasáhla cíl na ruském území výhradně raketami domácí výroby. Terčem byl v noci závod Elektrodetal v Karačevu v Brjanské oblasti, zhruba 115 kilometrů od hranice, který podle ukrajinské rozvědky vyrábí přes 22 tisíc typů konektorů a kabelových svazků pro rakety Iskander-K a Kinžal, obrněnou techniku a drony a dodává asi patnácti stovkám obranných podniků. Sankce už na něj v minulosti uvalily USA, EU, Kanada, Švýcarsko i Ukrajina, teď ale konečně přišly i ty skutečně účinné „sankce“. Podle Zelenského na cíl letěly balistické střely FP-7 a Sapsan a řízené střely FP-5 Flamingo a Neptun. "Byl to náš úkol pro rok 2026, uvést ukrajinské balistické rakety do operačního nasazení, a splnili jsme ho," napsal Zelenskyj na síti X. FP-7 od firmy Fire Point má mít podle výrobce dolet až 250 kilometrů, hlavici 200 kilogramů a přesnost kolem čtrnácti metrů. Spoluzakladatel firmy Denys Štilerman zveřejnil záběry startu a připsal k nim: "další přijdou!". A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02sJ2Fj7eoFCVHoes9kFCQ9GpLdRnvu4jYABgg5kmgLqeD5v9AwvaxbYWRJGc8MHFQl): 
+        detail: |
+          - Dron, který v sobotu večer spadl u vesnice Miętkie-Kolonia třináct kilometrů jižně od Hrubieszówa, byl podle polského ministra obrany Władysława Kosiniaka-Kamysze pravděpodobně ruský a z kurzu ho vychýlily ukrajinské rušičky. V polském vzdušném prostoru byl asi dvě a půl minuty a urazil zhruba dvacet kilometrů. Polská protivzdušná obrana ho sledovala po celou dobu. Šéf polského Úřadu národní bezpečnosti Bartosz Grodecki uvedl, že nejsou zranění ani požár a že prezident Karol Nawrocki je průběžně informován. Moldavské ministerstvo obrany téhož dne ohlásilo tři narušení vzdušného prostoru drony a policie pád stroje připomínajícího Geran u vesnice Mihaileni. Německo dnes po finském potvrzení, že objekt sestřelený 23. prosince byla "velmi pravděpodobně" ruská střela Ch-101, vyzvalo k posílení východního křídla NATO.
+          - Ukrajinské letectvo napočítalo v noci 229 ruských dronů, z toho 144 proudových a 85 pomalejších strojů typu Šáhid, Gerbera a Parodija, a do osmé hodiny ranní jich sestřelilo nebo rušičkami zneškodnilo 192. Zásahy hlásí čtyřiadvacet míst. Mrtvých je deset: čtyři v Doněcké oblasti, čtyři v Charkovské, po jednom v Záporožské a Ivanofrankivské, zraněných šestatřicet. Poškozena je energetika v Záporožské, Rivenské, Mykolajivské, Chmelnické, Dněpropetrovské, Čerkaské, Vinnycké a Volyňské oblasti. V Záporoží zůstalo přes 50 tisíc odběratelů bez proudu. V Oděské oblasti dron částečně zničil sklad Červeného kříže – gubernátor Oleh Kiper to nepřímo potvrdil, když mluvil o rozsáhlých požárech včetně požáru ve skladu potravin.
+          - Generální štáb a Centrum pro boj s dezinformacemi dnes vyvracely hlášení, které podle ruských zdrojů přednesl Valerij Gerasimov Putinovi na velitelském stanovišti, totiž že ruské síly "osvobodily" Myrnohrad a Hulajpole. Podle štábu je situace u obou měst těžká, obranná operace ale pokračuje a tvrzení o dobytí jsou dezinformace. K dalším ruským prohlášením dodává, že v Kupjansku Ukrajina kontroluje přes devadesát procent města a zbývající ruské jednotky jsou tam lapené, že tvrzení o kontrole poloviny Kostjantynivky je lež a že o Pokrovsk se Rusové marně pokoušejí sedmnáctý měsíc. Smysl hlášení je podle štábu jediný: ovlivnit mírová jednání.
+          - Zelenskyj poslal vzkaz i partnerům. Za absolutní prioritu označil dodávky střel PAC-3 a PAC-2 pro systémy Patriot a postěžoval si, že zatímco Rusko balistické rakety od svých partnerů shání bez potíží (sobotní úder na Kyjev provedla zbraň ze Severní Koreje), Ukrajina na dodávky marně čeká. Spojeným státům vytkl, že v sankcích nezašel dost daleko ani dost rychle a některé stávající dokonce uvolňuje. Americké vyjednavače vyzval, aby každý takový cynický ruský útok brali jako úder i proti sobě. 
+          - V Kremenčuku v Poltavské oblasti zasáhl ráno ruský dron pětipatrový obytný dům, vážně poškodil dvě horní patra a zapálil je. O něco později druhý úder srovnal se zemí soukromý dům a poškodil sousední. Gubernátor Vitalij Djakivnyč hlásí jednu mrtvou ženu a šestadvacet zraněných, z toho jednu ženu v těžkém a dva muže ve středně těžkém stavu.
+          - Ruské velení podle Institutu pro studium války odvolalo velitele dvou armád operujících u Lymanu a Kupjansku, kde Rusko kvůli ukrajinským protiútokům utrpělo výrazné porážky. Mezi odvolanými je velitel 25. armádního sboru Šeluchin. Sbor přitom ještě 26. prosince hlásil, že Lyman kontroluje.
+          - Stálá rada OBSE se jednomyslně shodla na předsednictví pro roky 2027 až 2030: Norsko, Ázerbájdžán, Rakousko a Arménie. Dohoda ukončila patovou situaci, která mohla oslabit roli organizace při monitorování případného příměří na Ukrajině.
+          - Putin jmenoval úřadujícím gubernátorem Murmanské oblasti šestatřicetiletého Semjona Maškaucana, který dosud vedl ruskou okupační správu v Chersonské oblasti. Nahradil tak gubernátora zatčeného minulý měsíc kvůli korupci.
+          - Ruské ministerstvo obrany tvrdí, že v noci zasáhlo závod na výkonové transformátory v Záporožské oblasti a dvě rozvodny v Ternopilské a Rivenské oblasti. 
+          - Brazílie předala Rusku agenta GRU Sergeje Čerkasova výměnou za vězněnou fotbalistku Leticia Villar Paes a pět dalších brazilských občanů. 
+          - Rusko částečně obnovilo provoz pro auta na Krymském mostě. Provoz je provizorně sveden na jednu z vlakových kolejí. 
+          - Firma Firepoint tvrdí, že v přístavu v Novorossijsku zasáhla ruskou fregatu. 
+          - Do Ruska vletělo slovenské vládní letadlo. Na palubě byl nejspíš Fico. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1042898861994680830)
+          - [Krymský most](https://pixelfed.cz/p/dnesnaukrajine/1042897678497948143)
+          - [Americký idiot popisuje svůj boj v ruských řadách](https://pixelfed.cz/p/dnesnaukrajine/1042897823200268787)
+          - [Opičí dráha](https://pixelfed.cz/p/dnesnaukrajine/1042897929268429303)
+          - [Ruský vrtulník okem dronu](https://pixelfed.cz/p/dnesnaukrajine/1042897947579290104)
+          - [Adoptovaná liška](https://pixelfed.cz/p/dnesnaukrajine/1042897965934830073)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1042898071292092922)
       - title: "Sobota" 
         year: "26. prosince 2026"
         sort: "2026-12-26"
