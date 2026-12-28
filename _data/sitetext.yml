@@ -38,6 +38,42 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pondělí" 
+        year: "28. prosince 2026"
+        sort: "2026-12-28"
+        pictures:
+          - ["2026-12-28-1.jpg", "Lvov."]
+          - ["2026-12-28-2.jpg", "Ukrajinský dron čeká na přepad."]
+          - ["2026-12-28-3.jpg", "Ruský Iskander mínus."]
+          - ["2026-12-28-4.jpg", "Atrapa Krymského mostu, kterou Ukrajinci používali k nácviku úderů."]
+        image: assets/img/timeline/2026-12-28.jpg
+        podcast: "2026-12-28.mp3"
+        source: https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0u39o7F5NByq7svy1jWmNCDGnw6WGbgKrPS5XbPiuyccBHgyX8G9ErXjAMGUyCmrwl
+        desc: |
+          V noci na dnešek zasáhly ukrajinské rakety Smolenský letecký závod, asi 285 kilometrů od ukrajinských hranic. Monitorovací kanál Exilenova+ hlásil zásah raketou, pak rozsáhlý požár a sanitky mířící k areálu. Ruský kanál Astra podle záběrů na sítích požár lokalizoval přímo do závodu. Podle ukrajinské vojenské rozvědky HUR podnik vyrábí řízené střely Ch-59, je hlavním dodavatelem pro ruské ministerstvo obrany a vyrábí i křídla pro střely Ch-101. Ruské ministerstvo obrany sice ohlásilo 198 sestřelených dronů nad několika regiony, Smolenskou oblast ale mezi nimi neuvedlo – a teď víme proč. Čím přesně byl závod zasažen, zůstává nepotvrzené – Dnipro Osint psal nejprve o balistice, CyberBoroshno o řízených střelách, Supernova+ připisuje úder ukrajinskému Neptunu. Generální štáb se do 11:10 kyjevského času nevyjádřil. Smolensk je každopádně první prosincový cíl, který vyrábí hotové zbraně, a ne jen součástky, výbušniny nebo palivo: před ním Kyjev ohlásil sedm zasažených závodů dodavatelského řetězce, naposledy Elektrodetal v Karačevu v Brjanské oblasti.
+        detail: |
+          - Ruské útoky si za uplynulý den vyžádaly nejméně deset mrtvých a 66 zraněných. Nejvíc zasažených má Poltavská oblast, 29 zraněných včetně dítěte a osmi hospitalizovaných. V Záporožské oblasti zemřeli čtyři lidé, v Mykolajivě zahynuly dvě ženy ve věku 18 a 74 let po zásahu tramvaje, v Kyjevě je jeden mrtvý a šest zraněných včetně třináctiletého chlapce, ve Slovjansku jeden mrtvý a deset zraněných, v Žytomyrské oblasti zemřel pětapadesátiletý muž při útoku na dopravní infrastrukturu, v Kovelu na Volyni je jeden mrtvý. Ukrajinské letectvo hlásí 197 útočných dronů, sestřeleno nebo potlačeno jich bylo 165. Zásahy byly zaznamenány na patnácti místech, trosky dopadly na dalších čtrnácti. Bez proudu zůstali odběratelé v sedmi oblastech, v Kyjevě a okolí platí nouzové odstávky kvůli poškozenému zařízení a poklesu napětí ve vysokonapěťové síti. 
+          - Ministr zahraničí Sergej Lavrov dnes v rozhovoru pro TASS vyloučil trvalé příměří. „K tomu nesvolíme,“ řekl o návrzích, které podle něj Zelenskyj a jeho západní „opatrovníci vyžebrávají“, a dodal, že „dokud nebudou dosaženy mírové dohody, práce armády na zemi bude pokračovat bez ohledu na probíhající jednání“. Pokud prý Kyjev nepřijme vojenské, územní a politické „reality“, Rusko svých cílů dosáhne „mimo jednací stůl“. Další dvoudenní pauza má přitom začít už 30. prosince ve 23:01 kyjevského času a ukrajinská rozvědka varuje, že Rusové si na její předvečer schovali přes sedmdesát raket a stovky dronů a že mířit mají na energetiku, vodovody a dopravní infrastrukturu.
+          - Švýcarská vláda schválila záruku do výše 50 milionů franků, tedy zhruba 58 milionů dolarů, na nákup plynu pro ukrajinský Naftogaz. Spravuje ji Swiss Export Risk Insurance, čerpat se dá opakovaně až do roku 2028 a pokryje dvě topné sezóny. První dodávku dohodl Naftogaz se švýcarskou firmou Axpo Solutions. Pověřený šéf Naftogazu Serhij Fedorenko k tomu řekl, že firma hodlá „obnovovat zařízení rychleji, než je Rusko stíhá ničit“, což je přehnaně ambiciózní plán vzhledem k tomu, že Cherson je dnes bez proudu a jeho hlavní teplárnu Rusové letos pravděpodobně nadobro zničili.
+          - Smolenskem to v noci nekončilo. Na Soči mířily drony a podle Exilenova+ pravděpodobně zasáhly postavení protivzdušné obrany S-300 nebo S-400. V Nevinnomyssku ve Stavropolském kraji byla opět cílem chemička Azot. Z Krymu přišly přes kanál Krymskij Veter neověřené zprávy o výbuších v Džankojském okrese a o dvou ranních detonacích u přístavu v Jevpatoriji.
+          - Na frontě zůstává nejaktivnějším úsekem Pokrovsk, kde se ruské jednotky pokoušely prorazit u Myrnohradu, Rodynského, Vilného a dalších obcí. Tlak pokračuje také u Kosťantynivky, Lymanu, Huljajpole, Oleksandrivky a Orichivu. Na Chersonském směru Rusové obnovili útoky u Antonivského mostu.
+          - Trump dnes ráno napadl Kubu. Analytici přitom už dříve spekulovali, že je možné, že Trump s Putinem vymění útok na Kubu za ruskou invazi do Pobaltí. Na otázku novinářů, zda může Trump říct, kdo dodává Kubě zbraně, odpověděl: „To není vaše starost.“ 
+          - Další výměna zajatců – 30. prosince – se má domů vrátit okolo 700 ukrajinských vojáků. 
+          - Fico jednal s Putinem v Kremlu. Slovenská vláda údajně o jeho cestě předem nevěděla. 
+          - Rusko odsoudilo Trumpovu „nevyprovokovanou agresi“. Lol.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1043281473895743270)
+          - [Mínus ruská PVO](https://pixelfed.cz/p/dnesnaukrajine/1043279159596613368)
+          - [Rusové zabili civilisty, když se chtěli evakuovat](https://pixelfed.cz/p/dnesnaukrajine/1043279192332615419)
+          - [Malá Tokmačka](https://pixelfed.cz/p/dnesnaukrajine/1043279257915559676)
+          - [Putinovo vysvětlení rakety ve Finsku](https://pixelfed.cz/p/dnesnaukrajine/1043279332780039933)
+          - [Idiot Trump](https://pixelfed.cz/p/dnesnaukrajine/1043279365881265918)
+          - [Fico v Moskvě](https://pixelfed.cz/p/dnesnaukrajine/1043279396340211455)
+          - [Mínus ježek](https://pixelfed.cz/p/dnesnaukrajine/1043279426866810624)
+          - [Jevpatorie](https://pixelfed.cz/p/dnesnaukrajine/1043279450436550401)
+          - [Mínus ruská logistika](https://pixelfed.cz/p/dnesnaukrajine/1043279774030196490)
+          - [Smolensk](https://pixelfed.cz/p/dnesnaukrajine/1043279803550052107)
+          - [Trefa!](https://pixelfed.cz/p/dnesnaukrajine/1043279822385073932)
       - title: "Neděle" 
         year: "27. prosince 2026"
         sort: "2026-12-27"

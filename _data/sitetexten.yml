@@ -23,6 +23,114 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Monday
+    year: December 28, 2026
+    sort: '2026-12-28'
+    pictures:
+    - - 2026-12-28-1.jpg
+      - Lviv.
+    - - 2026-12-28-2.jpg
+      - A Ukrainian drone is waiting to launch an ambush.
+    - - 2026-12-28-3.jpg
+      - Russian Iskander-M.
+    - - 2026-12-28-4.jpg
+      - A mock-up of the Crimean Bridge that the Ukrainians used to practice attacks.
+    image: assets/img/timeline/2026-12-28.jpg
+    podcast: 2026-12-28.mp3
+    source: https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0u39o7F5NByq7svy1jWmNCDGnw6WGbgKrPS5XbPiuyccBHgyX8G9ErXjAMGUyCmrwl
+    desc: 'Overnight, Ukrainian missiles struck the Smolensk Aircraft Plant, located
+      about 285 kilometers from the Ukrainian border. The Exilenova+ monitoring channel
+      reported a missile strike, followed by a large fire and ambulances heading toward
+      the site. Based on footage circulating online, the Russian channel Astra pinpointed
+      the fire as originating directly within the plant. According to Ukrainian military
+      intelligence (HUR), the plant manufactures Kh-59 guided missiles, is the main
+      supplier to the Russian Ministry of Defense, and also produces wings for Kh-101
+      missiles. Although the Russian Ministry of Defense reported that 198 drones
+      had been shot down over several regions, it did not include the Smolensk region
+      among them—and now we know why. Exactly what struck the plant remains unconfirmed—Dnipro
+      Osint initially reported it was a ballistic missile, CyberBoroshno cited guided
+      missiles, and Supernova+ attributes the strike to Ukraine’s Neptune system.
+      The General Staff had not commented as of 11:10 a.m. Kyiv time. In any case,
+      Smolensk is the first target in December that produces finished weapons, rather
+      than just components, explosives, or fuel: prior to this, Kyiv reported seven
+      struck supply chain facilities, most recently Elektrodetal in Karachev in the
+      Bryansk region.
+
+      '
+    detail: "- Russian attacks over the past day have left at least ten people dead\
+      \ and 66 injured. The Poltava region has been hit hardest, with 29 injured—including\
+      \ a child—and eight hospitalized. Four people died in the Zaporizhzhia region;\
+      \ in Mykolaiv, two women, aged 18 and 74, were killed after being struck by\
+      \ a tram; in Kyiv, one person was killed and six were injured, including a 13-year-old\
+      \ boy; in Sloviansk, one person was killed and ten were injured; in the Zhytomyr\
+      \ region, a 55-year-old man died in an attack on transportation infrastructure;\
+      \ and in Kovel, Volyn, one person was killed. The Ukrainian Air Force reports\
+      \ 197 attack drones; 165 were shot down or neutralized. Strikes were recorded\
+      \ at fifteen locations, and debris fell at fourteen others. Customers in seven\
+      \ regions were left without power; emergency outages are in effect in Kyiv and\
+      \ the surrounding area due to damaged equipment and a voltage drop in the high-voltage\
+      \ grid. \n- Foreign Minister Sergey Lavrov ruled out a permanent ceasefire in\
+      \ an interview with TASS today. “We will not agree to that,” he said of the\
+      \ proposals that, according to him, Zelenskyy and his Western “guardians” are\
+      \ “begging for,” adding that “until peace agreements are reached, the army’s\
+      \ operations on the ground will continue regardless of the ongoing negotiations.”\
+      \ He said that if Kyiv does not accept the military, territorial, and political\
+      \ “realities,” Russia will achieve its goals “outside the negotiating table.”\
+      \ Another two-day ceasefire is set to begin on December 30 at 11:01 p.m. Kyiv\
+      \ time, and Ukrainian intelligence warns that the Russians have stockpiled over\
+      \ seventy missiles and hundreds of drones on the eve of the ceasefire and that\
+      \ they are targeting energy facilities, water supply systems, and transportation\
+      \ infrastructure.\n- The Swiss government has approved a guarantee of up to\
+      \ 50 million francs—roughly 58 million dollars—for the purchase of gas for Ukraine’s\
+      \ Naftogaz. The guarantee is administered by Swiss Export Risk Insurance, can\
+      \ be drawn upon repeatedly through 2028, and will cover two heating seasons.\
+      \ Naftogaz has agreed on the first delivery with the Swiss company Axpo Solutions.\
+      \ Serhiy Fedorenko, acting head of Naftogaz, said the company intends to “restore\
+      \ facilities faster than Russia can destroy them,” which is an overly ambitious\
+      \ plan given that Kherson is currently without power and the Russians have likely\
+      \ destroyed its main heating plant for good this year.\n- The attacks didn’t\
+      \ end with Smolensk that night. Drones were heading toward Sochi and, according\
+      \ to Exilenov+, likely struck S-300 or S-400 air defense positions. In Nevinnomyssk,\
+      \ in the Stavropol Krai, the Azot chemical plant was once again targeted. Unverified\
+      \ reports came from Crimea via the Krymskij Veter channel about explosions in\
+      \ the Dzhankoy District and two morning detonations near the port in Yevpatoria.\n\
+      - Pokrovsk remains the most active sector on the front, where Russian forces\
+      \ have attempted to break through near Myrnohrad, Rodynske, Vilne, and other\
+      \ villages. Pressure also continues near Kostyantynivka, Lyman, Huliaipole,\
+      \ Oleksandrivka, and Orikhiv. On the Kherson front, Russian forces have resumed\
+      \ attacks near the Antonivka Bridge.\n- Trump attacked Cuba this morning. Analysts\
+      \ had previously speculated that Trump might strike a deal with Putin to exchange\
+      \ an attack on Cuba for a Russian invasion of the Baltic states. When asked\
+      \ by reporters if he could say who was supplying Cuba with weapons, Trump replied,\
+      \ “That’s none of your business.” \n- Another prisoner exchange—on December\
+      \ 30—is expected to bring home about 700 Ukrainian soldiers. \n- Fico met with\
+      \ Putin at the Kremlin. The Slovak government reportedly had no prior knowledge\
+      \ of his trip. \n- Russia condemned Trump's \"unprovoked aggression.\" Lol.\n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1043281473895743270)
+
+      - [Minus Russian air defense](https://pixelfed.cz/p/dnesnaukrajine/1043279159596613368)
+
+      - [The Russians killed civilians as they were trying to evacuate](https://pixelfed.cz/p/dnesnaukrajine/1043279192332615419)
+
+      - [Little Tokmačka](https://pixelfed.cz/p/dnesnaukrajine/1043279257915559676)
+
+      - [Putin''s Explanation of the Missile in Finland](https://pixelfed.cz/p/dnesnaukrajine/1043279332780039933)
+
+      - [Trump the Idiot](https://pixelfed.cz/p/dnesnaukrajine/1043279365881265918)
+
+      - [Fico in Moscow](https://pixelfed.cz/p/dnesnaukrajine/1043279396340211455)
+
+      - [Minus the Hedgehog](https://pixelfed.cz/p/dnesnaukrajine/1043279426866810624)
+
+      - [Yevpatoria](https://pixelfed.cz/p/dnesnaukrajine/1043279450436550401)
+
+      - [The downside of Russian logistics](https://pixelfed.cz/p/dnesnaukrajine/1043279774030196490)
+
+      - [Smolensk](https://pixelfed.cz/p/dnesnaukrajine/1043279803550052107)
+
+      - [Bull''s-eye!](https://pixelfed.cz/p/dnesnaukrajine/1043279822385073932)
+
+      '
   - title: Sunday
     year: December 27, 2026
     sort: '2026-12-27'
