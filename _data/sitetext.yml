@@ -38,6 +38,38 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Středa" 
+        year: "30. prosince 2026"
+        sort: "2026-12-30"
+        pictures:
+          - ["2026-12-30-1.jpg", "Rusové zasáhli kostel v Chersonu dělostřeleckou palbou."]
+          - ["2026-12-30-2.jpg", "Rusové loví nákladní vozidla drony."]
+          - ["2026-12-30-3.jpg", "Latinskoamerická legie osvobodila několik obcí v Charkovské oblasti."]
+          - ["2026-12-30-4.jpg", "Ukrajinská F-16 se speciálním zářezem."]
+        image: assets/img/timeline/2026-12-30.jpg
+        podcast: "2026-12-30.mp3"
+        desc: |
+          Proběhla třetí a poslední etapa velké výměny zajatců dohodnuté v Abú Zabí. Zelenský v 16:15 na Telegramu oznámil, že domů se vrátilo 350 Ukrajinců, celkem má jít o 700 lidí z každé strany rozdělených do dvou dnů – dnešku a zítřku. Mezi navrátilci jsou příslušníci pozemních sil, výsadkových útočných vojsk, teritoriální obrany, námořnictva, Státní pohraniční služby i Národní gardy, kteří v minulosti bránili Doněckou, Charkovskou, Záporožskou, Sumskou, Dněpropetrovskou, Luhanskou a Chersonskou oblast. Dvě letadla se zajatci přistála v běloruském Homelu, k přechodu Nová Huta pak mířilo sedm autobusů s doprovodem sanitek a policie. Zelenskyj poděkoval za zprostředkování americkým partnerům. Trump si zásluhy okamžitě připsal na Truth Social a výměnu označil za největší za celou válku, přičemž poděkoval Lukašenkovi za hostitelství a Putinovi a Zelenskému za jejich závazek. Úplně poslední výměna má proběhnout kolem 7. ledna a celkem má jít o 2 200 lidí na každé straně. Ruská strana výměnu zatím oficiálně nepotvrdila. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0VPUVPSXMPQjtE5D9bJtaATeC9CJJchsyzh1ToDsfmCVLpWHCTjLGVRL3hNsjBFJZl):
+        detail: |
+          - Rusko vyslalo na Ukrajinu 55 raket a 350 dronů, z toho 15 balistických, protilodních a aerobalistických raket typu Iskander-M, KN-23, S-400, Kinžal a Cirkon či Oniks, 40 řízených střel Kh-101, Iskander-K a Kh-69 a 350 Šahedů, mezi nimi 280 proudových. Ne na kasárna, ne na sklady munice, ale už klasicky na rozvodny, teplárny a vodárny. Energetická soustava dostala vůbec nejtvrdší ránu za poslední týdny. Kolem 2:55 nastala rozsáhlá porucha jednotné sítě a nouzové odstávky zasáhly Kyjev, Sumskou, Poltavskou, Charkovskou, Dněpropetrovskou, Kirovohradskou, Oděskou, Mykolajivskou a Záporožskou oblast. Ukrenergo označilo situaci za velmi dynamickou a jaderné elektrárny musely snížit výkon. V Charkovské oblasti se dodávky přerušily úplně a zastavila se městská elektrická doprava, v Záporožské oblasti zůstalo bez proudu 390 700 odběratelů, Oděsa byla bez elektřiny, tepla a vody. Odpoledne byla podle Zelenského v Oděse elektřina plně obnovena, ale přes 420 000 domácností zůstávalo bez proudu a v Dnipru, Doněcké oblasti a Kyjevě byly potíže s vodou. Policie dočasně uzavřela most u Kanivu a silnice H-02 a H-16. Kreml si zkrátka dal záležet, aby bylo jasné, že příměří nebere jako závazek, ale jako puntík v kalendáři, který jde obejít tak, že se všechno „podstatné“ stihne den předem. 
+          - Ukrajinské ministerstvo obrany oznámilo zásah ruské letecké základny Chanska v Adygeji, zhruba 300 kilometrů od ukrajinské hranice, kde měly být poškozeny stíhací bombardéry Su-34. Generální štáb uvedl, že počet zasažené techniky a rozsah škod se ještě vyhodnocují. Cíl útoku shrnulo ministerstvo jednoduše: Zachytit leteckou pumu za letu je příliš obtížné, a tak je potřeba dostat se k pumám a jejich nosičům, dokud sedí na zemi. Jde podle ministerstva o šestý úder na toto letiště od října 2024. Údaje pocházejí výhradně z ukrajinské strany a nezávisle potvrzeny nejsou.
+          - Rusko podle ukrajinských údajů naverbovalo za devět měsíců téměř 700 Burundijců, zatímco za celý rok 2025 jich bylo asi třicet. Někteří byli už tradičně najati jako řidiči, ale skončili na frontě. Burundi, jehož sedm občanů drží Ukrajina jako válečné zajatce, požádalo Kyjev, aby zadržené rekruty ochránil a poslal domů. Ukrajinská vojenská rozvědka zveřejnila 24. prosince fotografii Françoise Havyarimany, jednoho z rekrutů zabitých na frontě.
+          - Od 1. ledna platí úplný zákaz dovozu ruského zkapalněného plynu do Evropské unie a flotila společnosti Novatek stojí v Arktidě prázdná už několik dní. Unie odebírala asi 80 procent letošní produkce tamního závodu. Sebastian Roetters z organizace Urgewald to komentoval tak, že Putinův vlajkový arktický plynový projekt je kvůli sankcím vážně ohrožen.
+          - Státní záchranná služba vyvedla na povrch 332 horníků, kteří po výpadku proudu uvízli v dolech na Kryvorižsku a v Kirovohradské oblasti v hloubkách 465 až 1 135 metrů. Záchranáři museli generátory napájet brzdové systémy těžní techniky, aby šlo klece vůbec rozjet. Nikdo z horníků nebyl podle dosavadních zpráv zraněn.
+          - V okupovaném Sevastopolu Rusové podle telegramového kanálu Krymskij veter stavějí kolem elektrických rozvoden ochranné bariéry proti dronům a střelám. Některé jsou údajně – poněkud ironicky – poskládané z kontejnerů na přepravu a odpalování raket. 
+          - Soud v Rivném poslal na patnáct let za mříže muže odsouzeného za vlastizradu v podmínkách válečného stavu. Podle SBU šlo o agenta ruské vojenské rozvědky, který měl navádět ruské údery na vojenské cíle včetně radarů a systémů protivzdušné obrany.
+          - Ukrajinské jednotky se dál drží ve Vovčansku v Charkovské oblasti, tedy ve městě, které ruské útoky prakticky celé srovnaly se zemí. Mluvčí Viktor Trehubov k tomu uvádí, že Rusku se město zřejmě nepodaří ovládnout ani v roce 2027.
+          - Na Ukrajinu dorazilo šest lokomotiv z Česka. Premiér Serhij Koreckyj poděkoval české vládě, firmám i Čechům za podporu.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1043996824442763412)
+          - [Video z produkce Azovu](https://pixelfed.cz/p/dnesnaukrajine/1043994766444472447)
+          - [„Ruská“ armáda](https://pixelfed.cz/p/dnesnaukrajine/1043994792824572032)
+          - [Ruské ztráty](https://pixelfed.cz/p/dnesnaukrajine/1043994833307289729)
+          - [Exploze v Kyjevě](https://pixelfed.cz/p/dnesnaukrajine/1043994866051553410)
+          - [Bývalé ruské pozice](https://pixelfed.cz/p/dnesnaukrajine/1043995836213610631)
+          - [Ruské pohádky](https://pixelfed.cz/p/dnesnaukrajine/1043995878222821512)
+          - [Ukrajinský nálet](https://pixelfed.cz/p/dnesnaukrajine/1043995895025805449)
+          - [Na lovu](https://pixelfed.cz/p/dnesnaukrajine/1043996220544788621)
       - title: "Úterý" 
         year: "29. prosince 2026"
         sort: "2026-12-29"
