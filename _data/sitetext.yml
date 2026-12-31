@@ -38,6 +38,36 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Čtvrtek" 
+        year: "31. prosince 2026"
+        sort: "2026-12-31"
+        pictures:
+          - ["2026-12-31-1.jpg", "Jsou doma."]
+          - ["2026-12-31-2.jpg", "Osm ruských policistů, kteří zahynuli ve Lgově."]
+          - ["2026-12-31-3.jpg", "Satelitní snímky = mínus ruské stíhačky."]
+          - ["2026-12-31-4.jpg", "Rusové přiznávají ukrajinské úspěchy na severovýchodě."]
+        image: assets/img/timeline/2026-12-31.jpg
+        podcast: "2026-12-31.mp3"
+        desc: |
+          Druhé ze tří svátečních příměří platí od středečních 22:01 našeho času. A i když Rusové tvrdí, že ho „bezvýhradně dodržují – na rozdíl od Ukrajiny“, z fronty přicházejí úplně jiné zprávy. Podle jednotek bránících jednotlivé úseky fronty útočí Rusko bez ustání vším, co má k dispozici – drony, dělostřelectvem, letectvem i pěchotou. A zdaleka nejsou cílem útoků jen pozice ukrajinské armády. Dnes odpoledne, tedy uprostřed deklarovaného klidu zbraní, dopadl kolem jedné hodiny na auto v charkovském Nemyšljanském rajonu ruský dron typu Molnija a zabil dítě. Otec a další dítě skončili zranění . O padesát minut později navíc poslali Rusové na stejné místo i druhý dron, tentokrát už se ale vše obešlo bez obětí. Jen v Charkovské oblasti úřady mezi půlnocí a třetí hodinou odpoledne vyhlásily jednadvacet leteckých poplachů. Vladimir Putin mezitím v novoročním projevu poděkoval Rusům za „celonárodní podporu“ účastníků speciální vojenské operace, nazval je hrdiny a „skutečnými syny a dcerami vlasti“ a ujistil je, že společně zvítězí. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid02uuHFXDoG5UVP6X7XZxn9urvXk2J1Dqt2eF3cLRKCWQnSoTzchMcrr8KbWagoyyvul):
+        detail: |
+          - Generální štáb ukrajinské armády zveřejnil bilanci dálkových úderů za rok 2026 a je to seznam, který si v Moskvě nejspíš za rámeček nedají: zasaženo mělo být 32 zařízení na zpracování ropy a plynu včetně všech pěti největších ruských rafinerií, což podle štábu znamená vyřazení více než 45 procent ruských rafinérských kapacit, dále přes 30 podniků zbrojního průmyslu, pět skladů munice, zkušební střelnice Kapustin Jar, nejméně 40 letadel a 11 vrtulníků na 21 letištích, mimo jiné A-50, Su-57, třináct Su-34 a čtyři MiG-31, a přes 110 úderů na tankery. Krymský most byl podle štábu zasažen třikrát, část silniční konstrukce se zřítila a železniční část má být nepoužitelná. Cíle ležely ve 43 ruských regionech, nejvzdálenější z nich byl podnik v Altajském kraji zhruba 3 550 kilometrů od hranic.
+          - Ukrajina a Rusko si dnes vyměnily po 350 válečných zajatcích – stejně jako ve středu. Za dva dny se tak domů vrátilo 1 400 lidí a jde o čtvrtou fázi výměn dohodnutých v Abú Zabí. Zprostředkovaly je Spojené státy a Spojené arabské emiráty a samotné předání proběhlo na běloruském přechodu Novaja Huta, kam ruská letadla zajatce dopravila ráno do Homelu. Podle Koordinačního štábu pro zacházení se zajatci padla většina Ukrajinců do zajetí na doněckém úseku fronty. Jde o příslušníky pozemních i vzdušných sil, výsadkářů, námořnictva, teritoriální obrany, Sil bezpilotních systémů, Národní gardy a pohraniční služby. Šéf frakce vládní strany Davyd Arachamija ohlásil na zhruba 7. ledna další výměnu po 500 lidech, Rusko ji ale zatím nepotvrdilo.
+          - Energetici po středečním úderu obnovují přenosovou soustavu, omezení dodávek ale zůstávají rozsáhlá: ve většině regionů platí hodinové odstávky a pro průmysl harmonogramy omezení výkonu. Nejsložitější je podle ministerstva energetiky situace v Kyjevské oblasti, část odběratelů v Doněcké a Charkovské oblasti zůstává bez proudu úplně. Ve frontových regionech opravy stále komplikuje ruské ostřelování, které ohrožuje opravárenské čety. 
+          - Vrchní velitel ukrajinských ozbrojených sil Mychajlo Drapatyj v novoročním vzkazu vojákům napsal, že Ukrajina letos získala zpět víc území než za předchozí tři roky dohromady, konkrétně přes 1 200 čtverečních kilometrů. Dodal, že „nepřítel si zimu vytipoval jako okno příležitosti“, a protože na bojišti neuspěl, bude útočit na města a infrastrukturu. Vzkaz zakončil větou „Nečekáme na vánoční dárky, my je vyrábíme.“
+          - Rusko tvrdí, že Ukrajina při útoku na Lgov v Kurské oblasti zabila desítky civilistů. Zároveň ale ruské ministerstvo zveřejnilo jména nejméně osmi policistů, kteří měli být ve Lgově zabiti. Evidentně tedy byla zasažena policejní stanice nebo jiné stanoviště ozbrojených složek. 
+          - Nové satelitní snímky potvrdily nedávnou, dosud nepotvrzenou informaci, kterou jako první naznačil šéf ukrajinského Firepointu – a sice, že Ukrajinci zasáhli a zničili několik ruských stíhacích letounů Su-34 při úderech na ruská vojenská letiště. 
+          - Německý kancléř Friedrich Merz v novoročním projevu řekl, že podpora Kyjeva není jen solidarita, ale i obrana samotného Německa. Berlín a Kyjev letos v říjnu podepsaly patnáct obranných dohod za více než 8,5 miliardy eur.
+          - Podle ISW se Putin ve středečním telefonátu s Trumpem znovu pokusil prodat svou verzi dění na bojišti. Ukrajinské jednotky nicméně podle institutu nedávno postoupily na severu Charkovské oblasti a ve směru na Slovjansk.
+          - Kremelský poradce Jurij Ušakov řekl, že další kolo jednání zprostředkovaných Spojenými státy se může konat nejdříve v lednu v Abú Zabí a že na něm pracují vyslanci Steve Witkoff a Jared Kushner.
+          - Ruský soud poslal na 24,5 let za mříže dva ruské důstojníky, které shledal vinnými z vydírání a vražd 59 podřízených vojáků. Zločinnou skupinu měl vést Oleg Bobrov, velitel 272. motostřeleckého pluku. 
+          - Rusko si našlo pozitivum v amerických úderech na Kubu. Podle Rady Ruské federace Trumpovy kroky pomohly ospravedlnit ruskou „speciální vojenskou operaci“ na Ukrajině. 
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1044287175687426545)
+          - [Ukrajinské nálety na ruská letiště](https://pixelfed.cz/p/dnesnaukrajine/1044286229091611094)
+          - [Nálet na základnu Achmatu](https://pixelfed.cz/p/dnesnaukrajine/1044286277927199194)
+          - [Neptun versus cíle v Rusku](https://pixelfed.cz/p/dnesnaukrajine/1044286381716189662)
+          - [Mínus sklad dronů](https://pixelfed.cz/p/dnesnaukrajine/1044286437791252959)
       - title: "Středa" 
         year: "30. prosince 2026"
         sort: "2026-12-30"
