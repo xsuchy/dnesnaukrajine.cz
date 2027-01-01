@@ -38,6 +38,35 @@ timeline:
     section: timeline
     start_align: "left"
     events:
+      - title: "Pátek" 
+        year: "1. ledna 2027"
+        sort: "2027-01-01"
+        pictures:
+          - ["2027-01-01-1.jpg", "Krymský most."]
+          - ["2027-01-01-2.jpg", "Vánoční nadílka se chystá."]
+          - ["2027-01-01-3.jpg", "Rusové se u Charkova ocitli v obklíčení."]
+          - ["2027-01-01-4.jpg", "Ukrajina obdržela humanitární pomoc od Turkmenistánu."]
+        image: assets/img/timeline/2027-01-01.jpg
+        podcast: "2027-01-01.mp3"
+        desc: |
+          Druhé ze tří svátečních příměří vyprší dnes večer ve 23:01 kyjevského času. Za dva dny si obě strany stihly vzájemně napočítat 9 733 porušení. Ukrajinský generální štáb jich Rusku přičítá 5 726, z toho 4 681 dronových úderů a 990 ostřelování, ruské ministerstvo obrany připisuje Ukrajině 4 007, nezávisle ověřené není ani jedno z těch čísel, nicméně zatímco Rusko se nijak neobtěžuje svá tvrzení dokázat, z ukrajinské strany jsou k dispozici fotografie a videa ostřelování a jejich následků. Šest civilistů je mrtvých, patnáct zraněných. Americké Evropské velitelství, které příměří monitoruje, k tomu na síti X napsalo, že nebyly hlášeny žádné dálkové údery, což je pravda, pokud si pod slovem „dálka“ představujeme stovky kilometrů. Na velká města desítky kilometrů daleko od fronty pršely drony, bomby a granáty i tentokrát prakticky bez ustání. Na Kyjev a Oděsu tak skutečně přestaly padat rakety, ale na linii dotyku se nezastavilo prakticky nic. A pokud je tohle „úspěch“ americké diplomacie, pak hlavně proto, že laťka leží velmi, velmi nízko. A také se stalo [tohle](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0L3gfbiCjG8wRTeAUo6oUMT1GdWC6gMSBKdR19yLPqjZWdAZPGkFNmkW33FeqwZJTl):
+        detail: |
+          - Zelenskyj v novoročním projevu mluvil o zradě a nespravedlnosti, aniž by jmenoval konkrétní zemi nebo člověka, a pak řekl, že Ukrajina byla během některých útoků „oslepena". Narážel tak nejspíš na omezení Starlinku a omezení sdílení zpravodajských informací. Trump sice tvrdí, že jeho administrativa sdílení zpravodajských informací nikdy nepřerušila, ale faktem je, že Ukrajinu loni opakovaně zasáhly balistické rakety bez jakéhokoliv včasného varování ze strany amerických „partnerů“. Z příjemnějších čísel: podle Zelenského se za rok 2026 vrátilo z ruského zajetí celkem 3 738 lidí. Loňský rok také označil za rok, kdy se zrodila vůbec první ukrajinská balistická raketa. Podle něj se už použila proti ruským cílům a od letoška se bude nasazovat pravidelně. Ukrajina je tak nově v klubu pouhých 13 zemí světa, které vyrábí vlastní balistické rakety. 
+          - Ukrajinský analytický projekt DeepState zveřejnil roční bilanci: ruské síly v roce 2026 obsadily 846,2 km² ukrajinského území, tedy 5,1krát méně než v roce 2025. Ještě výmluvnější je rozložení v čase. Ve druhé polovině roku 2025 Rusko zabralo 2 503 km², v první polovině roku 2026 už jen 770 km² a ve druhé polovině loňského roku 76 km². Meziroční tempo ruského postupu tak kleslo třiatřicetkrát. Doněcká oblast je nyní okupovaná ze 73,3 % a za celý loňský rok k tomu Rusko přidalo jen 1,67 procentních bodů. Při takovém tempu by na zbytek oblasti potřebovalo čas zhruba do roku 2042. Ukrajinské ministerstvo obrany proti tomu staví vlastní čísla: za rok 2026 obránci osvobodili přes 1 200 km² a 73 sídel, což je víc než za předchozí tři roky dohromady. Ředitel CIA John Ratcliffe nedávno označil situaci na bojišti za prakticky strategickou patovou situaci.
+          - Od dnešní půlnoci platí úplný zákaz dovozu ruského LNG do Evropské unie. Skončilo přechodné období pro dodávky podle starších dlouhodobých kontraktů, které zavedl devatenáctý sankční balíček, a Rusko tím přichází o svůj největší trh. Jen aby bylo jasno, jak svižně se Evropa „odstřihávala“: za prvních jedenáct měsíců roku 2026 dovezla EU 17 miliard kubíků ruského LNG, tedy o dvě miliardy víc než za celý rok 2021. Za plyn tak Unie loni Rusku zaplatila zhruba 10,3 miliardy eur, o tři miliardy víc než v roce 2025. Potrubní plyn z kontraktů uzavřených před 17. červnem 2025 navíc může téct dál, zákaz na něj dopadne až 30. září 2027. Podíl Ruska na dovozu plynu do EU přesto spadl ze 45 procent v roce 2021 na loňských 13 procent. Podle Reuters klesly ruské příjmy z ropy a plynu za rok 2026 na nejnižší úroveň od doby před invazí.
+          - Evropští lídři věnovali novoroční projevy z velké části Ukrajině. Německý kancléř Friedrich Merz řekl, že Berlín dělá všechno pro to, „aby tahle noční můra brzy skončila". Francouzský prezident Emmanuel Macron připomněl, že Ukrajinu nelze podporovat, aniž by se jí dodávala vojenská technika a financování, které potřebuje, aby Rusku odolala. Finský prezident Alexander Stubb byl nejstřízlivější: „Navzdory mírovému úsilí bohužel nevidím rychlý konec války." Promluvili také italský prezident Sergio Mattarella, italská premiérka Giorgia Meloniová, polský prezident Karol Nawrocki a dánský král Frederik X., podle kterého je modlitbou Ukrajinců k nám to, abychom na ně nezapomněli.
+          - Okupační správa na Krymu oznámila „znárodnění" majetku dalších 38 osob a firem, které obvinila z podpory ukrajinské armády. Rozhodnutí padlo 29. prosince a výtěžek z prodeje má jít na podporu ruských vojsk. Ukrajinské ministerstvo zahraničí to označilo za rabování a za pseudoprávní nástroj politické represe a ekonomického nátlaku, vyzvalo zahraniční firmy, aby se zabaveného majetku nedotýkaly, a žádá partnery o další sankce.
+          - Zelenskyj krátce po půlnoci formálně odvolal Valerije Zalužného z funkce velvyslance ve Spojeném království a stálého představitele při Mezinárodní námořní organizaci. Bývalý vrchní velitel podal rezignaci 18. prosince poté, co Zelenskyj oznámil přeskupení diplomatického sboru.
+          - Putin v novoročním projevu o příměří, o jednáních ani o míru neřekl ani slovo. Naopak vyzdvihl vojáky bojující na frontě a jejich oběti. Ukrajinské Centrum pro boj s dezinformacemi si projev vyložilo tak, že Kreml připravuje veřejnost na dlouhou válku.
+          - Třetí a zatím poslední dohodnuté příměří má platit od 23:01 pátého ledna do 23:01 sedmého ledna, tedy přes pravoslavné Vánoce. 
+          - Kyjevští pyrotechnici za uplynulý rok zneškodnili přes 5 300 výbušných předmětů.
+        videa: |
+          - [Aktualizované ztráty RuAF](https://pixelfed.cz/p/dnesnaukrajine/1044690025445048402)
+          - [Stav Krymského mostu](https://pixelfed.cz/p/dnesnaukrajine/1044688155289800756)
+          - [Rusové zabili dronem dalšího civilistu se psem](https://pixelfed.cz/p/dnesnaukrajine/1044688305438097463)
+          - [Ruské ztráty](https://pixelfed.cz/p/dnesnaukrajine/1044688976293244994)
+          - [Rusové a dron](https://pixelfed.cz/p/dnesnaukrajine/1044689215227174980)
+          - [Našel ho](https://pixelfed.cz/p/dnesnaukrajine/1044689722657071179)
       - title: "Čtvrtek" 
         year: "31. prosince 2026"
         sort: "2026-12-31"

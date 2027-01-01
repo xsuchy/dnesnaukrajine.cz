@@ -23,6 +23,118 @@ timeline:
   section: timeline
   start_align: left
   events:
+  - title: Friday
+    year: January 1, 2027
+    sort: '2027-01-01'
+    pictures:
+    - - 2027-01-01-1.jpg
+      - The Crimean Bridge.
+    - - 2027-01-01-2.jpg
+      - Christmas gifts are on their way.
+    - - 2027-01-01-3.jpg
+      - The Russians found themselves surrounded near Kharkiv.
+    - - 2027-01-01-4.jpg
+      - Ukraine received humanitarian aid from Turkmenistan.
+    image: assets/img/timeline/2027-01-01.jpg
+    podcast: 2027-01-01.mp3
+    desc: 'The second of three holiday ceasefires will expire tonight at 11:01 p.m.
+      Kyiv time. Over the past two days, both sides have recorded a total of 9,733
+      violations. The Ukrainian General Staff attributes 5,726 of them to Russia,
+      including 4,681 drone strikes and 990 shelling incidents, while the Russian
+      Ministry of Defense attributes 4,007 to Ukraine. None of these figures have
+      been independently verified; however, while Russia makes no effort to substantiate
+      its claims, the Ukrainian side has provided photographs and videos of the shelling
+      and its aftermath. Six civilians are dead, and fifteen are wounded. U.S. European
+      Command, which is monitoring the ceasefire, posted on X that no long-range strikes
+      had been reported—which is true if by “long-range” we mean hundreds of kilometers.
+      Once again, drones, bombs, and shells rained down practically nonstop on major
+      cities dozens of kilometers away from the front lines. So while missiles have
+      indeed stopped falling on Kyiv and Odesa, practically nothing has stopped along
+      the line of contact. And if this is a “success” for American diplomacy, it’s
+      mainly because the bar is set very, very low. And [this](https://www.facebook.com/dnesnaukrajine.cz/posts/pfbid0L3gfbiCjG8wRTeAUo6oUMT1GdWC6gMSBKdR19yLPqjZWdAZPGkFNmkW33FeqwZJTl)
+      also happened:
+
+      '
+    detail: "- In his New Year’s address, Zelenskyy spoke of betrayal and injustice\
+      \ without naming a specific country or person, and then said that Ukraine had\
+      \ been “blinded” during some attacks. He was likely referring to restrictions\
+      \ on Starlink and limitations on the sharing of intelligence. Although Trump\
+      \ claims that his administration never halted the sharing of intelligence, the\
+      \ fact is that Ukraine was repeatedly struck by ballistic missiles last year\
+      \ without any advance warning from its American “partners.” On a more positive\
+      \ note: according to Zelenskyy, a total of 3,738 people returned from Russian\
+      \ captivity in 2026. He also described last year as the year in which Ukraine’s\
+      \ very first ballistic missile was developed. According to him, it has already\
+      \ been used against Russian targets and will be deployed regularly starting\
+      \ this year. Ukraine has thus joined the exclusive club of just 13 countries\
+      \ worldwide that manufacture their own ballistic missiles. \n- The Ukrainian\
+      \ analytical project DeepState has published its annual report: in 2026, Russian\
+      \ forces occupied 846.2 km² of Ukrainian territory—5.1 times less than in 2025.\
+      \ Even more telling is the distribution over time. In the second half of 2025,\
+      \ Russia occupied 2,503 km²; in the first half of 2026, only 770 km²; and in\
+      \ the second half of last year, 76 km². The year-over-year pace of Russian advances\
+      \ thus slowed by a factor of thirty-three. The Donetsk region is now 73.3% occupied,\
+      \ and over the course of all of last year, Russia added only 1.67 percentage\
+      \ points to that figure. At this rate, it would take until roughly 2042 to occupy\
+      \ the rest of the region. The Ukrainian Ministry of Defense counters this with\
+      \ its own figures: in 2026, Ukrainian forces liberated over 1,200 km² and 73\
+      \ settlements, which is more than in the previous three years combined. CIA\
+      \ Director John Ratcliffe recently described the situation on the battlefield\
+      \ as essentially a strategic stalemate.\n- As of midnight tonight, a complete\
+      \ ban on Russian LNG imports into the European Union is in effect. The transition\
+      \ period for deliveries under older long-term contracts—which was established\
+      \ by the 19th sanctions package—has ended, and Russia is thus losing its largest\
+      \ market. Just to illustrate how quickly Europe has been “cutting itself off”:\
+      \ in the first eleven months of 2026, the EU imported 17 billion cubic meters\
+      \ of Russian LNG—two billion more than in all of 2021. The EU thus paid Russia\
+      \ roughly 10.3 billion euros for gas last year—three billion more than in 2025.\
+      \ Furthermore, pipeline gas from contracts signed before June 17, 2025, can\
+      \ continue to flow; the ban on it will not take effect until September 30, 2027.\
+      \ Nevertheless, Russia’s share of EU gas imports fell from 45 percent in 2021\
+      \ to 13 percent last year. According to Reuters, Russia’s oil and gas revenues\
+      \ for 2026 fell to their lowest level since before the invasion.\n- European\
+      \ leaders devoted a large part of their New Year’s addresses to Ukraine. German\
+      \ Chancellor Friedrich Merz said that Berlin is doing everything it can “to\
+      \ ensure this nightmare ends soon.” French President Emmanuel Macron noted that\
+      \ Ukraine cannot be supported without providing it with the military equipment\
+      \ and funding it needs to resist Russia. Finnish President Alexander Stubb was\
+      \ the most sober: “Despite peace efforts, I unfortunately do not see a quick\
+      \ end to the war.” Italian President Sergio Mattarella, Italian Prime Minister\
+      \ Giorgia Meloni, Polish President Karol Nawrocki, and Danish King Frederik\
+      \ X also spoke; according to King Frederik X, the Ukrainians’ prayer to us is\
+      \ that we not forget them.\n- The occupying administration in Crimea announced\
+      \ the “nationalization” of the assets of another 38 individuals and companies,\
+      \ which it accused of supporting the Ukrainian military. The decision was made\
+      \ on December 29, and the proceeds from the sale are to be used to support Russian\
+      \ troops. The Ukrainian Foreign Ministry called this looting and a pseudo-legal\
+      \ tool of political repression and economic coercion; it urged foreign companies\
+      \ not to touch the confiscated assets and is asking its partners to impose further\
+      \ sanctions.\n- Shortly after midnight, Zelenskyy formally dismissed Valery\
+      \ Zaluzhny from his posts as ambassador to the United Kingdom and permanent\
+      \ representative to the International Maritime Organization. The former commander-in-chief\
+      \ had submitted his resignation on December 18, after Zelenskyy announced a\
+      \ reshuffling of the diplomatic corps.\n- In his New Year’s address, Putin did\
+      \ not say a single word about a ceasefire, negotiations, or peace. Instead,\
+      \ he praised the soldiers fighting on the front lines and their sacrifices.\
+      \ The Ukrainian Center for Countering Disinformation interpreted the speech\
+      \ to mean that the Kremlin is preparing the public for a long war.\n- The third\
+      \ and, so far, most recent ceasefire is set to take effect from 11:01 p.m. on\
+      \ January 5 through 11:01 p.m. on January 7, spanning the Orthodox Christmas\
+      \ holiday. \n- Over the past year, Kiev's bomb disposal experts have defused\
+      \ more than 5,300 explosive devices.\n"
+    videa: '- [Updated RuAF Losses](https://pixelfed.cz/p/dnesnaukrajine/1044690025445048402)
+
+      - [Condition of the Crimean Bridge](https://pixelfed.cz/p/dnesnaukrajine/1044688155289800756)
+
+      - [The Russians killed another civilian with a dog using a drone](https://pixelfed.cz/p/dnesnaukrajine/1044688305438097463)
+
+      - [Russian Casualties](https://pixelfed.cz/p/dnesnaukrajine/1044688976293244994)
+
+      - [The Russians and the Drone](https://pixelfed.cz/p/dnesnaukrajine/1044689215227174980)
+
+      - [He found him](https://pixelfed.cz/p/dnesnaukrajine/1044689722657071179)
+
+      '
   - title: Thursday
     year: December 31, 2026
     sort: '2026-12-31'
